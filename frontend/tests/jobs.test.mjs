@@ -52,6 +52,61 @@ await test('title search matches accents and ß and combines with dropdown filte
   assert.deepEqual(filterJobs(jobs, { ...filters, query: 'verkaufer fehlt' }), []);
 });
 
+await test('apprenticeship synonyms match in both directions and still require other search terms', () => {
+  const openings = normalizeJobs([
+    { title: 'Lehrling Einzelhandel Schwerpunkt Feinkost' },
+    { title: 'Lehre Bäcker:in' },
+    { title: 'Doppellehre Einzelhandel TANN Feinkost & Großhandel' },
+    { title: 'Lehrstelle Lebensmitteltechnik' },
+    { title: 'Abteilungsleitung Feinkost in Ausbildung' }
+  ]);
+  for (const query of ['Lehre', 'Lehrstelle', 'Lehrling', 'Lehrlinge']) {
+    assert.deepEqual(filterJobs(openings, { query }), openings.slice(0, 4), query);
+  }
+  assert.deepEqual(filterJobs(openings, { query: 'lehre feinkost' }), [openings[0], openings[2]]);
+  assert.deepEqual(filterJobs(openings, { query: 'ausbildung' }), [openings[4]]);
+  assert.deepEqual(filterJobs(openings, { query: 'doppellehre' }), [openings[2]]);
+});
+
+await test('checkout synonyms match Austrian and German job titles, including compounds', () => {
+  const openings = normalizeJobs([
+    { title: 'Mitarbeiter Kassa' },
+    { title: 'Kassierer:in' },
+    { title: 'Kassenaufsicht Stv.' },
+    { title: 'Mitarbeiter Feinkost' }
+  ]);
+  for (const query of ['Kassa', 'Kasse']) {
+    assert.deepEqual(filterJobs(openings, { query }), openings.slice(0, 3), query);
+  }
+  assert.deepEqual(filterJobs(openings, { query: 'Kassierer:in' }), openings.slice(0, 2));
+});
+
+await test('role synonyms require all terms and keep job roles distinct', () => {
+  const openings = normalizeJobs([
+    { title: 'Stellvertretende Filialleitung' },
+    { title: 'Stv. Marktleitung' },
+    { title: 'Filialleitung' },
+    { title: 'Abteilungsleitung Feinkost' },
+    { title: 'Abteilungsleiterin Verkauf Non Food' },
+    { title: 'Verkäufer Feinkost' },
+    { title: 'Metzger Fleisch- und Wurstabteilung' },
+    { title: 'Fleischer' },
+    { title: 'Koch' },
+    { title: 'Küchenhilfe' }
+  ]);
+  const queries = {
+    'Stv. Filialleiter:in': openings.slice(0, 2),
+    'stellvertretend Marktleitung': openings.slice(0, 2),
+    Abteilungsleitung: openings.slice(3, 5),
+    'Abteilungsleiter:in Feinkost': [openings[3]],
+    'Fleischhauer:in': openings.slice(6, 8),
+    Köchin: [openings[8]]
+  };
+  for (const [query, expected] of Object.entries(queries)) {
+    assert.deepEqual(filterJobs(openings, { query }), expected, query);
+  }
+});
+
 await test('title search ignores locations, work hours, site details, and category labels', () => {
   for (const query of ['Ottakring', 'Teilzeit', 'Beispielstraße', 'Interspar', 'Retail sales']) {
     assert.deepEqual(filterJobs(jobs, { query }), [], query);

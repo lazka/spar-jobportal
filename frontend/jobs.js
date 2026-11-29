@@ -17,6 +17,45 @@
 
 export const UNKNOWN_ORG_TYPE = ':unknown-org-type';
 
+// Each group lists normalized query terms in `terms` and a `title` pattern
+// for matching additional normalized job titles. Literal matches still count.
+const TITLE_SYNONYMS = [
+  {
+    terms: ['lehre', 'lehrstelle', 'lehrstellen', 'lehrling', 'lehrlinge'],
+    title: /\b(?:lehre|doppellehre|lehrstellen?|lehrlinge?)\b/u
+  },
+  {
+    terms: ['kassa', 'kasse'],
+    // Match checkout compounds such as Kassenaufsicht as well.
+    title: /\b(?:kassa|kasse|kassier(?:er(?:in)?|in)?\b)/u
+  },
+  {
+    terms: ['kassier', 'kassierin', 'kassierer', 'kassiererin'],
+    // A cashier query should not expand to checkout supervision.
+    title: /\b(?:kassa|kasse|kassier(?:er(?:in)?|in)?)\b/u
+  },
+  {
+    terms: ['abteilungsleitung', 'abteilungsleiter', 'abteilungsleiterin'],
+    title: /\babteilungsleit(?:ung|er(?:in)?)\b/u
+  },
+  {
+    terms: ['filialleitung', 'filialleiter', 'filialleiterin', 'marktleitung', 'marktleiter', 'marktleiterin'],
+    title: /\b(?:filial|markt)leit(?:ung|er(?:in)?)\b/u
+  },
+  {
+    terms: ['stv', 'stellvertretend', 'stellvertretende', 'stellvertretender'],
+    title: /\b(?:stv|stellvertretend(?:e[rmns]?)?)\b/u
+  },
+  {
+    terms: ['metzger', 'metzgerin', 'fleischer', 'fleischerin', 'fleischhauer', 'fleischhauerin'],
+    title: /\b(?:metzger|fleischer|fleischhauer)(?:in)?\b/u
+  },
+  {
+    terms: ['koch', 'kochin'],
+    title: /\bkoch(?:in)?\b/u
+  }
+];
+
 /** @param {string | null | undefined} text */
 export function normalizeSearch(text) {
   return (text ?? '').normalize('NFKD').replace(/\p{M}/gu, '')
@@ -141,14 +180,18 @@ function compareJobIdsDescending(a, b) {
  * @param {{query?: string, fields?: string[], workingHours?: string[], orgTypes?: string[], center?: Coordinates, radiusKm?: number}} filters
  */
 export function filterJobs(jobs, { query = '', fields = [], workingHours = [], orgTypes = [], center, radiusKm = 0 }) {
-  const words = normalizeSearch(query).trim().split(/\s+/).filter(Boolean);
+  const terms = normalizeSearch(query).trim().split(/\s+/).filter(Boolean).map(word => {
+    const synonymKey = word.replace(/(?::in\.?|\.)$/u, '');
+    const synonym = TITLE_SYNONYMS.find(group => group.terms.includes(synonymKey))?.title;
+    return { word, synonym };
+  });
   const selectedFields = new Set(fields);
   const selectedHours = new Set(workingHours);
   const selectedOrgTypes = new Set(orgTypes);
   const matches = jobs.filter(job => (!selectedFields.size || selectedFields.has(job.jobField ?? '')) &&
     (!selectedHours.size || job.workingHours.some(time => selectedHours.has(time))) &&
     (!selectedOrgTypes.size || selectedOrgTypes.has(job.orgType)) &&
-    words.every(word => job.searchTitle.includes(word)));
+    terms.every(({ word, synonym }) => job.searchTitle.includes(word) || synonym?.test(job.searchTitle)));
   if (!center) return matches.sort(compareJobIdsDescending);
 
   return matches.flatMap(job => {
