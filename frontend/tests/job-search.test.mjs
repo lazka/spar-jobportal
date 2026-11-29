@@ -230,6 +230,23 @@ await test('role synonyms require all terms and keep job roles distinct', () => 
   }
 });
 
+await test('butcher synonyms include meat processing jobs and apprenticeships', () => {
+  const openings = normalizeJobs([
+    { title: 'Fleischer' },
+    { title: 'Fleischverarbeiter (w/m/d) 38,5 Std./Wo' },
+    { title: 'Fleischverarbeiter:in' },
+    { title: 'Fleischverarbeiterinnen' },
+    { title: 'Lehrling TANN Fleischverarbeitung (m/w/d)' },
+    { title: 'Lehrling Einzelhandel Feinkost' },
+    { title: 'Mitarbeiter Fleisch- und Wurstabteilung' }
+  ]);
+  for (const query of ['Fleischer', 'Fleischverarbeiter', 'Fleischverarbeiter:in',
+    'Fleischverarbeiterin', 'Fleischverarbeiterinnen', 'Fleischverarbeitung']) {
+    assert.deepEqual(filterJobs(openings, { query }), openings.slice(0, 5), query);
+  }
+  assert.deepEqual(filterJobs(openings, { query: 'Lehre Fleischer' }), [openings[4]]);
+});
+
 await test('title search ignores locations, work hours, site details, and category labels', () => {
   for (const query of ['Ottakring', 'Teilzeit', 'Beispielstraße', 'Interspar', 'Retail sales']) {
     assert.deepEqual(filterJobs(jobs, { query }), [], query);

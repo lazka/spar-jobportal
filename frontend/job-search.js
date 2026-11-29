@@ -42,8 +42,9 @@ const TITLE_SYNONYMS = [
   },
   {
     terms: ['Metzger', 'Metzgerin', 'Fleischer', 'Fleischerin', 'Fleischhauer', 'Fleischhauerin',
-      'Fleischhacker', 'Fleischhackerin', 'Fleischhackerinnen'],
-    title: /\b(?:(?:metzger|fleischer|fleischhauer)(?:in)?|fleischhacker(?:in(?:nen)?)?)\b/u
+      'Fleischhacker', 'Fleischhackerin', 'Fleischhackerinnen',
+      'Fleischverarbeiter', 'Fleischverarbeiterin', 'Fleischverarbeiterinnen', 'Fleischverarbeitung'],
+    title: /\b(?:(?:metzger|fleischer|fleischhauer)(?:in)?|(?:fleischhacker|fleischverarbeiter)(?:in(?:nen)?)?|fleischverarbeitung)\b/u
   },
   {
     terms: ['Koch', 'Köchin'],
