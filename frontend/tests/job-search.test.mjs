@@ -109,6 +109,19 @@ await test('sales staff synonyms match Verkäufer and Mitarbeiter Verkauf withou
   assert.deepEqual(filterJobs(openings, { query: 'verkaufskraft feinkost' }), openings.slice(0, 2));
 });
 
+await test('title search treats standalone und and ampersand as equivalent', () => {
+  const openings = normalizeJobs([
+    { title: 'Verkäufer Obst und Gemüse' },
+    { title: 'Mitarbeiter Verkauf Obst & Gemüse' },
+    { title: 'Abteilungsleitung Obst & Gemüse' },
+    { title: 'Verkäufer Obst Gemüse Kundenservice' }
+  ]);
+  for (const conjunction of ['und', '&']) {
+    assert.deepEqual(filterJobs(openings, { query: `Obst ${conjunction} Gemüse` }), openings.slice(0, 3));
+    assert.deepEqual(filterJobs(openings, { query: `Verkäufer Obst ${conjunction} Gemüse` }), openings.slice(0, 2));
+  }
+});
+
 await test('LKW driver synonyms only apply to queries that also contain LKW', () => {
   const openings = normalizeJobs([
     { title: 'LKW Fahrer' },

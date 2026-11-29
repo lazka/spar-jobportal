@@ -70,6 +70,7 @@ const CONTEXT_TERMS = TITLE_SYNONYMS.flatMap(group => group.withTerm ? [group.wi
 const KNOWN_GENDERED_ROLES = ['backer', 'konditor', 'verkaufer'];
 const GENDER_COLON = /(\p{L}+):(?=in(?:nen)?(?![\p{L}\p{N}]))/gu;
 const QUERY_WORD = /[^\s\p{Pd}]+/gu;
+const TITLE_CONJUNCTION = /(?<![\p{L}\p{N}])(?:und|&)(?![\p{L}\p{N}])/u;
 /** @type {Record<string, string>} */
 const UMLAUT_DIGRAPHS = { ä: 'ae', ö: 'oe', ü: 'ue' };
 
@@ -128,6 +129,10 @@ export function indexJobTitles(jobs) {
  * @param {typeof TITLE_SYNONYMS} synonyms
  */
 function createTermMatcher(input, word, synonyms) {
+  if (word === 'und' || word === '&') {
+    /** @param {SearchableTitle} job */
+    return ({ searchTitle }) => TITLE_CONJUNCTION.test(searchTitle);
+  }
   const synonymKey = word.replace(/(?::in(?:nen)?\.?|\.)$/u, '');
   const compactWord = withoutGenderColon(word);
   const spelledWord = withoutGenderColon(normalizeSpelledUmlauts(input));
