@@ -149,7 +149,10 @@
             <p class="muted" id="count" role="status" data-i18n="loadingJobs">Stellen werden geladen …</p>
           </div>
           <p class="notice muted" id="unmapped-note" hidden><span data-i18n="unmappedNote">Nicht auf der Karte: Standortdaten fehlen.</span> <span id="unmapped-radius-note" data-i18n="unmappedRadiusNote" hidden>Der gewählte Umkreis gilt für sie nicht.</span></p>
-          <p class="notice" id="message" hidden></p>
+          <div class="notice" id="job-notice" hidden>
+            <p id="message"></p>
+            <button type="button" id="job-query-suggestion" hidden></button>
+          </div>
           <ul id="list"></ul>
           <button type="button" id="more" hidden></button>
         </section>

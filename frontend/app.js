@@ -1,4 +1,5 @@
 import { createJobList } from './job-list.js';
+import { suggestJobQuery } from './job-search.js';
 import { createJobShare } from './job-share.js';
 import { filterJobs, filterJobsInMapView, formatDatasetAge, groupSites, loadJobs, siteLocation } from './jobs.js';
 import { createMap } from './map.js';
@@ -117,6 +118,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   /** @type {string | null} */
   let lastUpdated = null;
   let loadState = 'loading';
+  let appliedQuery = '';
   /** @type {Job[]} */
   let matches = [];
   /** @type {Job[]} */
@@ -135,6 +137,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   /** @type {number | undefined} */
   let debounce;
   const search = control('search', HTMLInputElement);
+  const suggestionButton = control('job-query-suggestion', HTMLButtonElement);
   const clearKeyword = control('clear-keyword', HTMLButtonElement);
   const field = createMultiSelect('field', 'allFields', refreshFilters);
   const employment = createMultiSelect('employment', 'allEmployment', refreshFilters);
@@ -181,7 +184,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   const shareJob = createJobShare(control('share-dialog', HTMLDialogElement));
   const jobList = createJobList({
     list: $('list'), more: $('more'), count: jobCount,
-    message: $('message')
+    notice: $('job-notice'), message: $('message')
   }, map ? key => {
     $('map-title').scrollIntoView({ block: 'nearest' });
     map.showSite(key);
@@ -232,6 +235,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       selected = null;
       renderActiveFilters();
     }
+    const displayedJobs = selected && site ? site.jobs : visibleJobs;
     clearKeyword.hidden = !search.value;
     field.renderSummary();
     employment.renderSummary();
@@ -242,7 +246,19 @@ window.addEventListener('DOMContentLoaded', async () => {
     unmappedNote.hidden = !showUnmapped;
     $('unmapped-radius-note').hidden = !center;
     mapViewNote.hidden = !limitToMapView;
-    jobList.render((selected && site) ? site.jobs : visibleJobs, {
+    let suggestion;
+    if (!displayedJobs.length && appliedQuery && appliedQuery === search.value.trim()) {
+      const eligibleJobs = filterJobs(jobs, {
+        ...jobFilters(), center: showUnmapped ? undefined : center?.pair, radiusKm: radius()
+      });
+      const candidates = showUnmapped ? eligibleJobs.filter(job => !job.siteKey) : eligibleJobs;
+      suggestion = suggestJobQuery(bounds ? filterJobsInMapView(candidates, pair => bounds.contains(pair))
+        : candidates, appliedQuery);
+    }
+    suggestionButton.hidden = !suggestion;
+    suggestionButton.value = suggestion ?? '';
+    suggestionButton.textContent = suggestion ? t('jobQuerySuggestion', { query: suggestion }) : '';
+    jobList.render(displayedJobs, {
       center: center?.pair, preservePages, limitToMapView
     });
   }
@@ -320,14 +336,18 @@ window.addEventListener('DOMContentLoaded', async () => {
     }));
   }
 
-  function applyFilters(fitView = !mapViewCheckbox.checked) {
-    const radiusKm = radius();
-    const matchingFilters = filterJobs(jobs, {
-      query: search.value.trim(),
+  function jobFilters() {
+    return {
       fields: field.values(),
       workingHours: employment.values(),
       orgTypes: organisation.values()
-    });
+    };
+  }
+
+  function applyFilters(fitView = !mapViewCheckbox.checked) {
+    const radiusKm = radius();
+    appliedQuery = search.value.trim();
+    const matchingFilters = filterJobs(jobs, { ...jobFilters(), query: appliedQuery });
     unmapped = matchingFilters.filter(job => !job.siteKey);
     const activeCenter = showUnmapped ? undefined : center?.pair;
     matches = showUnmapped ? unmapped : matchingFilters;
@@ -427,8 +447,14 @@ window.addEventListener('DOMContentLoaded', async () => {
   filters.addEventListener('submit', event => event.preventDefault());
   search.addEventListener('input', () => {
     clearKeyword.hidden = !search.value;
+    suggestionButton.hidden = true;
     window.clearTimeout(debounce);
     debounce = window.setTimeout(applyFilters, 160);
+  });
+  suggestionButton.addEventListener('click', () => {
+    search.value = suggestionButton.value;
+    refreshFilters();
+    (filters.hidden ? $('jobs-title') : search).focus();
   });
   clearKeyword.addEventListener('click', () => {
     search.value = '';

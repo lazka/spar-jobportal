@@ -157,11 +157,11 @@ function jobCard(job, center, onShowSite, onShare) {
 }
 
 /**
- * @param {{list: HTMLElement, more: HTMLElement, count: HTMLElement, message: HTMLElement}} elements
+ * @param {{list: HTMLElement, more: HTMLElement, count: HTMLElement, notice: HTMLElement, message: HTMLElement}} elements
  * @param {ShowSite} onShowSite
  * @param {ShareJob} onShare
  */
-export function createJobList({ list, more, count, message }, onShowSite, onShare) {
+export function createJobList({ list, more, count, notice, message }, onShowSite, onShare) {
   /** @type {Job[]} */
   let shown = [];
   let rendered = 0;
@@ -209,7 +209,7 @@ export function createJobList({ list, more, count, message }, onShowSite, onShar
     shown = jobs;
     center = activeCenter;
     count.textContent = t('jobCount', { count: shown.length });
-    message.hidden = shown.length !== 0;
+    notice.hidden = shown.length !== 0;
     message.textContent = t(limitToMapView ? 'noJobsInMapView' : 'noJobs');
     list.replaceChildren();
     const size = preservePages ? Math.max(pageSize, rendered) : pageSize;
@@ -219,7 +219,7 @@ export function createJobList({ list, more, count, message }, onShowSite, onShar
 
   function showLoadError() {
     count.textContent = t('jobsNotLoaded');
-    message.hidden = false;
+    notice.hidden = false;
     message.textContent = t('jobsLoadError');
   }
 
