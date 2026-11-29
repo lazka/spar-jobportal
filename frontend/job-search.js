@@ -7,7 +7,8 @@ const TITLE_SYNONYMS = [
     title: /\b(?:lehre|doppellehre|lehrstellen?|lehrlinge?|azubis?)\b/u
   },
   {
-    terms: ['Verkaufskraft', 'Verkaufskräfte', 'Verkaufsmitarbeiter', 'Verkaufsmitarbeiterin', 'Verkaufsmitarbeiterinnen'],
+    terms: ['Verkaufskraft', 'Verkaufskräfte', 'Verkaufsmitarbeiter', 'Verkaufsmitarbeiterin', 'Verkaufsmitarbeiterinnen',
+      'Verkäufer', 'Verkäuferin', 'Verkäuferinnen'],
     title: /\b(?:verkaufer(?:in(?:nen)?)?|verkaufskrafte?|verkaufsmitarbeiter(?:in(?:nen)?)?|mitarbeiter(?::?in(?:nen)?)?[\s\p{Pd}]+verkauf)\b/u
   },
   {

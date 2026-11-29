@@ -89,9 +89,9 @@ await test('Verkäuferin matches the same sales role regardless of gendered word
     { title: 'Mitarbeiter Verkauf Feinkost' }
   ]);
   for (const query of ['verkäuferin', 'verkäuferinnen', 'verkäufer:innen']) {
-    assert.deepEqual(filterJobs(openings, { query }), openings.slice(0, 3), query);
+    assert.deepEqual(filterJobs(openings, { query }), openings, query);
   }
-  assert.deepEqual(filterJobs(openings, { query: 'verkäuferin feinkost' }), [openings[0]]);
+  assert.deepEqual(filterJobs(openings, { query: 'verkäuferin feinkost' }), [openings[0], openings[3]]);
 });
 
 await test('sales staff synonyms match Verkäufer and Mitarbeiter Verkauf without expanding to other roles', () => {
@@ -102,9 +102,10 @@ await test('sales staff synonyms match Verkäufer and Mitarbeiter Verkauf withou
     { title: 'Abteilungsleitung Verkauf Feinkost' },
     { title: 'Mitarbeiter Einkauf Feinkost' }
   ]);
-  for (const query of ['Verkaufskraft', 'Verkaufskräfte', 'Verkaufsmitarbeiter', 'Verkaufsmitarbeiter:in']) {
+  for (const query of ['Verkäufer', 'Verkaeufer', 'Verkaufskraft', 'Verkaufskräfte', 'Verkaufsmitarbeiter', 'Verkaufsmitarbeiter:in']) {
     assert.deepEqual(filterJobs(openings, { query }), openings.slice(0, 3), query);
   }
+  assert.deepEqual(filterJobs(openings, { query: 'Verkäufer Feinkost' }), openings.slice(0, 2));
   assert.deepEqual(filterJobs(openings, { query: 'verkaufskraft feinkost' }), openings.slice(0, 2));
 });
 
