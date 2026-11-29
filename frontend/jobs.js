@@ -1,4 +1,5 @@
 import { createTitleMatcher, indexJobTitles } from './job-search.js';
+import { cleanJobTitle } from './job-title.js';
 
 /** @import { SearchableTitle } from './job-search.js' */
 /** @typedef {[number, number]} Coordinates */
@@ -7,6 +8,7 @@ import { createTitleMatcher, indexJobTitles } from './job-search.js';
  * @typedef {object} RawJob
  * @property {number} [id]
  * @property {string | null} [title]
+ * @property {string | string[] | null} [state]
  * @property {string | null} [location]
  * @property {string | null} [jobField]
  * @property {string | null} [employmentType]
@@ -67,7 +69,8 @@ export function normalizeJobs(data) {
     // A shared address can't locate an unmapped job if it points to multiple pins.
     else if (previous && coordinateKey(previous) !== coordinate) positionsByAddress.set(address, null);
   }
-  const titleIndex = indexJobTitles(data);
+  const titles = data.map(job => ({ title: cleanJobTitle(job) }));
+  const titleIndex = indexJobTitles(titles);
   return data.map((job, index) => {
     const times = (job.employmentType || '').split('/').map(value => value.trim()).filter(Boolean);
     const workingHours = [...new Set(times.flatMap(time =>
@@ -86,6 +89,7 @@ export function normalizeJobs(data) {
     }
     return {
       ...job,
+      ...titles[index],
       times,
       workingHours,
       orgType: job.unit?.orgType ?? UNKNOWN_ORG_TYPE,

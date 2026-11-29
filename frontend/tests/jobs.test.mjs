@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { suggestJobQuery } from '../job-search.js';
 import { filterJobs, filterJobsInMapView, formatDatasetAge, groupSites, jobLocation, normalizeJobDataset, normalizeJobs, siteLocation, summarizeSiteJobs, UNKNOWN_ORG_TYPE } from '../jobs.js';
 
 /** @type {import('../jobs.js').Coordinates} */
@@ -34,6 +35,50 @@ await test('job cards prefer the unit address and fall back to the listing locat
   assert.equal(jobLocation(jobs[0]), 'Beispielstraße');
   assert.equal(jobLocation({ unit: { address: ' ' }, location: ' Ottakring ' }), 'Ottakring');
   assert.equal(jobLocation(jobs[2]), '');
+});
+
+await test('display and title search use the same title without the place or branch code', () => {
+  const openings = normalizeJobs([
+    { title: 'Mitarbeiter Kassa für unser maxi.restaurant (m/w/d), 30 - 40 Std./Woche, MM07G',
+      unit: { address: 'Kaprunerstraße 50, 5671 Bruck an der Glocknerstraße' } },
+    { title: 'Verkäufer Feinkost - Jause & Snacks (m/w/d) 20-25 Std./Wo in Nüziders',
+      location: 'Nüziders' },
+    { title: 'Verkäufer Trockensortiment (m/w/d) 30 Std./Wo - 1100 Wien, Favoritenstrasse',
+      location: 'Favoritenstrasse 183, 1100 Wien' },
+    { title: 'Mitarbeiter Kassa (m/w/d) - 20 bis 38,5 Std./Wo - SPAR Leichtfried Oberndorf',
+      location: 'Oberndorf' },
+    { title: 'Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR', location: 'Salzburg' },
+    { title: 'Verkäufer:in in der Thaliastraße', unit: { address: 'Thaliastraße 21, 1160 Wien' } },
+    { title: 'Lehrling Einzelhandel (m/w/d) - Thaliastraße, 1160 Wien', location: '1160 Wien' },
+    { title: 'Koch (m/w/d), 2500 - 3000 Euro - 5020 Salzburg', location: '5020 Salzburg' },
+  ]);
+  assert.deepEqual(openings.map(job => job.title), [
+    'Mitarbeiter Kassa für unser maxi.restaurant (m/w/d), 30 - 40 Std./Woche',
+    'Verkäufer Feinkost - Jause & Snacks (m/w/d) 20-25 Std./Wo',
+    'Verkäufer Trockensortiment (m/w/d) 30 Std./Wo',
+    'Mitarbeiter Kassa (m/w/d) - 20 bis 38,5 Std./Wo',
+    'Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR',
+    'Verkäufer:in',
+    'Lehrling Einzelhandel (m/w/d)',
+    'Koch (m/w/d), 2500 - 3000 Euro',
+  ]);
+  assert.equal(jobLocation(openings[0]), 'Kaprunerstraße 50, 5671 Bruck an der Glocknerstraße');
+  assert.deepEqual(filterJobs(openings, { query: 'Kassa 40' }), [openings[0]]);
+  assert.deepEqual(filterJobs(openings, { query: 'Jause' }), [openings[1]]);
+  for (const query of ['MM07G', 'Nüziders', 'Wien', 'Favoritenstrasse', 'Leichtfried']) {
+    assert.deepEqual(filterJobs(openings, { query }), [], query);
+  }
+  assert.equal(suggestJobQuery(openings, 'Thaliastrass'), undefined);
+});
+
+await test('unsolicited application titles keep their place visible and searchable', () => {
+  const [central, shop] = normalizeJobs([
+    { title: 'Initiativbewerbung Hauptzentrale Salzburg', location: 'Salzburg' },
+    { title: 'Initiativbewerbung (m/w/d) - 5440 Golling', location: 'Golling' },
+  ]);
+  assert.equal(central.title, 'Initiativbewerbung Hauptzentrale Salzburg');
+  assert.equal(shop.title, 'Initiativbewerbung (m/w/d) - 5440 Golling');
+  assert.deepEqual(filterJobs([central, shop], { query: 'Golling' }), [shop]);
 });
 
 await test('map sites prefer a shared unit address and fall back to an unambiguous location', () => {
