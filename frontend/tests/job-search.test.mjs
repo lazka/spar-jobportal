@@ -208,14 +208,21 @@ await test('role synonyms require all terms and keep job roles distinct', () => 
     { title: 'Metzger Fleisch- und Wurstabteilung' },
     { title: 'Fleischer' },
     { title: 'Koch' },
-    { title: 'Küchenhilfe' }
+    { title: 'Küchenhilfe' },
+    { title: 'Fleischhacker:in' },
+    { title: 'Fleischhackerinnen' }
   ]);
+  const butcherOpenings = [...openings.slice(6, 8), ...openings.slice(10)];
   const queries = {
     'Stv. Filialleiter:in': openings.slice(0, 2),
     'stellvertretend Marktleitung': openings.slice(0, 2),
     Abteilungsleitung: openings.slice(3, 5),
     'Abteilungsleiter:in Feinkost': [openings[3]],
-    'Fleischhauer:in': openings.slice(6, 8),
+    'Fleischhauer:in': butcherOpenings,
+    Fleischhacker: butcherOpenings,
+    'Fleischhacker:in': butcherOpenings,
+    Fleischhackerin: butcherOpenings,
+    Fleischhackerinnen: butcherOpenings,
     Köchin: [openings[8]]
   };
   for (const [query, expected] of Object.entries(queries)) {
