@@ -7,6 +7,7 @@ import { distanceKm, jobLocation } from './jobs.js';
 /** @typedef {(url: string, title: Job['title']) => Promise<void>} ShareJob */
 
 const pageSize = 25;
+const showSiteIconPath = 'M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM12 2v5m0 10v5M2 12h5m10 0h5';
 
 /**
  * @param {string | null | undefined} url
@@ -80,29 +81,47 @@ function jobCard(job, center, onShowSite, onShare) {
   }
   location.append(locationText);
   item.append(title, location);
-  /** @type {(string | HTMLElement)[]} */
-  const details = [];
-  if (job.times.length) {
-    details.push(job.times.map(value => jobLabel('employment', value)).join(' / '));
+  /** @type {string[]} */
+  const scheduleWords = job.weeklyHoursText?.toLowerCase().match(/\p{L}+/gu) ?? [];
+  const employment = job.times
+    .map(value => jobLabel('employment', value))
+    .filter(label => !scheduleWords.includes(label.toLowerCase()))
+    .join(' / ');
+  if (job.weeklyHoursText || employment) {
+    const schedule = node('p', '', 'card-schedule');
+    const scheduleText = node('span');
+    schedule.append(cardIcon('M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 6v6l4 2'), scheduleText);
+    if (job.weeklyHoursText) {
+      const hours = node('span', job.weeklyHoursText);
+      hours.lang = 'de-AT';
+      scheduleText.append(hours);
+      if (employment) scheduleText.append(`, ${employment}`);
+    } else {
+      scheduleText.textContent = employment;
+    }
+    item.append(schedule);
   }
+  /** @type {HTMLLIElement[]} */
+  const details = [];
   if (job.start) {
     const sourceStart = node('span', job.start);
     sourceStart.lang = 'de-AT';
-    const start = node('span', `${t('start')} `);
-    start.append(sourceStart);
+    const startText = node('span', `${t('start')} `);
+    startText.append(sourceStart);
+    const start = node('li', '', 'card-start');
+    start.append(cardIcon('M16 2v4M8 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z'), startText);
     details.push(start);
   }
   if (center && job.siteCoordinates) {
-    details.push(t('distance', { distance: Math.round(distanceKm(center, job.siteCoordinates)) }));
+    const distance = Math.round(distanceKm(center, job.siteCoordinates));
+    const row = node('li');
+    row.append(cardIcon(showSiteIconPath), node('span', t('distance', { distance })));
+    details.push(row);
   }
   if (details.length) {
     const metadata = node('ul', '', 'card-details');
     metadata.setAttribute('role', 'list');
-    for (const detail of details) {
-      const entry = node('li');
-      entry.append(detail);
-      metadata.append(entry);
-    }
+    metadata.append(...details);
     item.append(metadata);
   }
   const actions = node('div', '', 'actions');
@@ -119,7 +138,7 @@ function jobCard(job, center, onShowSite, onShare) {
     button.type = 'button';
     button.title = t('showSite');
     button.setAttribute('aria-label', button.title);
-    button.append(cardIcon('M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM12 2v5m0 10v5M2 12h5m10 0h5'));
+    button.append(cardIcon(showSiteIconPath));
     button.addEventListener('click', () => onShowSite(siteKey));
     actions.append(button);
   }

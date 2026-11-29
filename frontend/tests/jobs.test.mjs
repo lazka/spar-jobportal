@@ -37,7 +37,32 @@ await test('job cards prefer the unit address and fall back to the listing locat
   assert.equal(jobLocation(jobs[2]), '');
 });
 
-await test('display and title search use the same title without the place or branch code', () => {
+await test('weekly hours keep the wording from titles, including bare Std. and source typos', () => {
+  const openings = normalizeJobs([
+    { title: 'Mitarbeiter Kassa, 20 bis 38,50 Std./Woche, IM07', employmentType: 'Teilzeit / Vollzeit' },
+    { title: 'Assistenz VZ od. TZ ab 20h/Wo.' },
+    { title: 'Verkäufer Geringfügig - 38,5 Std./Wo' },
+    { title: 'Verkäufer 20-38.5 Std. Wo/' },
+    { title: 'Kassa 9 Std./Wo, Frühdienst 6–10 Uhr', employmentType: 'Geringfügig' },
+    { title: 'Feinkost 30-3805 Std./Wo' },
+    { title: 'Mitarbeiter Verkauf - 20 bis 38,5 Std. - Oberndorf' },
+    { title: 'Verkäufer Feinkost,30 Std. - 1180 Wien' },
+    { title: 'Reinigungskraft Geringfügig Std./Wo', employmentType: 'Geringfügig' },
+    { title: 'Verkauf 4 Std./Tag' },
+    { title: 'Verkauf 4 Std. pro Tag' },
+    { title: 'Verkauf 6–10 Uhr, 4-Tage-Woche, 1180 Wien' },
+    { title: 'Verkauf Vollzeit', employmentType: 'Vollzeit' },
+    { title: null },
+  ]);
+
+  assert.deepEqual(openings.map(job => job.weeklyHoursText), [
+    '20 bis 38,50 Std./Woche', 'ab 20h/Wo.', 'Geringfügig - 38,5 Std./Wo',
+    '20-38.5 Std. Wo/', '9 Std./Wo', '30-3805 Std./Wo', '20 bis 38,5 Std.', '30 Std.',
+    'Geringfügig Std./Wo', null, null, null, 'Vollzeit', null,
+  ]);
+});
+
+await test('display and title search omit places, branch codes, and extracted hours', () => {
   const openings = normalizeJobs([
     { title: 'Mitarbeiter Kassa für unser maxi.restaurant (m/w/d), 30 - 40 Std./Woche, MM07G',
       unit: { address: 'Kaprunerstraße 50, 5671 Bruck an der Glocknerstraße' } },
@@ -53,22 +78,93 @@ await test('display and title search use the same title without the place or bra
     { title: 'Koch (m/w/d), 2500 - 3000 Euro - 5020 Salzburg', location: '5020 Salzburg' },
   ]);
   assert.deepEqual(openings.map(job => job.title), [
-    'Mitarbeiter Kassa für unser maxi.restaurant (m/w/d), 30 - 40 Std./Woche',
-    'Verkäufer Feinkost - Jause & Snacks (m/w/d) 20-25 Std./Wo',
-    'Verkäufer Trockensortiment (m/w/d) 30 Std./Wo',
-    'Mitarbeiter Kassa (m/w/d) - 20 bis 38,5 Std./Wo',
+    'Mitarbeiter Kassa für unser maxi.restaurant (m/w/d)',
+    'Verkäufer Feinkost - Jause & Snacks (m/w/d)',
+    'Verkäufer Trockensortiment (m/w/d)',
+    'Mitarbeiter Kassa (m/w/d)',
     'Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR',
     'Verkäufer:in',
     'Lehrling Einzelhandel (m/w/d)',
     'Koch (m/w/d), 2500 - 3000 Euro',
   ]);
   assert.equal(jobLocation(openings[0]), 'Kaprunerstraße 50, 5671 Bruck an der Glocknerstraße');
-  assert.deepEqual(filterJobs(openings, { query: 'Kassa 40' }), [openings[0]]);
   assert.deepEqual(filterJobs(openings, { query: 'Jause' }), [openings[1]]);
-  for (const query of ['MM07G', 'Nüziders', 'Wien', 'Favoritenstrasse', 'Leichtfried']) {
+  for (const query of ['MM07G', 'Nüziders', 'Wien', 'Favoritenstrasse', 'Leichtfried', 'Kassa 40', 'Std']) {
     assert.deepEqual(filterJobs(openings, { query }), [], query);
   }
   assert.equal(suggestJobQuery(openings, 'Thaliastrass'), undefined);
+});
+
+await test('removing weekly hours tidies nearby punctuation and keeps the rest of the title', () => {
+  const openings = normalizeJobs([
+    { title: 'Service, Kassa, 20 Std./Wo, Frühdienst 6–10 Uhr' },
+    { title: 'Verkäufer (m/w/d) (20–30 Std./Wo)' },
+    { title: 'Mitarbeiter Kassa (20 Std./Wo, Frühdienst)' },
+    { title: 'Mitarbeiter Kassa (Frühdienst, 20 Std./Wo)' },
+    { title: 'Reinigungskraft 20–30 Std./Wo (m/w/d)' },
+    { title: 'Feinkost - 30 Std./Wo - 4-Tage-Woche möglich' },
+    { title: '20 Std./Wo, Mitarbeiter (m/w/d)' },
+    { title: 'Koch 38,5 Std./Wo für Produktionsküche' },
+    { title: 'Verkäufer (m/w/d), 30-3805 Std./Wo' },
+    { title: 'Reinigungskraft (m/w/d) Geringfügig Std./Wo' },
+  ]);
+  assert.deepEqual(openings.map(job => job.title), [
+    'Service, Kassa, Frühdienst 6–10 Uhr',
+    'Verkäufer (m/w/d)',
+    'Mitarbeiter Kassa (Frühdienst)',
+    'Mitarbeiter Kassa (Frühdienst)',
+    'Reinigungskraft (m/w/d)',
+    'Feinkost - 4-Tage-Woche möglich',
+    'Mitarbeiter (m/w/d)',
+    'Koch für Produktionsküche',
+    'Verkäufer (m/w/d)',
+    'Reinigungskraft (m/w/d)',
+  ]);
+});
+
+await test('a geringfügig listing can move the label and any attached workdays to the schedule', () => {
+  const openings = normalizeJobs([
+    { title: 'Mitarbeiter Feinkost (Brot, Käse & Fisch) (m/w/d), Geringfügig Samstag, IM52', location: 'Wien' },
+    { title: 'Mitarbeiter Backshop (m/w/d), Geringfügig Samstag oder Sonntag' },
+    { title: 'Mitarbeiter Verkauf (m/w/d) geringfügig - Samstag - SPAR Andert Reidling', location: 'Reidling' },
+    { title: 'Mitarbeiter Kassa Samstag (m/w/d)' },
+    { title: 'Mitarbeiter Verkauf Samstag (m/w/d) Geringfügig', employmentType: 'Geringfügig' },
+    { title: 'Geringfügig: Mitarbeiter:in Kassa' },
+    { title: 'Geringfügig: Mitarbeiter Kassa, 9 Std./Wo' },
+  ]);
+
+  assert.deepEqual(openings.map(job => [job.title, job.weeklyHoursText]), [
+    ['Mitarbeiter Feinkost (Brot, Käse & Fisch) (m/w/d)', 'Geringfügig Samstag'],
+    ['Mitarbeiter Backshop (m/w/d)', 'Geringfügig Samstag oder Sonntag'],
+    ['Mitarbeiter Verkauf (m/w/d)', 'geringfügig - Samstag'],
+    ['Mitarbeiter Kassa Samstag (m/w/d)', null],
+    ['Mitarbeiter Verkauf Samstag (m/w/d)', 'Geringfügig'],
+    ['Mitarbeiter:in Kassa', 'Geringfügig'],
+    ['Mitarbeiter Kassa', '9 Std./Wo, Geringfügig'],
+  ]);
+  assert.deepEqual(filterJobs(openings, { query: 'Backshop Samstag' }), []);
+  assert.deepEqual(filterJobs(openings, { query: 'Verkauf Geringfügig' }), []);
+  assert.deepEqual(filterJobs(openings, { query: 'Verkauf Samstag' }), [openings[4]]);
+});
+
+await test('employment labels move to the schedule and remain available through the employment filter', () => {
+  const openings = normalizeJobs([
+    { title: 'Mitarbeiter Verkauf Feinkost (m/w/d) - Teilzeit bis Vollzeit - SPAR Unfried Leobendorf',
+      location: 'Leobendorf', employmentType: 'Vollzeit/Teilzeit' },
+    { title: 'Verkäufer im Fleischbereich (m/w/d) Teilzeit/Vollzeit', employmentType: 'Vollzeit/Teilzeit' },
+    { title: 'Bäcker im Verkauf (m/w/d), Vollzeit, IM23', location: 'Wien', employmentType: 'Vollzeit' },
+    { title: 'Mitarbeiter Kassa (m/w/d), Teilzeit', employmentType: 'Teilzeit' },
+    { title: 'Verkäufer:in für den Fleisch- und Fischbereich, Vollzeit, 38,5 Std./Wo', employmentType: 'Vollzeit' },
+  ]);
+  assert.deepEqual(openings.map(job => [job.title, job.weeklyHoursText]), [
+    ['Mitarbeiter Verkauf Feinkost (m/w/d)', 'Teilzeit bis Vollzeit'],
+    ['Verkäufer im Fleischbereich (m/w/d)', 'Teilzeit/Vollzeit'],
+    ['Bäcker im Verkauf (m/w/d)', 'Vollzeit'],
+    ['Mitarbeiter Kassa (m/w/d)', 'Teilzeit'],
+    ['Verkäufer:in für den Fleisch- und Fischbereich', '38,5 Std./Wo, Vollzeit'],
+  ]);
+  assert.deepEqual(filterJobs(openings, { query: 'Vollzeit' }), []);
+  assert.deepEqual(filterJobs(openings, { workingHours: ['Teilzeit'] }), [openings[0], openings[1], openings[3]]);
 });
 
 await test('unsolicited application titles keep their place visible and searchable', () => {

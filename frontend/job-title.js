@@ -3,6 +3,59 @@ const LOCATION_SEPARATOR = /\s+(?:(?<punctuation>[-–—|])|in(?:\s+der)?|im\s+
 const GENDER_MARKER = /\((?:m\/w|w\/m)\/d\)/iu;
 const STORE_NAME = /^(?:TANN\s+)?(?:EUROSPAR|INTERSPAR|SPAR)[\s–—-]+\S/iu;
 const POSTAL_ADDRESS = /(?:^|,\s*)\d{4}\s+\p{L}/u;
+const HOUR_COUNT = String.raw`\d+(?:[.,]\d+)?`;
+const HOUR_AMOUNT = String.raw`(?:(?:ab|bis)\s+|geringfügig\s*[-–—]\s*)?${HOUR_COUNT}(?:\s*(?:[-–—]|bis)\s*${HOUR_COUNT})?`;
+const WEEKLY_UNIT = String.raw`(?:Wochenstunden\b|(?:Std\.?|Stunden|h)\s*(?:\/\s*Wo(?:che)?\b\.?|pro\s+Woche\b|Wo\/))`;
+const WEEKDAY = '(?:Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)';
+const MARGINAL_WORKDAYS = String.raw`geringfügig(?:\s*[-–—]\s*|\s+)${WEEKDAY}(?:\s+(?:oder|und)\s+${WEEKDAY})?\b`;
+// SPAR also uses bare "Std." for weekly hours. Preserve the source text, including typos.
+const WEEKLY_HOURS = new RegExp(
+  String.raw`(?<![\p{L}\p{N}])(?<!\d[.,])(?:(?:${HOUR_AMOUNT}|geringfügig)\s*${WEEKLY_UNIT}|${HOUR_AMOUNT}\s*Std\.(?!\p{L}|\s*(?:\/|pro\b))|${MARGINAL_WORKDAYS})`,
+  'iu'
+);
+const EMPLOYMENT_SCHEDULE = /(?<![\p{L}\p{N}])(?:(?:geringfügig|vollzeit|teilzeit)(?=\s*(?:$|[,;:)|]|[-–—](?:\s|$)))|(?:teilzeit(?:\s+bis\s+|\s*\/\s*)vollzeit|vollzeit\s*\/\s*teilzeit)(?![\p{L}\p{N}]))/iu;
+const HOURS_SEPARATOR = /^(?<separator>[,;:|–—-])[,;:|–—-]*\s*/u;
+
+/** @param {string | null | undefined} title */
+export function extractWeeklyHours(title) {
+  if (!title) return null;
+  const hours = WEEKLY_HOURS.exec(title);
+  const rest = hours ? removeScheduleMatch(title, hours) : title;
+  const employment = EMPLOYMENT_SCHEDULE.exec(rest);
+  return [hours?.[0], employment?.[0]].filter(Boolean).join(', ') || null;
+}
+
+/** @param {string | null | undefined} title */
+export function removeWeeklyHours(title) {
+  if (!title) return title;
+  const hours = WEEKLY_HOURS.exec(title);
+  const rest = hours ? removeScheduleMatch(title, hours) : title;
+  const employment = EMPLOYMENT_SCHEDULE.exec(rest);
+  return employment ? removeScheduleMatch(rest, employment) : rest;
+}
+
+/**
+ * @param {string} title
+ * @param {RegExpExecArray} match
+ */
+function removeScheduleMatch(title, match) {
+  let before = title.slice(0, match.index).trimEnd();
+  let after = title.slice(match.index + match[0].length).trimStart();
+  if (before.endsWith('(') && after.startsWith(')')) {
+    before = before.slice(0, -1).trimEnd();
+    after = after.slice(1).trimStart();
+  }
+
+  const prefix = before.replace(/\s*[,;:|–—-]+$/u, '');
+  const separator = HOURS_SEPARATOR.exec(after);
+  const suffix = after.slice(separator?.[0].length ?? 0).trimEnd();
+  if (!prefix || !suffix) return prefix || suffix;
+  if (prefix.endsWith('(') || suffix.startsWith(')')) return `${prefix}${suffix}`;
+
+  const punctuation = separator?.groups?.separator;
+  if (punctuation === ',' || punctuation === ';' || punctuation === ':') return `${prefix}${punctuation} ${suffix}`;
+  return punctuation ? `${prefix} ${punctuation} ${suffix}` : `${prefix} ${suffix}`;
+}
 
 /** @param {string} text */
 function placeKey(text) {

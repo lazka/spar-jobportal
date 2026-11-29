@@ -1,5 +1,5 @@
 import { createTitleMatcher, indexJobTitles } from './job-search.js';
-import { cleanJobTitle } from './job-title.js';
+import { cleanJobTitle, extractWeeklyHours, removeWeeklyHours } from './job-title.js';
 
 /** @import { SearchableTitle } from './job-search.js' */
 /** @typedef {[number, number]} Coordinates */
@@ -17,7 +17,7 @@ import { cleanJobTitle } from './job-title.js';
  * @property {string | null} [applicationUrl]
  * @property {JobUnit | null} [unit]
  */
-/** @typedef {RawJob & SearchableTitle & {times: string[], workingHours: string[], orgType: string, siteKey: string | null, siteCoordinates: Coordinates | null}} Job */
+/** @typedef {RawJob & SearchableTitle & {times: string[], workingHours: string[], weeklyHoursText: string | null, orgType: string, siteKey: string | null, siteCoordinates: Coordinates | null}} Job */
 /** @typedef {{pair: Coordinates, jobs: Job[]}} Site */
 
 export const UNKNOWN_ORG_TYPE = ':unknown-org-type';
@@ -69,7 +69,7 @@ export function normalizeJobs(data) {
     // A shared address can't locate an unmapped job if it points to multiple pins.
     else if (previous && coordinateKey(previous) !== coordinate) positionsByAddress.set(address, null);
   }
-  const titles = data.map(job => ({ title: cleanJobTitle(job) }));
+  const titles = data.map(job => ({ title: removeWeeklyHours(cleanJobTitle(job)) }));
   const titleIndex = indexJobTitles(titles);
   return data.map((job, index) => {
     const times = (job.employmentType || '').split('/').map(value => value.trim()).filter(Boolean);
@@ -92,6 +92,7 @@ export function normalizeJobs(data) {
       ...titles[index],
       times,
       workingHours,
+      weeklyHoursText: extractWeeklyHours(job.title),
       orgType: job.unit?.orgType ?? UNKNOWN_ORG_TYPE,
       siteKey,
       siteCoordinates,
