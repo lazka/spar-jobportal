@@ -1,4 +1,5 @@
-import { node } from './dom.js';
+import { ellipsisIconPath, lineIcon, node } from './dom.js';
+import { googleMapsLink } from './google-maps.js';
 import { jobLabel, locale, t } from './i18n.js';
 import { siteLocation, summarizeSiteJobs } from './jobs.js';
 
@@ -132,6 +133,13 @@ export function createMap(container, onSelectSite) {
   /** @type {string | null} */
   let pendingSite = null;
 
+  document.addEventListener('click', event => {
+    const open = container.querySelector('details.map-popup-more[open]');
+    if (open && event.target instanceof Node && !open.contains(event.target)) {
+      open.removeAttribute('open');
+    }
+  }, { capture: true });
+
   map.on('zoomstart', () => { zooming = true; });
   map.on('zoomend', () => { zooming = false; });
   const resumeSiteFocus = () => {
@@ -205,7 +213,29 @@ export function createMap(container, onSelectSite) {
         }
         onSelectSite(key);
       });
-      popup.append(button);
+      const footer = node('div', '', 'map-popup-footer');
+      const actions = node('details', '', 'more-actions map-popup-more');
+      const toggle = node('summary');
+      toggle.append(lineIcon(ellipsisIconPath));
+      const menu = node('div', '', 'more-actions-panel');
+      const googleMaps = googleMapsLink(site.pair, center);
+      menu.append(googleMaps.link);
+      actions.append(toggle, menu);
+      actions.addEventListener('toggle', () => {
+        if (!actions.open) return;
+        const overflow = menu.getBoundingClientRect().bottom + 5 - container.getBoundingClientRect().bottom;
+        if (overflow > 0) map.panBy([0, Math.ceil(overflow)], { animate: false });
+      });
+      actions.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || !actions.open) return;
+        event.preventDefault();
+        event.stopPropagation();
+        actions.open = false;
+        toggle.focus();
+      });
+      marker.on('popupclose', () => { actions.open = false; });
+      footer.append(button, actions);
+      popup.append(footer);
       // Keep the close button clear of the layer switch on narrow maps.
       marker.bindPopup(popup, { autoPanPaddingTopLeft: [5, 70] });
       const translate = () => {
@@ -216,6 +246,9 @@ export function createMap(container, onSelectSite) {
         for (const translateJob of translateJobs) translateJob();
         if (more) more.textContent = t('moreJobsAtSite', { count: remaining });
         button.textContent = t('showJobsAtSite', { count });
+        toggle.title = t('moreSiteActions');
+        toggle.setAttribute('aria-label', toggle.title);
+        googleMaps.translate();
       };
       translate();
       markers.set(key, { marker, translate });

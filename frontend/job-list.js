@@ -1,4 +1,5 @@
-import { node } from './dom.js';
+import { ellipsisIconPath, lineIcon, node } from './dom.js';
+import { googleMapsLink } from './google-maps.js';
 import { jobLabel, t } from './i18n.js';
 import { distanceKm, jobLocation } from './jobs.js';
 
@@ -27,24 +28,6 @@ function sparLink(url, label, hostname = 'jobs.spar.at') {
   } catch {
     return null;
   }
-}
-
-/** @param {string} pathData */
-function cardIcon(pathData) {
-  const ns = 'http://www.w3.org/2000/svg';
-  const icon = document.createElementNS(ns, 'svg');
-  icon.setAttribute('viewBox', '0 0 24 24');
-  icon.setAttribute('width', '18');
-  icon.setAttribute('height', '18');
-  icon.setAttribute('fill', 'none');
-  icon.setAttribute('stroke', 'currentColor');
-  icon.setAttribute('stroke-width', '2');
-  icon.setAttribute('stroke-linecap', 'round');
-  icon.setAttribute('aria-hidden', 'true');
-  const target = document.createElementNS(ns, 'path');
-  target.setAttribute('d', pathData);
-  icon.append(target);
-  return icon;
 }
 
 /**
@@ -77,7 +60,7 @@ function jobCard(job, center, onShowSite, onShare) {
   const locationText = node('span', place || t('noWorkLocation'));
   if (place) {
     locationText.lang = 'de-AT';
-    location.append(cardIcon('M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z'));
+    location.append(lineIcon('M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z'));
   }
   location.append(locationText);
   item.append(title, location);
@@ -90,7 +73,7 @@ function jobCard(job, center, onShowSite, onShare) {
   if (job.weeklyHoursText || employment) {
     const schedule = node('p', '', 'card-schedule');
     const scheduleText = node('span');
-    schedule.append(cardIcon('M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 6v6l4 2'), scheduleText);
+    schedule.append(lineIcon('M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 6v6l4 2'), scheduleText);
     if (job.weeklyHoursText) {
       const hours = node('span', job.weeklyHoursText);
       hours.lang = 'de-AT';
@@ -109,13 +92,13 @@ function jobCard(job, center, onShowSite, onShare) {
     const startText = node('span', `${t('start')} `);
     startText.append(sourceStart);
     const start = node('li', '', 'card-start');
-    start.append(cardIcon('M16 2v4M8 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z'), startText);
+    start.append(lineIcon('M16 2v4M8 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z'), startText);
     details.push(start);
   }
   if (center && job.siteCoordinates) {
     const distance = Math.round(distanceKm(center, job.siteCoordinates));
     const row = node('li');
-    row.append(cardIcon(showSiteIconPath), node('span', t('distance', { distance })));
+    row.append(lineIcon(showSiteIconPath), node('span', t('distance', { distance })));
     details.push(row);
   }
   if (details.length) {
@@ -138,25 +121,27 @@ function jobCard(job, center, onShowSite, onShare) {
     button.type = 'button';
     button.title = t('showSite');
     button.setAttribute('aria-label', button.title);
-    button.append(cardIcon(showSiteIconPath));
+    button.append(lineIcon(showSiteIconPath));
     button.addEventListener('click', () => onShowSite(siteKey));
     actions.append(button);
   }
   const shop = sparLink(job.unit?.relatedShop?.pageUrl, t('viewShop'), 'www.spar.at');
-  if (posting || shop) {
-    const more = node('details', '', 'card-more');
+  const googleMaps = siteKey && job.siteCoordinates ? googleMapsLink(job.siteCoordinates, center).link : null;
+  if (posting || shop || googleMaps) {
+    const more = node('details', '', 'more-actions');
     more.setAttribute('name', 'job-actions');
     const toggle = node('summary');
     toggle.title = t('moreJobActions');
     toggle.setAttribute('aria-label', toggle.title);
-    toggle.append(cardIcon('M5 12h.01M12 12h.01M19 12h.01'));
-    const menu = node('div', '', 'card-more-actions');
+    toggle.append(lineIcon(ellipsisIconPath));
+    const menu = node('div', '', 'more-actions-panel');
     if (shop) {
       const external = node('span', ' ↗');
       external.setAttribute('aria-hidden', 'true');
       shop.append(external);
       menu.append(shop);
     }
+    if (googleMaps) menu.append(googleMaps);
     if (posting) {
       const share = node('button', t('shareJob'));
       share.type = 'button';
@@ -188,14 +173,14 @@ export function createJobList({ list, more, count, notice, message }, onShowSite
   let center;
 
   document.addEventListener('click', event => {
-    const open = list.querySelector('details.card-more[open]');
+    const open = list.querySelector('details.more-actions[open]');
     if (open && event.target instanceof Node && !open.contains(event.target)) {
       open.removeAttribute('open');
     }
   });
   list.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || !(event.target instanceof Element)) return;
-    const open = event.target.closest('details.card-more[open]');
+    const open = event.target.closest('details.more-actions[open]');
     if (!open) return;
     event.preventDefault();
     open.removeAttribute('open');
