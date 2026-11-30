@@ -34,20 +34,24 @@ def load_corrections(path: Path) -> dict[str, Any]:
     corrections = read_object(path)
     for unit_id, correction in corrections.items():
         entry = as_object(correction)
-        address = correction if isinstance(correction, str) else entry.get("address")
+        address = correction_address(correction)
         if {"latitude", "longitude"} & entry.keys():
             if coordinates(entry) is None:
                 raise ValueError(f"Correction for unit {unit_id} needs valid coordinates.")
-            if "address" in entry and not clean_text(address):
+            if "address" in entry and not address:
                 raise ValueError(f"Correction for unit {unit_id} has an invalid address.")
-        elif not clean_text(address):
+        elif not address:
             raise ValueError(f"Correction for unit {unit_id} needs an address.")
     return corrections
 
 
+def correction_address(correction: Any) -> str | None:
+    address = correction if isinstance(correction, str) else as_object(correction).get("address")
+    return clean_text(address)
+
+
 def unit_query(address: dict[str, Any], correction: Any) -> str | None:
-    query = correction if isinstance(correction, str) else as_object(correction).get("address")
-    return clean_text(query) or clean_text(address.get("address"))
+    return correction_address(correction) or clean_text(address.get("address"))
 
 
 def geocode_key(query: str | None) -> str:
@@ -65,12 +69,13 @@ def resolve_unit(
     entry = as_object(addresses.get(key))
     correction = corrections.get(key)
     override = as_object(correction)
-    query = unit_query(entry, correction)
+    coordinate_address = correction_address(correction)
     point = coordinates(override)
     address = clean_text(entry.get("address"))
     if point is not None:
-        address = clean_text(override.get("address")) or address
+        address = coordinate_address or address
     else:
+        query = coordinate_address or address
         cached = as_object(geocodes.get(geocode_key(query)))
         if cached.get("status") == "matched":
             point = coordinates(cached)
@@ -78,13 +83,16 @@ def resolve_unit(
     if address:
         # Keep the country in the source address and geocoding query, not the export.
         address = re.sub(r"(?:^|,\s*)Österreich$", "", address).rstrip() or None
-    return {
+    resolved = {
         "id": unit_id,
         "name": unit.get("name"),
         "orgType": clean_text(entry.get("orgType")),
         "address": address,
         "coordinates": point,
     }
+    if coordinate_address:
+        resolved["coordinateAddress"] = coordinate_address
+    return resolved
 
 
 def specific_result(candidate: dict[str, Any]) -> bool:

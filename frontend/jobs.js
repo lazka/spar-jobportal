@@ -1,9 +1,9 @@
-import { createTitleMatcher, indexJobTitles } from './job-search.js';
+import { createLocationMatcher, createTitleMatcher, indexJobTitles } from './job-search.js';
 import { cleanJobTitle, extractWeeklyHours, removeWeeklyHours } from './job-title.js';
 
 /** @import { SearchableTitle } from './job-search.js' */
 /** @typedef {[number, number]} Coordinates */
-/** @typedef {{id?: number | string | null, address?: string | null, name?: string | null, coordinates?: Coordinates | null, orgType?: string | null, relatedShop?: {pageUrl?: string | null, shopType?: string | null} | null}} JobUnit */
+/** @typedef {{id?: number | string | null, address?: string | null, coordinateAddress?: string, name?: string | null, coordinates?: Coordinates | null, orgType?: string | null, relatedShop?: {pageUrl?: string | null, shopType?: string | null} | null}} JobUnit */
 /**
  * @typedef {object} RawJob
  * @property {number} [id]
@@ -139,17 +139,20 @@ function compareJobIdsDescending(a, b) {
 
 /**
  * @param {Job[]} jobs
- * @param {{query?: string, fields?: string[], workingHours?: string[], orgTypes?: string[], center?: Coordinates, radiusKm?: number}} filters
+ * @param {{query?: string, locationQuery?: string, fields?: string[], workingHours?: string[], orgTypes?: string[], center?: Coordinates, radiusKm?: number}} filters
  */
-export function filterJobs(jobs, { query = '', fields = [], workingHours = [], orgTypes = [], center, radiusKm = 0 }) {
+export function filterJobs(jobs, { query = '', locationQuery = '', fields = [], workingHours = [], orgTypes = [], center, radiusKm = 0 }) {
   const matchesTitle = createTitleMatcher(query);
+  const matchesLocation = createLocationMatcher(locationQuery);
   const selectedFields = new Set(fields);
   const selectedHours = new Set(workingHours);
   const selectedOrgTypes = new Set(orgTypes);
   const matches = jobs.filter(job => (!selectedFields.size || selectedFields.has(job.jobField ?? '')) &&
     (!selectedHours.size || job.workingHours.some(time => selectedHours.has(time))) &&
     (!selectedOrgTypes.size || selectedOrgTypes.has(job.orgType)) &&
-    matchesTitle(job));
+    matchesTitle(job) &&
+    (matchesLocation(job.location) || matchesLocation(job.unit?.address) ||
+      matchesLocation(job.unit?.coordinateAddress)));
   if (!center) return matches.sort(compareJobIdsDescending);
 
   return matches.flatMap(job => {

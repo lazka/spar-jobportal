@@ -37,6 +37,40 @@ await test('job cards prefer the unit address and fall back to the listing locat
   assert.equal(jobLocation(jobs[2]), '');
 });
 
+await test('location search matches listing locations and addresses independently of map coverage', () => {
+  const openings = normalizeJobs([
+    { id: 1, title: 'Feinkost', location: 'Ottakring',
+      unit: { address: 'Thaliastraße 21, 1160 Wien', coordinates: vienna } },
+    { id: 2, title: 'Kassa', location: 'Wien', unit: { address: 'Wien' } },
+    { id: 3, title: 'Kassa', location: 'Pöchlarn',
+      unit: { address: 'Wiener Straße 10, 3380 Pöchlarn' } },
+    { id: 4, title: 'Kassa', location: '1180 Wien', unit: { address: 'Neustift, 1190 Wien' } },
+  ]);
+
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'WIEN' }), [openings[3], openings[1], openings[0]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'Ottakring' }), [openings[0]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'Wien, 1160' }), [openings[0]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: '3380 Pochlarn' }), [openings[2]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'Poechlarn' }), [openings[2]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: '1180 Neustift' }), []);
+  assert.deepEqual(filterJobs(openings, { query: 'Feinkost', locationQuery: 'Wien' }), [openings[0]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'Wien', center: vienna, radiusKm: 5 }), [openings[0]]);
+});
+
+await test('location search also matches the verified address spelling', () => {
+  const [opening] = normalizeJobs([{
+    location: '8010 Graz',
+    unit: {
+      address: 'Conr. v. Hötzendorf Straße 37A, 8010 Graz',
+      coordinateAddress: 'Conrad-v.-Hötzendorf-Straße 37a, 8010 Graz',
+    },
+  }]);
+
+  assert.deepEqual(filterJobs([opening], { locationQuery: 'Conrad-v.-Hötzendorf-Straße 37a' }), [opening]);
+  assert.deepEqual(filterJobs([opening], { locationQuery: 'Conr. v. Hötzendorf Straße 37A' }), [opening]);
+  assert.equal(jobLocation(opening), opening.unit?.address);
+});
+
 await test('weekly hours keep the wording from titles, including bare Std. and source typos', () => {
   const openings = normalizeJobs([
     { title: 'Mitarbeiter Kassa, 20 bis 38,50 Std./Woche, IM07', employmentType: 'Teilzeit / Vollzeit' },

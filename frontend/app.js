@@ -137,8 +137,10 @@ window.addEventListener('DOMContentLoaded', async () => {
   /** @type {number | undefined} */
   let debounce;
   const search = control('search', HTMLInputElement);
+  const locationSearch = control('location-search', HTMLInputElement);
   const suggestionButton = control('job-query-suggestion', HTMLButtonElement);
   const clearKeyword = control('clear-keyword', HTMLButtonElement);
+  const clearLocationSearch = control('clear-location-search', HTMLButtonElement);
   const field = createMultiSelect('field', 'allFields', refreshFilters);
   const employment = createMultiSelect('employment', 'allEmployment', refreshFilters);
   const organisation = createMultiSelect('organisation', 'allOrganisations', refreshFilters);
@@ -237,6 +239,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     }
     const displayedJobs = selected && site ? site.jobs : visibleJobs;
     clearKeyword.hidden = !search.value;
+    clearLocationSearch.hidden = !locationSearch.value;
     field.renderSummary();
     employment.renderSummary();
     organisation.renderSummary();
@@ -276,6 +279,11 @@ window.addEventListener('DOMContentLoaded', async () => {
     const keyword = search.value.trim();
     if (keyword) pills.push({ label: `“${keyword}”`, remove: () => {
       search.value = '';
+      refreshFilters();
+    } });
+    const locationQuery = locationSearch.value.trim();
+    if (locationQuery) pills.push({ label: t('locationFilter', { query: locationQuery }), remove: () => {
+      locationSearch.value = '';
       refreshFilters();
     } });
 
@@ -338,6 +346,7 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   function jobFilters() {
     return {
+      locationQuery: locationSearch.value.trim(),
       fields: field.values(),
       workingHours: employment.values(),
       orgTypes: organisation.values()
@@ -445,21 +454,23 @@ window.addEventListener('DOMContentLoaded', async () => {
   if (lastUpdated) window.setInterval(renderLastUpdated, 60_000);
   renderJobFilters();
   filters.addEventListener('submit', event => event.preventDefault());
-  search.addEventListener('input', () => {
-    clearKeyword.hidden = !search.value;
-    suggestionButton.hidden = true;
-    window.clearTimeout(debounce);
-    debounce = window.setTimeout(applyFilters, 160);
-  });
+  for (const [input, clear] of [[search, clearKeyword], [locationSearch, clearLocationSearch]]) {
+    input.addEventListener('input', () => {
+      clear.hidden = !input.value;
+      suggestionButton.hidden = true;
+      window.clearTimeout(debounce);
+      debounce = window.setTimeout(applyFilters, 160);
+    });
+    clear.addEventListener('click', () => {
+      input.value = '';
+      input.focus();
+      refreshFilters();
+    });
+  }
   suggestionButton.addEventListener('click', () => {
     search.value = suggestionButton.value;
     refreshFilters();
     (filters.hidden ? $('jobs-title') : search).focus();
-  });
-  clearKeyword.addEventListener('click', () => {
-    search.value = '';
-    search.focus();
-    refreshFilters();
   });
   resetAllFilters.addEventListener('click', () => {
     selected = null;

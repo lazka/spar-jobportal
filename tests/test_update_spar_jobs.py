@@ -107,6 +107,7 @@ class UpdateTests(unittest.TestCase):
         known, unknown = dataset["jobs"]
         self.assertEqual(known["unit"]["coordinates"], [47, 15])
         self.assertEqual(known["unit"]["orgType"], "SPAR")
+        self.assertNotIn("coordinateAddress", known["unit"])
         self.assertNotIn("addressSourceJobId", known["unit"])
         self.assertEqual(known["title"], "Originaltitel (m/w/d)")
         self.assertNotIn("applicationUrl", known)
@@ -452,6 +453,7 @@ class UpdateTests(unittest.TestCase):
         dataset = updater.read_object(updater.OUTPUT)
         self.assertEqual(dataset["lastUpdated"], "2026-11-26T08:00:00+00:00")
         self.assertEqual(dataset["jobs"][0]["unit"]["coordinates"], [48, 14])
+        self.assertNotIn("coordinateAddress", dataset["jobs"][0]["unit"])
 
     def test_offline_maintenance_migrates_older_output_only_once(self):
         updater.save_json(updater.OUTPUT, [])
@@ -482,9 +484,26 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual([call.args[1] for call in geocode.call_args_list], ["First site"])
         jobs = updater.read_object(updater.OUTPUT)["jobs"]
         self.assertEqual([job["unit"]["coordinates"] for job in jobs], [[47, 15], None, [47, 15]])
+        self.assertEqual(
+            [job["unit"]["coordinateAddress"] for job in jobs],
+            ["First site", "Deferred site", "First site"],
+        )
 
 
 class LocationLookupTests(unittest.TestCase):
+    def test_lookup_address_correction_is_exported_alongside_the_source_address(self):
+        corrected = "Conrad-v.-Hötzendorf-Straße 37a, 8010 Graz"
+        source = "Conr. v. Hötzendorf Straße 37A, 8010 Graz"
+        unit = locations.resolve_unit(
+            {"id": 161339},
+            {"161339": {"address": f"{source}, Österreich"}},
+            {"161339": {"address": corrected}},
+            {corrected.casefold(): {"status": "matched", "latitude": 47, "longitude": 15}},
+        )
+        self.assertEqual(unit["address"], source)
+        self.assertEqual(unit["coordinateAddress"], corrected)
+        self.assertEqual(unit["coordinates"], [47, 15])
+
     def test_coordinate_values_must_be_numeric_and_in_range(self):
         self.assertIsNone(locations.coordinates({"latitude": True, "longitude": 14}))
         self.assertIsNone(locations.coordinates({"latitude": 91, "longitude": 14}))

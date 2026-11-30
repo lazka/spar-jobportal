@@ -70,6 +70,7 @@ const CONTEXT_TERMS = TITLE_SYNONYMS.flatMap(group => group.withTerm ? [group.wi
 const KNOWN_GENDERED_ROLES = ['backer', 'konditor', 'verkaufer'];
 const GENDER_COLON = /(\p{L}+):(?=in(?:nen)?(?![\p{L}\p{N}]))/gu;
 const QUERY_WORD = /[^\s\p{Pd}]+/gu;
+const LOCATION_WORD = /[\p{L}\p{N}]+/gu;
 const TITLE_CONJUNCTION = /(?<![\p{L}\p{N}])(?:und|&)(?![\p{L}\p{N}])/u;
 /** @type {Record<string, string>} */
 const UMLAUT_DIGRAPHS = { ä: 'ae', ö: 'oe', ü: 'ue' };
@@ -168,6 +169,22 @@ export function createTitleMatcher(query) {
   const terms = queryTerms(query);
   /** @param {SearchableTitle} job */
   return job => terms.every(term => term.matches(job));
+}
+
+/** @param {string} query */
+export function createLocationMatcher(query) {
+  const terms = normalizeSearch(query).match(LOCATION_WORD);
+  if (!terms) return () => true;
+  const spelledTerms = normalizeSpelledUmlauts(query).match(LOCATION_WORD);
+  /** @param {string | null | undefined} location */
+  return location => {
+    if (!location) return false;
+    // Whole words keep a search for Wien from matching Wiener Straße in another town.
+    const words = normalizeSearch(location).match(LOCATION_WORD);
+    if (words && terms.every(term => words.includes(term))) return true;
+    const spelledWords = normalizeSpelledUmlauts(location).match(LOCATION_WORD);
+    return !!spelledWords && !!spelledTerms && spelledTerms.every(term => spelledWords.includes(term));
+  };
 }
 
 /**

@@ -155,7 +155,7 @@ button.filter-pill {
   height: 1rem;
 }
 #filters {
-  grid-template-columns: minmax(12rem, 2.5fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(12rem, 1.5fr)) repeat(2, minmax(0, 1fr));
   padding-top: 0;
 }
 #show-unmapped { grid-column: 1 / -1; justify-self: start; }
@@ -732,7 +732,6 @@ body:has(.map-fullscreen[open]) { overflow: hidden; }
 
 @media (max-width: 960px) {
   #filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .keyword-field { grid-column: 1 / -1; }
 }
 
 @media (max-width: 760px) {
@@ -746,7 +745,7 @@ body:has(.map-fullscreen[open]) { overflow: hidden; }
 @media (max-width: 550px) {
   .intro { padding-top: 1.1rem; }
   .filters, .advanced-toggle, #place-status:not(:empty) { padding-inline: .75rem; }
-  #filters .multi-select-filter { grid-column: 1 / -1; }
+  #filters :is(.keyword-field, .multi-select-filter) { grid-column: 1 / -1; }
   .nearby { grid-template-columns: minmax(6rem, 28%) minmax(0, 1fr); }
   #field-options { width: 100%; }
   #find-place { grid-column: 1 / -1; justify-self: end; margin-block-start: .375rem; }

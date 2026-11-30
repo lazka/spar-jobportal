@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T07:52:44+00:00",
+  "lastUpdated": "2026-11-30T08:04:53+00:00",
   "jobs": [
     {
       "id": 8104,
@@ -90,6 +90,7 @@
           47.8645007,
           13.1301286
         ],
+        "coordinateAddress": "Wiener Straße 2, 5301 Eugendorf",
         "relatedShop": {
           "bnr": "2479",
           "shopType": "EUROSPAR",
@@ -282,6 +283,7 @@
           48.254689,
           16.4086322
         ],
+        "coordinateAddress": "Donaufelder Straße 2, 1210 Wien",
         "relatedShop": {
           "bnr": "4861",
           "shopType": "SPAR Supermarkt",
@@ -378,6 +380,7 @@
           47.4156799,
           16.4061159
         ],
+        "coordinateAddress": "SPAR Lockenhaus",
         "relatedShop": {
           "bnr": "7573",
           "shopType": "SPAR Supermarkt",
@@ -402,6 +405,7 @@
           47.0206615,
           9.972915
         ],
+        "coordinateAddress": "Galgenulerstraße 3a, 6791 St. Gallenkirch",
         "relatedShop": {
           "bnr": "1259",
           "shopType": "SPAR Supermarkt",
@@ -794,6 +798,7 @@
           47.0206615,
           9.972915
         ],
+        "coordinateAddress": "Galgenulerstraße 3a, 6791 St. Gallenkirch",
         "relatedShop": {
           "bnr": "1259",
           "shopType": "SPAR Supermarkt",
@@ -866,6 +871,7 @@
           47.376499,
           13.126075
         ],
+        "coordinateAddress": "Mühlbach 60, 5505 Mühlbach am Hochkönig",
         "relatedShop": {
           "bnr": "2622",
           "shopType": "SPAR Markt",
@@ -890,6 +896,7 @@
           47.376499,
           13.126075
         ],
+        "coordinateAddress": "Mühlbach 60, 5505 Mühlbach am Hochkönig",
         "relatedShop": {
           "bnr": "2622",
           "shopType": "SPAR Markt",
@@ -1142,6 +1149,7 @@
           47.9576098,
           16.8350809
         ],
+        "coordinateAddress": "Wiener Straße 65, 7100 Neusiedl",
         "relatedShop": {
           "bnr": "4312",
           "shopType": "EUROSPAR",
@@ -1454,6 +1462,7 @@
           47.2355027,
           9.5972288
         ],
+        "coordinateAddress": "Leonhardsplatz 4, 6800 Feldkirch",
         "relatedShop": {
           "bnr": "8510",
           "shopType": "INTERSPAR",
@@ -1718,6 +1727,7 @@
           46.8307802,
           12.8025975
         ],
+        "coordinateAddress": "Glocknerstraße 1, 9990 Lienz-Nussdorf",
         "relatedShop": {
           "bnr": "8830",
           "shopType": "INTERSPAR",
@@ -1742,6 +1752,7 @@
           46.8307802,
           12.8025975
         ],
+        "coordinateAddress": "Glocknerstraße 1, 9990 Lienz-Nussdorf",
         "relatedShop": {
           "bnr": "8830",
           "shopType": "INTERSPAR",
@@ -2318,6 +2329,7 @@
           48.2232393,
           15.6384765
         ],
+        "coordinateAddress": "Dr. Adolf-Schärf-Straße 5, 3107 St. Pölten",
         "relatedShop": {
           "bnr": "8280",
           "shopType": "INTERSPAR",
@@ -2342,6 +2354,7 @@
           48.2563091,
           14.2859203
         ],
+        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
         "relatedShop": {
           "bnr": "8780",
           "shopType": "INTERSPAR",
@@ -2366,6 +2379,7 @@
           48.2563091,
           14.2859203
         ],
+        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
         "relatedShop": {
           "bnr": "8780",
           "shopType": "INTERSPAR",
@@ -2606,6 +2620,7 @@
           48.2563091,
           14.2859203
         ],
+        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
         "relatedShop": {
           "bnr": "8781",
           "shopType": "Restaurant",
@@ -2934,6 +2949,7 @@
           47.4684458,
           15.3450225
         ],
+        "coordinateAddress": "Seestraße 1, 8642 St. Lorenzen im Mürztal",
         "relatedShop": {
           "bnr": "5403",
           "shopType": "SPAR Supermarkt",
@@ -2982,6 +2998,7 @@
           47.4099685,
           15.2534172
         ],
+        "coordinateAddress": "Oberdorfer Straße 26, 8600 Bruck an der Mur",
         "relatedShop": {
           "bnr": "5624",
           "shopType": "SPAR Supermarkt",
@@ -3558,6 +3575,7 @@
           47.0340443,
           15.4172657
         ],
+        "coordinateAddress": "Weblinger Gürtel 25, 8054 Graz",
         "relatedShop": null
       }
     },
@@ -3706,6 +3724,7 @@
           47.9576098,
           16.8350809
         ],
+        "coordinateAddress": "Wiener Straße 65, 7100 Neusiedl",
         "relatedShop": {
           "bnr": "4312",
           "shopType": "EUROSPAR",
@@ -3774,6 +3793,7 @@
           47.0786882,
           14.4239662
         ],
+        "coordinateAddress": "Wiener Straße 24, 8820 Neumarkt",
         "relatedShop": {
           "bnr": "5332",
           "shopType": "SPAR Supermarkt",
@@ -4542,6 +4562,7 @@
           46.6326644,
           14.3292906
         ],
+        "coordinateAddress": "Paul-Gerhardt-Straße 18, 9020 Klagenfurt",
         "relatedShop": {
           "bnr": "6483",
           "shopType": "SPAR Supermarkt",
@@ -4566,6 +4587,7 @@
           46.6326644,
           14.3292906
         ],
+        "coordinateAddress": "Paul-Gerhardt-Straße 18, 9020 Klagenfurt",
         "relatedShop": {
           "bnr": "6483",
           "shopType": "SPAR Supermarkt",
@@ -4730,6 +4752,7 @@
           46.5975327827,
           13.9536237717
         ],
+        "coordinateAddress": "Landesstraße 45, 9241 Wernberg",
         "relatedShop": null
       }
     },
@@ -4834,6 +4857,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -5254,6 +5278,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -5274,6 +5299,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -5314,6 +5340,7 @@
           47.2660527,
           11.4040991
         ],
+        "coordinateAddress": "Museumstraße 38, 6021 Innsbruck",
         "relatedShop": null
       }
     },
@@ -5450,6 +5477,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -5542,6 +5570,7 @@
           47.2547266,
           12.2826269
         ],
+        "coordinateAddress": "Wildkogelbahnstraße 315, 5741 Neukirchen",
         "relatedShop": {
           "bnr": "2278",
           "shopType": "SPAR Supermarkt",
@@ -5566,6 +5595,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -5614,6 +5644,7 @@
           47.4467875,
           11.8852592
         ],
+        "coordinateAddress": "Zentrum 32, 6233 Kramsach",
         "relatedShop": {
           "bnr": "2165",
           "shopType": "SPAR Supermarkt",
@@ -5710,6 +5741,7 @@
           46.887422,
           10.5016068
         ],
+        "coordinateAddress": "Nauders 561, 6543 Nauders",
         "relatedShop": {
           "bnr": "2508",
           "shopType": "SPAR Supermarkt",
@@ -5830,6 +5862,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -5926,6 +5959,7 @@
           47.1431793,
           10.5723388
         ],
+        "coordinateAddress": "Urichstraße 43, 6500 Landeck",
         "relatedShop": {
           "bnr": "2058",
           "shopType": "SPAR Supermarkt",
@@ -6102,6 +6136,7 @@
           47.2660527,
           11.4040991
         ],
+        "coordinateAddress": "Museumstraße 38, 6021 Innsbruck",
         "relatedShop": null
       }
     },
@@ -6162,6 +6197,7 @@
           47.8137902,
           13.0257034
         ],
+        "coordinateAddress": "Schumacherstraße 15, 5020 Salzburg-Lehen",
         "relatedShop": null
       }
     },
@@ -6298,6 +6334,7 @@
           47.4467875,
           11.8852592
         ],
+        "coordinateAddress": "Zentrum 32, 6233 Kramsach",
         "relatedShop": {
           "bnr": "2165",
           "shopType": "SPAR Supermarkt",
@@ -6370,6 +6407,7 @@
           47.3186267,
           11.8649188
         ],
+        "coordinateAddress": "Dorfstraße 81, 6271 Uderns",
         "relatedShop": {
           "bnr": "2525",
           "shopType": "SPAR Supermarkt",
@@ -6394,6 +6432,7 @@
           47.3186267,
           11.8649188
         ],
+        "coordinateAddress": "Dorfstraße 81, 6271 Uderns",
         "relatedShop": {
           "bnr": "2525",
           "shopType": "SPAR Supermarkt",
@@ -6466,6 +6505,7 @@
           46.887422,
           10.5016068
         ],
+        "coordinateAddress": "Nauders 561, 6543 Nauders",
         "relatedShop": {
           "bnr": "2508",
           "shopType": "SPAR Supermarkt",
@@ -6586,6 +6626,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -6658,6 +6699,7 @@
           47.1431793,
           10.5723388
         ],
+        "coordinateAddress": "Urichstraße 43, 6500 Landeck",
         "relatedShop": {
           "bnr": "2058",
           "shopType": "SPAR Supermarkt",
@@ -6754,6 +6796,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -6850,6 +6893,7 @@
           47.121749,
           11.4502744
         ],
+        "coordinateAddress": "Statz 90, 6143 Matrei am Brenner",
         "relatedShop": {
           "bnr": "2055",
           "shopType": "SPAR Supermarkt",
@@ -6874,6 +6918,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -6894,6 +6939,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -7334,6 +7380,7 @@
           47.5021985,
           9.7461442
         ],
+        "coordinateAddress": "Leutbühel 2, 6900 Bregenz",
         "relatedShop": {
           "bnr": "1225",
           "shopType": "SPAR Supermarkt",
@@ -7502,6 +7549,7 @@
           47.0206615,
           9.972915
         ],
+        "coordinateAddress": "Galgenulerstraße 3a, 6791 St. Gallenkirch",
         "relatedShop": {
           "bnr": "1259",
           "shopType": "SPAR Supermarkt",
@@ -8490,6 +8538,7 @@
           48.70618797983461,
           16.138393126849785
         ],
+        "coordinateAddress": "Hadres 375, 2061 Hadres, Österreich",
         "relatedShop": {
           "bnr": "7625",
           "shopType": "EUROSPAR",
@@ -8514,6 +8563,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -8554,6 +8604,7 @@
           48.70618797983461,
           16.138393126849785
         ],
+        "coordinateAddress": "Hadres 375, 2061 Hadres, Österreich",
         "relatedShop": {
           "bnr": "7625",
           "shopType": "EUROSPAR",
@@ -8602,6 +8653,7 @@
           48.70618797983461,
           16.138393126849785
         ],
+        "coordinateAddress": "Hadres 375, 2061 Hadres, Österreich",
         "relatedShop": {
           "bnr": "7625",
           "shopType": "EUROSPAR",
@@ -8626,6 +8678,7 @@
           48.70618797983461,
           16.138393126849785
         ],
+        "coordinateAddress": "Hadres 375, 2061 Hadres, Österreich",
         "relatedShop": {
           "bnr": "7625",
           "shopType": "EUROSPAR",
@@ -8814,6 +8867,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -9918,6 +9972,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -10010,6 +10065,7 @@
           48.3640051,
           14.0231687
         ],
+        "coordinateAddress": "Abelstraße 8, 4082 Aschach an der Donau",
         "relatedShop": {
           "bnr": "3720",
           "shopType": "SPAR Supermarkt",
@@ -10058,6 +10114,7 @@
           47.1618043,
           16.1652788
         ],
+        "coordinateAddress": "Wiener Straße 6, 7551 Stegersbach",
         "relatedShop": {
           "bnr": "5351",
           "shopType": "SPAR Supermarkt",
@@ -10594,6 +10651,7 @@
           46.9167669,
           12.3311124
         ],
+        "coordinateAddress": "Unterrotte 60, 9963 St. Jakob in Defereggen",
         "relatedShop": {
           "bnr": "6447",
           "shopType": "SPAR Supermarkt",
@@ -10666,6 +10724,7 @@
           47.06088,
           15.4447675
         ],
+        "coordinateAddress": "Conrad-v.-Hötzendorf-Straße 37a, 8010 Graz",
         "relatedShop": {
           "bnr": "5389",
           "shopType": "SPAR Supermarkt",
@@ -10690,6 +10749,7 @@
           47.06088,
           15.4447675
         ],
+        "coordinateAddress": "Conrad-v.-Hötzendorf-Straße 37a, 8010 Graz",
         "relatedShop": {
           "bnr": "5389",
           "shopType": "SPAR Supermarkt",
@@ -11094,6 +11154,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -11470,6 +11531,7 @@
           47.121749,
           11.4502744
         ],
+        "coordinateAddress": "Statz 90, 6143 Matrei am Brenner",
         "relatedShop": {
           "bnr": "2055",
           "shopType": "SPAR Supermarkt",
@@ -11926,6 +11988,7 @@
           48.3307841,
           14.2550071
         ],
+        "coordinateAddress": "Nöbauerstraße 2, 4040 Gramastetten",
         "relatedShop": {
           "bnr": "3540",
           "shopType": "EUROSPAR",
@@ -12118,6 +12181,7 @@
           48.1669454,
           14.5146074
         ],
+        "coordinateAddress": "Werkstraße 34, 4300 St. Valentin",
         "relatedShop": {
           "bnr": "3443",
           "shopType": "EUROSPAR",
@@ -12166,6 +12230,7 @@
           48.1669454,
           14.5146074
         ],
+        "coordinateAddress": "Werkstraße 34, 4300 St. Valentin",
         "relatedShop": {
           "bnr": "3443",
           "shopType": "EUROSPAR",
@@ -12238,6 +12303,7 @@
           48.2629067,
           16.452425
         ],
+        "coordinateAddress": "Wagramer Straße 195, 1210 Wien",
         "relatedShop": {
           "bnr": "8940",
           "shopType": "INTERSPAR",
@@ -12374,6 +12440,7 @@
           48.1669454,
           14.5146074
         ],
+        "coordinateAddress": "Werkstraße 34, 4300 St. Valentin",
         "relatedShop": {
           "bnr": "3443",
           "shopType": "EUROSPAR",
@@ -12538,6 +12605,7 @@
           46.6326644,
           14.3292906
         ],
+        "coordinateAddress": "Paul-Gerhardt-Straße 18, 9020 Klagenfurt",
         "relatedShop": {
           "bnr": "6483",
           "shopType": "SPAR Supermarkt",
@@ -13318,6 +13386,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -13434,6 +13503,7 @@
           48.2062066,
           16.3849659
         ],
+        "coordinateAddress": "Landstrasser Hauptstraße 1b, 1030 Wien",
         "relatedShop": {
           "bnr": "8300",
           "shopType": "INTERSPAR",
@@ -13458,6 +13528,7 @@
           48.2062066,
           16.3849659
         ],
+        "coordinateAddress": "Landstrasser Hauptstraße 1b, 1030 Wien",
         "relatedShop": {
           "bnr": "8300",
           "shopType": "INTERSPAR",
@@ -13550,6 +13621,7 @@
           46.5975327827,
           13.9536237717
         ],
+        "coordinateAddress": "Landesstraße 45, 9241 Wernberg",
         "relatedShop": null
       }
     },
@@ -13774,6 +13846,7 @@
           47.0839456,
           15.4245058
         ],
+        "coordinateAddress": "Floßlendstraße 3, 8020 Graz",
         "relatedShop": {
           "bnr": "5648",
           "shopType": "SPAR Supermarkt",
@@ -13798,6 +13871,7 @@
           47.0839456,
           15.4245058
         ],
+        "coordinateAddress": "Floßlendstraße 3, 8020 Graz",
         "relatedShop": {
           "bnr": "5648",
           "shopType": "SPAR Supermarkt",
@@ -13942,6 +14016,7 @@
           48.2748479,
           13.7309911
         ],
+        "coordinateAddress": "Schulstraße 19, 4720 Neumarkt",
         "relatedShop": {
           "bnr": "3754",
           "shopType": "SPAR Supermarkt",
@@ -15222,6 +15297,7 @@
           48.3640051,
           14.0231687
         ],
+        "coordinateAddress": "Abelstraße 8, 4082 Aschach an der Donau",
         "relatedShop": {
           "bnr": "3720",
           "shopType": "SPAR Supermarkt",
@@ -15318,6 +15394,7 @@
           48.2563091,
           14.2859203
         ],
+        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
         "relatedShop": null
       }
     },
@@ -15642,6 +15719,7 @@
           46.6326644,
           14.3292906
         ],
+        "coordinateAddress": "Paul-Gerhardt-Straße 18, 9020 Klagenfurt",
         "relatedShop": {
           "bnr": "6483",
           "shopType": "SPAR Supermarkt",
@@ -16054,6 +16132,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -16158,6 +16237,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -16414,6 +16494,7 @@
           47.7974915,
           13.0339046
         ],
+        "coordinateAddress": "Neutorstraße 21, 5020 Salzburg",
         "relatedShop": {
           "bnr": "2665",
           "shopType": "SPAR Supermarkt",
@@ -16462,6 +16543,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -16526,6 +16608,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -16642,6 +16725,7 @@
           48.2629067,
           16.452425
         ],
+        "coordinateAddress": "Wagramer Straße 195, 1210 Wien",
         "relatedShop": {
           "bnr": "8940",
           "shopType": "INTERSPAR",
@@ -17174,6 +17258,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -18098,6 +18183,7 @@
           47.4254349,
           12.8463784
         ],
+        "coordinateAddress": "Mühlbachweg 9, 5760 Saalfelden",
         "relatedShop": {
           "bnr": "2438",
           "shopType": "SPAR Supermarkt",
@@ -18706,6 +18792,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -18794,6 +18881,7 @@
           47.2355027,
           9.5972288
         ],
+        "coordinateAddress": "Leonhardsplatz 4, 6800 Feldkirch",
         "relatedShop": {
           "bnr": "8510",
           "shopType": "INTERSPAR",
@@ -18818,6 +18906,7 @@
           47.2355027,
           9.5972288
         ],
+        "coordinateAddress": "Leonhardsplatz 4, 6800 Feldkirch",
         "relatedShop": {
           "bnr": "8510",
           "shopType": "INTERSPAR",
@@ -18914,6 +19003,7 @@
           48.1669454,
           14.5146074
         ],
+        "coordinateAddress": "Werkstraße 34, 4300 St. Valentin",
         "relatedShop": {
           "bnr": "3443",
           "shopType": "EUROSPAR",
@@ -19506,6 +19596,7 @@
           48.3319222,
           14.6192546
         ],
+        "coordinateAddress": "Pregartener Straße 1a, 4284 Tragwein",
         "relatedShop": {
           "bnr": "3192",
           "shopType": "SPAR Supermarkt",
@@ -19714,6 +19805,7 @@
           47.8137902,
           13.0257034
         ],
+        "coordinateAddress": "Schumacherstraße 15, 5020 Salzburg-Lehen",
         "relatedShop": null
       }
     },
@@ -20278,6 +20370,7 @@
           47.2355027,
           9.5972288
         ],
+        "coordinateAddress": "Leonhardsplatz 4, 6800 Feldkirch",
         "relatedShop": {
           "bnr": "8510",
           "shopType": "INTERSPAR",
@@ -20514,6 +20607,7 @@
           48.2284301,
           16.3021917
         ],
+        "coordinateAddress": "Dornbacher Straße 40, 1170 Wien",
         "relatedShop": {
           "bnr": "4984",
           "shopType": "SPAR Supermarkt",
@@ -20678,6 +20772,7 @@
           47.8137902,
           13.0257034
         ],
+        "coordinateAddress": "Schumacherstraße 15, 5020 Salzburg-Lehen",
         "relatedShop": null
       }
     },
@@ -21006,6 +21101,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -21586,6 +21682,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -21790,6 +21887,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -21810,6 +21908,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -21854,6 +21953,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -21962,6 +22062,7 @@
           47.376499,
           13.126075
         ],
+        "coordinateAddress": "Mühlbach 60, 5505 Mühlbach am Hochkönig",
         "relatedShop": {
           "bnr": "2622",
           "shopType": "SPAR Markt",
@@ -22010,6 +22111,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -22074,6 +22176,7 @@
           47.2760338,
           11.4757041
         ],
+        "coordinateAddress": "Innsbruckerstraße 83, 6060 Hall in Tirol",
         "relatedShop": {
           "bnr": "2109",
           "shopType": "EUROSPAR",
@@ -22426,6 +22529,7 @@
           47.8645007,
           13.1301286
         ],
+        "coordinateAddress": "Wiener Straße 2, 5301 Eugendorf",
         "relatedShop": {
           "bnr": "2479",
           "shopType": "EUROSPAR",
@@ -22802,6 +22906,7 @@
           46.595808,
           13.8360028
         ],
+        "coordinateAddress": "Kärntner Straße 34, 9500 Villach",
         "relatedShop": null
       }
     },
@@ -22846,6 +22951,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -23186,6 +23292,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -23206,6 +23313,7 @@
           47.2760338,
           11.4757041
         ],
+        "coordinateAddress": "Innsbruckerstraße 83, 6060 Hall in Tirol",
         "relatedShop": {
           "bnr": "2109",
           "shopType": "EUROSPAR",
@@ -23230,6 +23338,7 @@
           46.8307802,
           12.8025975
         ],
+        "coordinateAddress": "Glocknerstraße 1, 9990 Lienz-Nussdorf",
         "relatedShop": null
       }
     },
@@ -23370,6 +23479,7 @@
           47.0786882,
           14.4239662
         ],
+        "coordinateAddress": "Wiener Straße 24, 8820 Neumarkt",
         "relatedShop": {
           "bnr": "5332",
           "shopType": "SPAR Supermarkt",
@@ -23538,6 +23648,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -23586,6 +23697,7 @@
           46.5975327827,
           13.9536237717
         ],
+        "coordinateAddress": "Landesstraße 45, 9241 Wernberg",
         "relatedShop": null
       }
     },
@@ -23926,6 +24038,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -23950,6 +24063,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -23998,6 +24112,7 @@
           46.765057,
           14.371046
         ],
+        "coordinateAddress": "Völkermarkter Straße 38, 9300 St. Veit / Glan",
         "relatedShop": null
       }
     },
@@ -24018,6 +24133,7 @@
           46.765057,
           14.371046
         ],
+        "coordinateAddress": "Völkermarkter Straße 38, 9300 St. Veit / Glan",
         "relatedShop": null
       }
     },
@@ -24062,6 +24178,7 @@
           47.3894028,
           9.7208179
         ],
+        "coordinateAddress": "Wallenmahd 46, 6850 Dornbirn",
         "relatedShop": null
       }
     },
@@ -24082,6 +24199,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -24102,6 +24220,7 @@
           46.99182,
           15.2114889
         ],
+        "coordinateAddress": "Steinberg 237a, 8563 Ligist",
         "relatedShop": {
           "bnr": "5409",
           "shopType": "SPAR Supermarkt",
@@ -24278,6 +24397,7 @@
           47.4300003,
           13.2132662
         ],
+        "coordinateAddress": "Südtirolerstraße 79a, 5500 Bischofshofen",
         "relatedShop": {
           "bnr": "2640",
           "shopType": "SPAR Supermarkt",
@@ -24350,6 +24470,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -24534,6 +24655,7 @@
           47.4467875,
           11.8852592
         ],
+        "coordinateAddress": "Zentrum 32, 6233 Kramsach",
         "relatedShop": {
           "bnr": "2165",
           "shopType": "SPAR Supermarkt",
@@ -24582,6 +24704,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -24606,6 +24729,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -24654,6 +24778,7 @@
           47.0618449,
           15.4678076
         ],
+        "coordinateAddress": "Plüddemanngasse 85, 8010 Graz",
         "relatedShop": {
           "bnr": "5344",
           "shopType": "SPAR Supermarkt",
@@ -24798,6 +24923,7 @@
           47.4300003,
           13.2132662
         ],
+        "coordinateAddress": "Südtirolerstraße 79a, 5500 Bischofshofen",
         "relatedShop": {
           "bnr": "2640",
           "shopType": "SPAR Supermarkt",
@@ -25110,6 +25236,7 @@
           47.4497778,
           12.1547945
         ],
+        "coordinateAddress": "Brixentalerstraße 2, 6361 Hopfgarten",
         "relatedShop": {
           "bnr": "2175",
           "shopType": "SPAR Supermarkt",
@@ -25182,6 +25309,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -25326,6 +25454,7 @@
           47.2817043,
           11.1499091
         ],
+        "coordinateAddress": "Polling 201, 6404 Polling in Tirol",
         "relatedShop": {
           "bnr": "2835",
           "shopType": "SPAR Markt",
@@ -25398,6 +25527,7 @@
           46.6860378,
           14.3429158
         ],
+        "coordinateAddress": "Spar-Straße 1, 9063 Maria Saal",
         "relatedShop": null
       }
     },
@@ -25418,6 +25548,7 @@
           46.6860378,
           14.3429158
         ],
+        "coordinateAddress": "Spar-Straße 1, 9063 Maria Saal",
         "relatedShop": null
       }
     },
@@ -25534,6 +25665,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -25558,6 +25690,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -25606,6 +25739,7 @@
           47.4300003,
           13.2132662
         ],
+        "coordinateAddress": "Südtirolerstraße 79a, 5500 Bischofshofen",
         "relatedShop": {
           "bnr": "2640",
           "shopType": "SPAR Supermarkt",
@@ -25702,6 +25836,7 @@
           47.4497778,
           12.1547945
         ],
+        "coordinateAddress": "Brixentalerstraße 2, 6361 Hopfgarten",
         "relatedShop": {
           "bnr": "2175",
           "shopType": "SPAR Supermarkt",
@@ -25750,6 +25885,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -25798,6 +25934,7 @@
           47.3897848,
           12.133571
         ],
+        "coordinateAddress": "Kelchsau-Unterdorf 63a, 6361 Hopfgarten",
         "relatedShop": {
           "bnr": "2475",
           "shopType": "SPAR Markt",
@@ -25822,6 +25959,7 @@
           47.2817043,
           11.1499091
         ],
+        "coordinateAddress": "Polling 201, 6404 Polling in Tirol",
         "relatedShop": {
           "bnr": "2835",
           "shopType": "SPAR Markt",
@@ -26090,6 +26228,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26130,6 +26269,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26170,6 +26310,7 @@
           47.0786882,
           14.4239662
         ],
+        "coordinateAddress": "Wiener Straße 24, 8820 Neumarkt",
         "relatedShop": {
           "bnr": "5332",
           "shopType": "SPAR Supermarkt",
@@ -26242,6 +26383,7 @@
           47.4300003,
           13.2132662
         ],
+        "coordinateAddress": "Südtirolerstraße 79a, 5500 Bischofshofen",
         "relatedShop": {
           "bnr": "2640",
           "shopType": "SPAR Supermarkt",
@@ -26266,6 +26408,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -26290,6 +26433,7 @@
           47.5292967,
           12.4262673
         ],
+        "coordinateAddress": "Salzburgerstraße 29a, 6380 St. Johann",
         "relatedShop": {
           "bnr": "2213",
           "shopType": "EUROSPAR",
@@ -26386,6 +26530,7 @@
           47.4497778,
           12.1547945
         ],
+        "coordinateAddress": "Brixentalerstraße 2, 6361 Hopfgarten",
         "relatedShop": {
           "bnr": "2175",
           "shopType": "SPAR Supermarkt",
@@ -26594,6 +26739,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26614,6 +26760,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26654,6 +26801,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26674,6 +26822,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26774,6 +26923,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -26794,6 +26944,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -26834,6 +26985,7 @@
           47.8137902,
           13.0257034
         ],
+        "coordinateAddress": "Schumacherstraße 15, 5020 Salzburg-Lehen",
         "relatedShop": null
       }
     },
@@ -26874,6 +27026,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -26898,6 +27051,7 @@
           47.2875765,
           12.8114383
         ],
+        "coordinateAddress": "Kaprunerstraße 50, 5671 Bruck",
         "relatedShop": null
       }
     },
@@ -26918,6 +27072,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -26966,6 +27121,7 @@
           47.4300003,
           13.2132662
         ],
+        "coordinateAddress": "Südtirolerstraße 79a, 5500 Bischofshofen",
         "relatedShop": {
           "bnr": "2640",
           "shopType": "SPAR Supermarkt",
@@ -27058,6 +27214,7 @@
           46.8307802,
           12.8025975
         ],
+        "coordinateAddress": "Glocknerstraße 1, 9990 Lienz-Nussdorf",
         "relatedShop": null
       }
     },
@@ -27170,6 +27327,7 @@
           46.6326644,
           14.3292906
         ],
+        "coordinateAddress": "Paul-Gerhardt-Straße 18, 9020 Klagenfurt",
         "relatedShop": {
           "bnr": "6483",
           "shopType": "SPAR Supermarkt",
@@ -27434,6 +27592,7 @@
           46.6326644,
           14.3292906
         ],
+        "coordinateAddress": "Paul-Gerhardt-Straße 18, 9020 Klagenfurt",
         "relatedShop": {
           "bnr": "6483",
           "shopType": "SPAR Supermarkt",
@@ -27734,6 +27893,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -27754,6 +27914,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -27890,6 +28051,7 @@
           48.0306868,
           14.4111883
         ],
+        "coordinateAddress": "Leopold-Werndl-Straße 25, 4400 Steyr",
         "relatedShop": {
           "bnr": "3771",
           "shopType": "SPAR Supermarkt",
@@ -28246,6 +28408,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -28294,6 +28457,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -28318,6 +28482,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -28534,6 +28699,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -28558,6 +28724,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -28582,6 +28749,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -28606,6 +28774,7 @@
           47.3186267,
           11.8649188
         ],
+        "coordinateAddress": "Dorfstraße 81, 6271 Uderns",
         "relatedShop": {
           "bnr": "2525",
           "shopType": "SPAR Supermarkt",
@@ -28958,6 +29127,7 @@
           48.1232582,
           16.4598908
         ],
+        "coordinateAddress": "Brauhausstraße 92, 2320 Schwechat-Rannersdorf",
         "relatedShop": {
           "bnr": "4411",
           "shopType": "SPAR Supermarkt",
@@ -28982,6 +29152,7 @@
           48.1125917,
           16.2984667
         ],
+        "coordinateAddress": "Wiener Straße 123, 2345 Brunn am Gebirge",
         "relatedShop": {
           "bnr": "4273",
           "shopType": "SPAR Supermarkt",
@@ -29006,6 +29177,7 @@
           47.9319874,
           13.08038
         ],
+        "coordinateAddress": "Reintalstraße 1, 5162 Obertrum",
         "relatedShop": {
           "bnr": "2484",
           "shopType": "EUROSPAR",
@@ -29126,6 +29298,7 @@
           48.0426711,
           14.4068803
         ],
+        "coordinateAddress": "Wehrgrabengasse 18, 4400 Steyr",
         "relatedShop": {
           "bnr": "3447",
           "shopType": "SPAR Supermarkt",
@@ -29246,6 +29419,7 @@
           48.1232582,
           16.4598908
         ],
+        "coordinateAddress": "Brauhausstraße 92, 2320 Schwechat-Rannersdorf",
         "relatedShop": {
           "bnr": "4411",
           "shopType": "SPAR Supermarkt",
@@ -29342,6 +29516,7 @@
           47.121749,
           11.4502744
         ],
+        "coordinateAddress": "Statz 90, 6143 Matrei am Brenner",
         "relatedShop": {
           "bnr": "2055",
           "shopType": "SPAR Supermarkt",
@@ -29670,6 +29845,7 @@
           47.4375161,
           12.4008832
         ],
+        "coordinateAddress": "Jochberger Straße 66, 6370 Kitzbühel",
         "relatedShop": {
           "bnr": "2292",
           "shopType": "EUROSPAR",
@@ -29694,6 +29870,7 @@
           48.0829476,
           16.3923198
         ],
+        "coordinateAddress": "Lanzendorfer Straße 11, 2481 Achau",
         "relatedShop": {
           "bnr": "4864",
           "shopType": "SPAR Supermarkt",
@@ -29814,6 +29991,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -29834,6 +30012,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -29854,6 +30033,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -29874,6 +30054,7 @@
           48.2563091,
           14.2859203
         ],
+        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
         "relatedShop": null
       }
     },
@@ -30130,6 +30311,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -30198,6 +30380,7 @@
           48.0829476,
           16.3923198
         ],
+        "coordinateAddress": "Lanzendorfer Straße 11, 2481 Achau",
         "relatedShop": {
           "bnr": "4864",
           "shopType": "SPAR Supermarkt",
@@ -30270,6 +30453,7 @@
           47.5021985,
           9.7461442
         ],
+        "coordinateAddress": "Leutbühel 2, 6900 Bregenz",
         "relatedShop": {
           "bnr": "1225",
           "shopType": "SPAR Supermarkt",
@@ -30714,6 +30898,7 @@
           47.4866959,
           12.0537503
         ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "relatedShop": null
       }
     },
@@ -30734,6 +30919,7 @@
           47.2660527,
           11.4040991
         ],
+        "coordinateAddress": "Museumstraße 38, 6021 Innsbruck",
         "relatedShop": null
       }
     },
@@ -30954,6 +31140,7 @@
           48.2563091,
           14.2859203
         ],
+        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
         "relatedShop": null
       }
     },
@@ -30974,6 +31161,7 @@
           48.3001042,
           14.3189787
         ],
+        "coordinateAddress": "Industriezeile 76, 4020 Linz",
         "relatedShop": null
       }
     },
@@ -31042,6 +31230,7 @@
           47.7208602,
           14.330223
         ],
+        "coordinateAddress": "Pyhrnstraße 5, 4580 Windischgarsten",
         "relatedShop": {
           "bnr": "3765",
           "shopType": "SPAR Supermarkt",
@@ -31546,6 +31735,7 @@
           48.0426711,
           14.4068803
         ],
+        "coordinateAddress": "Wehrgrabengasse 18, 4400 Steyr",
         "relatedShop": {
           "bnr": "3447",
           "shopType": "SPAR Supermarkt",
@@ -31618,6 +31808,7 @@
           48.0306868,
           14.4111883
         ],
+        "coordinateAddress": "Leopold-Werndl-Straße 25, 4400 Steyr",
         "relatedShop": {
           "bnr": "3771",
           "shopType": "SPAR Supermarkt",
@@ -31714,6 +31905,7 @@
           48.1669454,
           14.5146074
         ],
+        "coordinateAddress": "Werkstraße 34, 4300 St. Valentin",
         "relatedShop": {
           "bnr": "3443",
           "shopType": "EUROSPAR",
@@ -31930,6 +32122,7 @@
           48.4644861,
           13.4357396
         ],
+        "coordinateAddress": "Passauer Straße 35, 4780 Schärding",
         "relatedShop": {
           "bnr": "3486",
           "shopType": "SPAR Supermarkt",
@@ -32266,6 +32459,7 @@
           48.0951512,
           13.6607291
         ],
+        "coordinateAddress": "Falkenweg 9, 4901 Ottnang am Hausruck",
         "relatedShop": {
           "bnr": "3527",
           "shopType": "EUROSPAR",
@@ -32938,6 +33132,7 @@
           48.3312099,
           14.3126223
         ],
+        "coordinateAddress": "Johann-Wilhelm-Klein-Straße 13, 4040 Linz",
         "relatedShop": {
           "bnr": "3767",
           "shopType": "SPAR Supermarkt",
@@ -33346,6 +33541,7 @@
           48.3307841,
           14.2550071
         ],
+        "coordinateAddress": "Nöbauerstraße 2, 4040 Gramastetten",
         "relatedShop": {
           "bnr": "3540",
           "shopType": "EUROSPAR",
@@ -33370,6 +33566,7 @@
           47.9174388,
           13.798295
         ],
+        "coordinateAddress": "Kursaalgasse 5, 4810 Gmunden",
         "relatedShop": {
           "bnr": "3742",
           "shopType": "SPAR Supermarkt",
@@ -33874,6 +34071,7 @@
           48.3640051,
           14.0231687
         ],
+        "coordinateAddress": "Abelstraße 8, 4082 Aschach an der Donau",
         "relatedShop": {
           "bnr": "3720",
           "shopType": "SPAR Supermarkt",
@@ -34078,6 +34276,7 @@
           48.2232393,
           15.6384765
         ],
+        "coordinateAddress": "Dr. Adolf-Schärf-Straße 5, 3107 St. Pölten",
         "relatedShop": null
       }
     },
@@ -34538,6 +34737,7 @@
           48.0829476,
           16.3923198
         ],
+        "coordinateAddress": "Lanzendorfer Straße 11, 2481 Achau",
         "relatedShop": {
           "bnr": "4864",
           "shopType": "SPAR Supermarkt",
@@ -34730,6 +34930,7 @@
           48.1125917,
           16.2984667
         ],
+        "coordinateAddress": "Wiener Straße 123, 2345 Brunn am Gebirge",
         "relatedShop": {
           "bnr": "4273",
           "shopType": "SPAR Supermarkt",
@@ -35810,6 +36011,7 @@
           47.3487214,
           11.8517798
         ],
+        "coordinateAddress": "Zillerweg 6, 6263 Fügen",
         "relatedShop": {
           "bnr": "2133",
           "shopType": "SPAR Supermarkt",
@@ -35834,6 +36036,7 @@
           47.3487214,
           11.8517798
         ],
+        "coordinateAddress": "Zillerweg 6, 6263 Fügen",
         "relatedShop": {
           "bnr": "2133",
           "shopType": "SPAR Supermarkt",
@@ -35858,6 +36061,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -35882,6 +36086,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -35906,6 +36111,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -35930,6 +36136,7 @@
           47.294684,
           11.8747317
         ],
+        "coordinateAddress": "Kaltenbacher Landstraße 28, 6272 Kaltenbach",
         "relatedShop": {
           "bnr": "2531",
           "shopType": "SPAR Supermarkt",
@@ -36074,6 +36281,7 @@
           47.9319874,
           13.08038
         ],
+        "coordinateAddress": "Reintalstraße 1, 5162 Obertrum",
         "relatedShop": {
           "bnr": "2484",
           "shopType": "EUROSPAR",
@@ -36122,6 +36330,7 @@
           47.423714,
           11.7479447
         ],
+        "coordinateAddress": "Dorfstraße 40, 6212 Maurach",
         "relatedShop": {
           "bnr": "2164",
           "shopType": "SPAR Supermarkt",
