@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T08:33:57+00:00",
+  "lastUpdated": "2026-11-30T19:30:50+00:00",
   "jobs": [
     {
       "id": 8104,
@@ -1204,54 +1204,6 @@
           "bnr": "4034",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-bruck-an-der-leitha-2460-eco-plus-park-4te-strasse"
-        }
-      }
-    },
-    {
-      "id": 7105,
-      "title": "Lehrling Feinkostfachverkauf mit Schwerpunkt Brot, Käse & Fisch (m/w/d) für unseren INTERSPAR-Markt, IM38",
-      "state": "Niederösterreich, Wien",
-      "location": "Albrechtstrasse, 115, 3400, Klosterneuburg, Österreich",
-      "jobField": "Lehrlinge",
-      "employmentType": "Vollzeit",
-      "start": "September 2027",
-      "unit": {
-        "id": 160898,
-        "name": "IM38 Klosterneuburg",
-        "orgType": "INTERSPAR",
-        "address": "Albrechtstrasse 115, 3400 Klosterneuburg",
-        "coordinates": [
-          48.3152153,
-          16.3133544
-        ],
-        "relatedShop": {
-          "bnr": "8380",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-klosterneuburg-3400-albrechtstrasse-115"
-        }
-      }
-    },
-    {
-      "id": 7103,
-      "title": "Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) für unseren INTERSPAR-Markt, IM38",
-      "state": "Niederösterreich, Wien",
-      "location": "Albrechtstrasse, 115, 3400, Klosterneuburg, Österreich",
-      "jobField": "Lehrlinge",
-      "employmentType": "Vollzeit",
-      "start": "September 2027",
-      "unit": {
-        "id": 160898,
-        "name": "IM38 Klosterneuburg",
-        "orgType": "INTERSPAR",
-        "address": "Albrechtstrasse 115, 3400 Klosterneuburg",
-        "coordinates": [
-          48.3152153,
-          16.3133544
-        ],
-        "relatedShop": {
-          "bnr": "8380",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-klosterneuburg-3400-albrechtstrasse-115"
         }
       }
     },
@@ -4100,6 +4052,30 @@
       }
     },
     {
+      "id": 8154,
+      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo- Graz, Waagner-Biro-Straße",
+      "state": "Steiermark",
+      "location": "8020",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "nach Absprache",
+      "unit": {
+        "id": 154521,
+        "name": "SM3-05-628 Waagner-Biro-Str.",
+        "orgType": "SPAR",
+        "address": "Waagner-Biro-Str. 84, 8020 Graz",
+        "coordinates": [
+          47.0787201,
+          15.4117747
+        ],
+        "relatedShop": {
+          "bnr": "5628",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-graz-8020-waagner-biro-strasse-84"
+        }
+      }
+    },
+    {
       "id": 7818,
       "title": "Filialleitung (m/w/d) 38,5 Std./Wo - Raum Wolfsberg/Völkermarkt",
       "state": "Kärnten",
@@ -5045,6 +5021,54 @@
           13.0680198
         ],
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8146,
+      "title": "Mitarbeiter Kassa (m/w/d), Geringfügig, IM31",
+      "state": "Wien",
+      "location": "Franz-Jonas-Platz, 6, 1210, Wien, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Geringfügig",
+      "start": "Jänner 2027",
+      "unit": {
+        "id": 159735,
+        "name": "IM31 Wien, 21.Bez, Franz-Jonas-Pl.",
+        "orgType": "INTERSPAR",
+        "address": "Franz-Jonas-Platz 6, 1210 Wien",
+        "coordinates": [
+          48.2574495,
+          16.3985259
+        ],
+        "relatedShop": {
+          "bnr": "8310",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-wien-floridsdorf-1210-franz-jonas-platz-6"
+        }
+      }
+    },
+    {
+      "id": 8143,
+      "title": "Mitarbeiter Kassa (m/w/d), 30 Std./Woche, IM31",
+      "state": "Wien",
+      "location": "Franz-Jonas-Platz, 6, 1210, Wien, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "Jänner 2027",
+      "unit": {
+        "id": 159735,
+        "name": "IM31 Wien, 21.Bez, Franz-Jonas-Pl.",
+        "orgType": "INTERSPAR",
+        "address": "Franz-Jonas-Platz 6, 1210 Wien",
+        "coordinates": [
+          48.2574495,
+          16.3985259
+        ],
+        "relatedShop": {
+          "bnr": "8310",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-wien-floridsdorf-1210-franz-jonas-platz-6"
+        }
       }
     },
     {
@@ -8557,6 +8581,316 @@
       }
     },
     {
+      "id": 8158,
+      "title": "Verkäufer Feinkost (m/w/d) 20 bis 30 Std./Wo - 3400 Kierling, Hauptstraße",
+      "state": "Niederösterreich",
+      "location": "Hauptstraße 25, 3400 Kierling",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150659,
+        "name": "SM3-04-635 Klosterneuburg, Kierl. Hptstr",
+        "orgType": "SPAR",
+        "address": "Hauptstraße 25, 3400 Kierling",
+        "coordinates": [
+          48.3060955,
+          16.2885785
+        ],
+        "relatedShop": {
+          "bnr": "4635",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-kierling-3400-hauptstrasse-25"
+        }
+      }
+    },
+    {
+      "id": 8156,
+      "title": "Stv. Marktleitung in Ausbildung (m/w/d) 38,5 Std./Wo - SPAR Bradstetter Schönau",
+      "state": "Oberösterreich",
+      "location": "SPAR Bradstetter 4274 Schönau/Mühlkreis",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154447,
+        "name": "SYS03-0145 Brandstetter Kaufhaus u. Bäck",
+        "orgType": "SPAR",
+        "address": "Linzerstraße 4, 4274 Schönau im Mühlkreis",
+        "coordinates": [
+          48.3935206,
+          14.7282981
+        ],
+        "relatedShop": {
+          "bnr": "3145",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-schoenau-im-muehlkreis-4274-linzerstrasse-4"
+        }
+      }
+    },
+    {
+      "id": 8155,
+      "title": "Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR Brandstetter Schönau",
+      "state": "Oberösterreich",
+      "location": "SPAR Brandstetter 4274 Schönau/Mühlkreis",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154447,
+        "name": "SYS03-0145 Brandstetter Kaufhaus u. Bäck",
+        "orgType": "SPAR",
+        "address": "Linzerstraße 4, 4274 Schönau im Mühlkreis",
+        "coordinates": [
+          48.3935206,
+          14.7282981
+        ],
+        "relatedShop": {
+          "bnr": "3145",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-schoenau-im-muehlkreis-4274-linzerstrasse-4"
+        }
+      }
+    },
+    {
+      "id": 8153,
+      "title": "Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo - 2111 Harmannsdorf, Am Platzgraben",
+      "state": "Niederösterreich",
+      "location": "Am Platzgraben 1, 2111 Harmannsdorf",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 867460,
+        "name": "SM3-04-7644 SM Harmannsdorf",
+        "orgType": "SPAR",
+        "address": "Am Platzgraben 1, 2111 Harmannsdorf",
+        "coordinates": [
+          48.390979,
+          16.378529
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8152,
+      "title": "Stellvertretende Filialleitung EUROSPAR (m/w/d) 38,5 Std./Wo - 1220 Wien, Staudlauerstraße",
+      "state": "Wien",
+      "location": "1220 Wien, Staudlauerstr.",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154196,
+        "name": "ES2-04-677 Stadlauerstraße",
+        "orgType": "SPAR",
+        "address": "Staudlauerstraße 64, 1220 Wien",
+        "coordinates": [
+          48.2315651,
+          16.4591694
+        ],
+        "coordinateAddress": "Stadlauerstraße 64, 1220 Wien",
+        "relatedShop": {
+          "bnr": "4677",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-wien-1220-stadlauerstrasse-64"
+        }
+      }
+    },
+    {
+      "id": 8151,
+      "title": "Verkäufer Allrounder (m/w/d) 20-30 Std./Wo",
+      "state": [],
+      "location": "SPAR-Supermarkt 4030 Linz - Solarcity, Lunaplatz",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161223,
+        "name": "SM1-03-780 Linz, Solarcity",
+        "orgType": "SPAR",
+        "address": "Lunaplatz 2, 4030 Linz",
+        "coordinates": [
+          48.2580753,
+          14.3599613
+        ],
+        "relatedShop": {
+          "bnr": "3780",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-linz-4030-lunaplatz-2"
+        }
+      }
+    },
+    {
+      "id": 8149,
+      "title": "Verkäufer Feinkost (m/w/d) 20-25 Std./Wo - St. Peter am Ottersbach",
+      "state": "Steiermark",
+      "location": "8093 St. Peter am Ottersbach",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 151424,
+        "name": "SM3-05-687 SM St. Peter am Ottersbach",
+        "orgType": "SPAR",
+        "address": "Petersplatz 5, 8093 St. Peter am Ottersbach",
+        "coordinates": [
+          46.7994808,
+          15.760293
+        ],
+        "relatedShop": {
+          "bnr": "5687",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-st-peter-am-ottersbach-8093-petersplatz-5"
+        }
+      }
+    },
+    {
+      "id": 8135,
+      "title": "Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo - Wildon",
+      "state": "Steiermark",
+      "location": "8410 Wildon",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 152824,
+        "name": "SM1-05-356 Wildon",
+        "orgType": "SPAR",
+        "address": "Untere Aue 1, 8410 Wildon",
+        "coordinates": [
+          46.8847425,
+          15.5261355
+        ],
+        "relatedShop": {
+          "bnr": "5356",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-wildon-8410-untere-aue-1"
+        }
+      }
+    },
+    {
+      "id": 8134,
+      "title": "Abteilungsverantwortlicher Market Kitchen (m/w/d), 38,5 Std./Woche, IM53",
+      "state": "Tirol",
+      "location": "Museumstraße, 38, 6020, Innsbruck, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 160475,
+        "name": "IM53 Innsbruck, Museumstr.",
+        "orgType": "INTERSPAR",
+        "address": "Museumstraße 38, 6020 Innsbruck",
+        "coordinates": [
+          47.2660527,
+          11.4040991
+        ],
+        "relatedShop": {
+          "bnr": "8530",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-innsbruck-6020-museumstrasse-38"
+        }
+      }
+    },
+    {
+      "id": 8133,
+      "title": "Bäcker im Verkauf (m/w/d), Vollzeit, IM52",
+      "state": "Niederösterreich",
+      "location": "Wienerstraße, 91, 3500, Krems, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159732,
+        "name": "IM52 Krems",
+        "orgType": "INTERSPAR",
+        "address": "Wienerstraße 91, 3500 Krems",
+        "coordinates": [
+          48.416758,
+          15.620327
+        ],
+        "relatedShop": {
+          "bnr": "8520",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-krems-3500-wienerstrasse-91"
+        }
+      }
+    },
+    {
+      "id": 8128,
+      "title": "Verkäufer Feinkost (m/w/d) 15-25 Std./Wo",
+      "state": [],
+      "location": "EUROSPAR 4690 Schwanenstadt",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161178,
+        "name": "ES3-03-353 Schwanenstadt",
+        "orgType": "SPAR",
+        "address": "Salzburger Straße 27, 4690 Schwanenstadt",
+        "coordinates": [
+          48.0481567,
+          13.763552
+        ],
+        "relatedShop": {
+          "bnr": "3353",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-schwanenstadt-4690-salzburger-strasse-27"
+        }
+      }
+    },
+    {
+      "id": 8127,
+      "title": "Verkäufer Feinkost (m/w/d) 15-38,5 Std./Wo",
+      "state": [],
+      "location": "EUROSPAR 4040 Gramastetten-Pöstlingberg",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 156652,
+        "name": "ES1-03-540 ES Gramastetten-Pöstlingberg",
+        "orgType": "SPAR",
+        "address": "Nöbauerstraße 2, 4040 Gramastetten-Pöstlingberg",
+        "coordinates": [
+          48.3307841,
+          14.2550071
+        ],
+        "coordinateAddress": "Nöbauerstraße 2, 4040 Gramastetten",
+        "relatedShop": {
+          "bnr": "3540",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-gramastetten-4040-noebauerstrasse-2"
+        }
+      }
+    },
+    {
+      "id": 8121,
+      "title": "Verkäufer Feinkost (m/w/d) 20-35 Std./Wo",
+      "state": "Oberösterreich",
+      "location": "SPAR-Supermarkt 4400 Steyr, Hans Wagnerstraße",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 153466,
+        "name": "SM3-03-430 Steyr, Hans Wagnerstraße",
+        "orgType": "SPAR",
+        "address": "Hans Wagnerstraße 2-4, 4400 Steyr",
+        "coordinates": [
+          48.052746662952764,
+          14.441510968556091
+        ],
+        "relatedShop": {
+          "bnr": "3430",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-steyr-4400-hans-wagner-strasse-2-4"
+        }
+      }
+    },
+    {
       "id": 8122,
       "title": "Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo - SPAR Miksche - 2651 Hadres, Nr. 375",
       "state": "Niederösterreich",
@@ -9390,6 +9724,26 @@
           13.0049083
         ],
         "type": "SPAR ICS",
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8079,
+      "title": "Mitarbeiter Immobilien- und Hausverwaltung (m/w/d) 25 Std./Woche",
+      "state": "Niederösterreich",
+      "location": "Sankt Pölten",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 153325,
+        "name": "ZN04-620 Immo Hausverwaltung",
+        "orgType": "SPAR",
+        "address": "Lagergasse 30, 3100 St. Pölten",
+        "coordinates": [
+          48.1681437,
+          15.6169158
+        ],
         "relatedShop": null
       }
     },
@@ -10721,30 +11075,6 @@
           "bnr": "6373",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-matrei-9971-lienzer-strasse-79"
-        }
-      }
-    },
-    {
-      "id": 7998,
-      "title": "Mitarbeiter Verkauf Feinkost (m/w/d) 25-30 Std./Wo - SPAR Haslinger",
-      "state": "Salzburg",
-      "location": "Faberstr. 6 5020 Salzburg",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 155760,
-        "name": "SYS02-0535 Haslinger e.U.",
-        "orgType": "SPAR",
-        "address": "Faberstraße 6, 5020 Salzburg",
-        "coordinates": [
-          47.8059569,
-          13.0448564
-        ],
-        "relatedShop": {
-          "bnr": "2535",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-salzburg-5020-faberstrasse-60"
         }
       }
     },
@@ -13024,30 +13354,6 @@
       }
     },
     {
-      "id": 7834,
-      "title": "Servicemitarbeiter Cafe & Cappuccino (m/w/d), 25 Std./Woche, IM82G",
-      "state": "Kärnten",
-      "location": "Kärntnerstraße, 34, 9500, Villach, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159839,
-        "name": "IM82-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Kärntnerstraße 34, 9500 Villach",
-        "coordinates": [
-          46.595808,
-          13.8360028
-        ],
-        "relatedShop": {
-          "bnr": "8821",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-villach-9500-kaerntner-strasse-34"
-        }
-      }
-    },
-    {
       "id": 7833,
       "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo",
       "state": "Oberösterreich",
@@ -14657,30 +14963,6 @@
       "location": "Museumstraße, 38, 6020, Innsbruck, Österreich",
       "jobField": "Verkauf",
       "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 160475,
-        "name": "IM53 Innsbruck, Museumstr.",
-        "orgType": "INTERSPAR",
-        "address": "Museumstraße 38, 6020 Innsbruck",
-        "coordinates": [
-          47.2660527,
-          11.4040991
-        ],
-        "relatedShop": {
-          "bnr": "8530",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-innsbruck-6020-museumstrasse-38"
-        }
-      }
-    },
-    {
-      "id": 7540,
-      "title": "Abteilungsverantwortlicher Market Kitchen (m/w/d), 38,5 Std./Woche, IM53",
-      "state": "Tirol",
-      "location": "Museumstraße, 38, 6020, Innsbruck, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit",
       "start": "ab sofort",
       "unit": {
         "id": 160475,
@@ -17153,27 +17435,6 @@
       }
     },
     {
-      "id": 6462,
-      "title": "Release & Requirements Manager - Retail Solutions (m/w/d)",
-      "state": "Kärnten, Salzburg, Wien",
-      "location": "Salzburg, Wernberg, Wien",
-      "jobField": "IT - Informationstechnologie",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 165729,
-        "name": "ICS460 Retail Solutions",
-        "orgType": "SPAR ICS",
-        "address": "Europastraße 3, 5015 Salzburg",
-        "coordinates": [
-          47.8163963,
-          13.0049083
-        ],
-        "type": "SPAR ICS",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 7068,
       "title": "Verkäufer Feinkost (m/w/d) 20-30 Std./Wo",
       "state": "Oberösterreich",
@@ -18285,26 +18546,6 @@
         "coordinates": [
           47.57383,
           12.1551716
-        ],
-        "relatedShop": null
-      }
-    },
-    {
-      "id": 6877,
-      "title": "Marktleitung (m/w/d) 38,5 Std./Wo - TANN INTERSPAR EUROPARK",
-      "state": "Salzburg",
-      "location": "Salzburg",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150463,
-        "name": "TANN-02-0708 Fil. Taxham IM50",
-        "orgType": "SPAR",
-        "address": "Europastraße 1, 5020 Salzburg",
-        "coordinates": [
-          47.8165146,
-          13.0080414
         ],
         "relatedShop": null
       }
@@ -19779,26 +20020,6 @@
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-gruenburg-4594-hauptstrasse-23"
         }
-      }
-    },
-    {
-      "id": 6443,
-      "title": "Leitung Feinkost TANN (m/w/d) 38,5 Std./Wo",
-      "state": "Salzburg",
-      "location": "Salzburg",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150463,
-        "name": "TANN-02-0708 Fil. Taxham IM50",
-        "orgType": "SPAR",
-        "address": "Europastraße 1, 5020 Salzburg",
-        "coordinates": [
-          47.8165146,
-          13.0080414
-        ],
-        "relatedShop": null
       }
     },
     {
@@ -21384,54 +21605,6 @@
       }
     },
     {
-      "id": 5803,
-      "title": "Pronto Mitarbeiter Backshop / Heiße Theke (m/w/d), Geringfügig Samstag oder Sonntag, IM40",
-      "state": "Wien",
-      "location": "Am Hauptbahnhof, 1, 1100, Wien, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 162553,
-        "name": "IM40 Wien, HBF",
-        "orgType": "INTERSPAR",
-        "address": "Am Hauptbahnhof 1, 1100 Wien",
-        "coordinates": [
-          48.1850489,
-          16.3778332
-        ],
-        "relatedShop": {
-          "bnr": "8400",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-hauptbahnhof-wien-1100-am-hauptbahnhof-ug1-121-1"
-        }
-      }
-    },
-    {
-      "id": 5794,
-      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo",
-      "state": "Tirol",
-      "location": "Steinach",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153200,
-        "name": "SM2-02-376 SPAR SM Steinach",
-        "orgType": "SPAR",
-        "address": "Erlach 134A, 6150 Steinach am Brenner",
-        "coordinates": [
-          47.0950047,
-          11.4657912
-        ],
-        "relatedShop": {
-          "bnr": "2376",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-steinach-am-brenner-6150-erlach-134a"
-        }
-      }
-    },
-    {
       "id": 5886,
       "title": "Abteilungsleitung Obst und Gemüse (m/w/d) 30-38,5 Std./Wo - 3021 Pressbaum, Hauptstraße",
       "state": "Niederösterreich",
@@ -22186,6 +22359,26 @@
           "shopType": "Restaurant",
           "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-salzburg-lehen-5020-schuhmacherstrasse-15"
         }
+      }
+    },
+    {
+      "id": 5376,
+      "title": "Mitarbeiter Kassa (m/w/d) Vollzeit, 38,5 Std./Wo.",
+      "state": "Oberösterreich",
+      "location": "Linz",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 165485,
+        "name": "MM 01 Maximarkt Linz",
+        "orgType": "Maximarkt",
+        "address": "Bäckermühlweg 61, 4030 Linz",
+        "coordinates": [
+          48.243022,
+          14.2770251
+        ],
+        "relatedShop": null
       }
     },
     {
@@ -23925,30 +24118,6 @@
         ],
         "type": "SPAR-Zentrale Maria Saal",
         "relatedShop": null
-      }
-    },
-    {
-      "id": 3193,
-      "title": "Mitarbeiter Kassa (m/w/d) 20-38,5 Std./Wo",
-      "state": "Tirol",
-      "location": "Brixlegg",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 151747,
-        "name": "ES2-02-503 EUROSPAR Brixlegg",
-        "orgType": "SPAR",
-        "address": "Innsbruckerstraße 53, 6230 Brixlegg",
-        "coordinates": [
-          47.4370422,
-          11.8866644
-        ],
-        "relatedShop": {
-          "bnr": "2503",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-brixlegg-6230-innsbruckerstrasse-53"
-        }
       }
     },
     {
@@ -29158,6 +29327,78 @@
       }
     },
     {
+      "id": 8138,
+      "title": "Verkäufer Feinkost (m/w/d) 9 Std./Wo - 2500 Baden, Vöslauerstraße",
+      "state": "Niederösterreich",
+      "location": "Vöslauerstraße 34, 2500 Baden",
+      "jobField": "Verkauf",
+      "employmentType": "Geringfügig",
+      "start": "01.12.2027",
+      "unit": {
+        "id": 152119,
+        "name": "SM3-04-878 Baden, Vöslauerstraße",
+        "orgType": "SPAR",
+        "address": "Vöslauerstraße 34, 2500 Baden",
+        "coordinates": [
+          48.0015502,
+          16.2291667
+        ],
+        "relatedShop": {
+          "bnr": "4878",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-baden-2500-voeslauer-strasse-34"
+        }
+      }
+    },
+    {
+      "id": 8150,
+      "title": "Mitarbeiter Kassa (m/w/d) 20-30 Std./Wo - 2320 Schwechat, Möhringgasse",
+      "state": "Niederösterreich",
+      "location": "2320 Schwechat; Möhringgasse 2-4",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.12.2026",
+      "unit": {
+        "id": 150652,
+        "name": "ES1-04-401 Schwechat",
+        "orgType": "SPAR",
+        "address": "Möhringgasse 2-4, 2320 Schwechat",
+        "coordinates": [
+          48.1416482,
+          16.481755
+        ],
+        "relatedShop": {
+          "bnr": "4401",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-schwechat-2320-moehringgasse-2-4"
+        }
+      }
+    },
+    {
+      "id": 8139,
+      "title": "Verkäufer Trockensortiment (m/w/d) 30 Std./Wo - 2500 Baden, Vöslauerstraße",
+      "state": "Niederösterreich",
+      "location": "Vöslauerstraße 34, 2500 Baden",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.12.2026",
+      "unit": {
+        "id": 152119,
+        "name": "SM3-04-878 Baden, Vöslauerstraße",
+        "orgType": "SPAR",
+        "address": "Vöslauerstraße 34, 2500 Baden",
+        "coordinates": [
+          48.0015502,
+          16.2291667
+        ],
+        "relatedShop": {
+          "bnr": "4878",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-baden-2500-voeslauer-strasse-34"
+        }
+      }
+    },
+    {
       "id": 8114,
       "title": "Verkäufer Fleisch- und Wurstabteilung TANN (m/w/d) 25-38,5 Std./Wo in Bürs",
       "state": "Vorarlberg",
@@ -29515,7 +29756,7 @@
     },
     {
       "id": 7977,
-      "title": "Mitarbeiter Kassa (m/w/d) 20 bis 30 Std./Wo - 2320 Schwechart-Rannersdorf, Brauhausstrasse",
+      "title": "Mitarbeiter Kassa (m/w/d) 20 bis 30 Std./Wo - 2320 Schwechat-Rannersdorf, Brauhausstrasse",
       "state": "Niederösterreich",
       "location": "Brauhausstrasse 92, 2320 Schwechart-Rannersdorf",
       "jobField": "Verkauf",
@@ -29656,30 +29897,6 @@
           "bnr": "4023",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-zwettl-3910-franz-eigl-strasse-11"
-        }
-      }
-    },
-    {
-      "id": 7912,
-      "title": "Verkäufer Feinkost (m/w/d) 38,5 Std./Wo - 2640 Gloggnitz, Wiener Straße",
-      "state": "Niederösterreich",
-      "location": "Wiener Straße 8A, 2640 Gloggnitz",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit",
-      "start": "01.12.2026",
-      "unit": {
-        "id": 150433,
-        "name": "ES1-04-7649 Gloggnitz",
-        "orgType": "SPAR",
-        "address": "Wiener Straße 8A, 2640 Gloggnitz",
-        "coordinates": [
-          47.6743574,
-          15.9399628
-        ],
-        "relatedShop": {
-          "bnr": "7649",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-gloggnitz-2640-wiener-strasse-8-a"
         }
       }
     },
@@ -29986,30 +30203,6 @@
           "bnr": "4864",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-achau-2481-lanzendorfer-strasse-11"
-        }
-      }
-    },
-    {
-      "id": 6876,
-      "title": "Verkäufer Feinkost (m/w/d) 20 bis 30 Std./Wo - 2051 Zellerndorf, Zellerndorf 273",
-      "state": "Niederösterreich",
-      "location": "Zellerndorf 273, 2051 Zellerndorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "01.11.26",
-      "unit": {
-        "id": 502764,
-        "name": "SM3-04-7645 SPAR AG SM 64 Zellerndorf",
-        "orgType": "SPAR",
-        "address": "Zellerndorf 273, 2051 Zellerndorf",
-        "coordinates": [
-          48.695607,
-          15.959977
-        ],
-        "relatedShop": {
-          "bnr": "7645",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-zellerndorf-2051-nr-273"
         }
       }
     },
@@ -35842,6 +36035,26 @@
       }
     },
     {
+      "id": 1583,
+      "title": "Lehrling Einzelhandel mit Schwerpunkt Feinkost (m/w/d)",
+      "state": "Wien",
+      "location": "Wien",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "01.09.2027",
+      "unit": {
+        "id": 150776,
+        "name": "ZN04-380 Spar Akademie Wien",
+        "orgType": "SPAR",
+        "address": "Fleischmarkt 5, 1010 Wien",
+        "coordinates": [
+          48.2108628,
+          16.3761158
+        ],
+        "relatedShop": null
+      }
+    },
+    {
       "id": 1518,
       "title": "Lehre Einzelhandelskauffrau/-mann mit Schwerpunkt Lebensmittel bei INTERSPAR im Raum Wien",
       "state": "Wien",
@@ -36534,26 +36747,6 @@
       }
     },
     {
-      "id": 1583,
-      "title": "Lehrling Einzelhandel mit Schwerpunkt Feinkost (m/w/d)",
-      "state": "Wien",
-      "location": "Wien",
-      "jobField": "Lehrlinge",
-      "employmentType": "Vollzeit",
-      "start": "01.09.2026",
-      "unit": {
-        "id": 150776,
-        "name": "ZN04-380 Spar Akademie Wien",
-        "orgType": "SPAR",
-        "address": "Fleischmarkt 5, 1010 Wien",
-        "coordinates": [
-          48.2108628,
-          16.3761158
-        ],
-        "relatedShop": null
-      }
-    },
-    {
       "id": 5185,
       "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo",
       "state": "Salzburg",
@@ -36689,6 +36882,54 @@
         ],
         "type": "SPAR Hauptzentrale Salzburg",
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8126,
+      "title": "Verkäufer Trockensortiment (m/w/d) 9 Std./Wo - 1090 Wien,  Porzellangasse",
+      "state": "Wien",
+      "location": "Porzellangasse 43, 1090 Wien",
+      "jobField": "Verkauf",
+      "employmentType": "Geringfügig",
+      "start": "01.01.2027",
+      "unit": {
+        "id": 161152,
+        "name": "GM-04-823 Wien, 9. Bez, Porzellang.",
+        "orgType": "SPAR",
+        "address": "Porzellangasse 43, 1090 Wien",
+        "coordinates": [
+          48.2230746,
+          16.3610099
+        ],
+        "relatedShop": {
+          "bnr": "4823",
+          "shopType": "SPAR Gourmet",
+          "pageUrl": "https://www.spar.at/standorte/spar-gourmet-wien-1090-porzellangasse-43"
+        }
+      }
+    },
+    {
+      "id": 8125,
+      "title": "Verkäufer Trockensortiment (m/w/d) 30 Std./Wo - 1090 Wien, Porzellangasse",
+      "state": "Wien",
+      "location": "Porzellangasse 43, 1090 Wien",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.01.2027",
+      "unit": {
+        "id": 161152,
+        "name": "GM-04-823 Wien, 9. Bez, Porzellang.",
+        "orgType": "SPAR",
+        "address": "Porzellangasse 43, 1090 Wien",
+        "coordinates": [
+          48.2230746,
+          16.3610099
+        ],
+        "relatedShop": {
+          "bnr": "4823",
+          "shopType": "SPAR Gourmet",
+          "pageUrl": "https://www.spar.at/standorte/spar-gourmet-wien-1090-porzellangasse-43"
+        }
       }
     },
     {

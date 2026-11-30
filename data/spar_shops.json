@@ -33603,7 +33603,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 2,
@@ -34151,7 +34151,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 2,
@@ -39055,7 +39055,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 3,
       "provinceType": {
         "id": 2,
@@ -87663,7 +87663,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 4,
@@ -89889,7 +89889,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 3,
       "provinceType": {
         "id": 4,
@@ -92708,7 +92708,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -97373,7 +97378,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:15",
@@ -97601,7 +97611,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
@@ -97721,7 +97736,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
@@ -111071,7 +111091,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "13:00",
+            "close": "19:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
@@ -114697,7 +114722,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "12:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:15",
@@ -124064,7 +124094,11 @@
         "fri": [
           {
             "open": "07:30",
-            "close": "12:30"
+            "close": "12:00"
+          },
+          {
+            "open": "14:00",
+            "close": "18:00"
           }
         ],
         "mon": [
@@ -124076,7 +124110,11 @@
         "sat": [
           {
             "open": "07:30",
-            "close": "12:30"
+            "close": "12:00"
+          },
+          {
+            "open": "14:00",
+            "close": "18:00"
           }
         ],
         "sun": [],
@@ -124745,6 +124783,10 @@
           {
             "open": "07:30",
             "close": "12:30"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
           }
         ],
         "mon": [],
@@ -124752,6 +124794,10 @@
           {
             "open": "07:30",
             "close": "12:30"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
           }
         ],
         "sun": [],
@@ -125240,7 +125286,7 @@
       "name": "SPAR Dorfladen Brand GmbH",
       "type": 1,
       "shopTypeName": "SPAR Markt",
-      "contact": "Heike Schedler",
+      "contact": "Dolores Schedler",
       "phonenumber": "0664/78097343",
       "faxnumber": "",
       "email": "eh10167@sparmarkt.at",

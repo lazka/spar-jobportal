@@ -3743,5 +3743,55 @@
     "address": "Maurer Hauptplatz 7, 1230 Wien, Österreich",
     "name": "SM3-04-954 Maurer Hauptstr.",
     "orgType": "SPAR"
+  },
+  "154521": {
+    "address": "Waagner-Biro-Str. 84, 8020 Graz, Österreich",
+    "name": "SM3-05-628 Waagner-Biro-Str.",
+    "orgType": "SPAR"
+  },
+  "159735": {
+    "address": "Franz-Jonas-Platz 6, 1210 Wien, Österreich",
+    "name": "IM31 Wien, 21.Bez, Franz-Jonas-Pl.",
+    "orgType": "INTERSPAR"
+  },
+  "150659": {
+    "address": "Hauptstraße 25, 3400 Kierling, Österreich",
+    "name": "SM3-04-635 Klosterneuburg, Kierl. Hptstr",
+    "orgType": "SPAR"
+  },
+  "154447": {
+    "address": "Linzerstraße 4, 4274 Schönau im Mühlkreis, Österreich",
+    "name": "SYS03-0145 Brandstetter Kaufhaus u. Bäck",
+    "orgType": "SPAR"
+  },
+  "154196": {
+    "address": "Staudlauerstraße 64, 1220 Wien, Österreich",
+    "name": "ES2-04-677 Stadlauerstraße",
+    "orgType": "SPAR"
+  },
+  "151424": {
+    "address": "Petersplatz 5, 8093 St. Peter am Ottersbach, Österreich",
+    "name": "SM3-05-687 SM St. Peter am Ottersbach",
+    "orgType": "SPAR"
+  },
+  "152824": {
+    "address": "Untere Aue 1, 8410 Wildon, Österreich",
+    "name": "SM1-05-356 Wildon",
+    "orgType": "SPAR"
+  },
+  "153325": {
+    "address": "Lagergasse 30, 3100 St. Pölten, Österreich",
+    "name": "ZN04-620 Immo Hausverwaltung",
+    "orgType": "SPAR"
+  },
+  "152119": {
+    "address": "Vöslauerstraße 34, 2500 Baden, Österreich",
+    "name": "SM3-04-878 Baden, Vöslauerstraße",
+    "orgType": "SPAR"
+  },
+  "161152": {
+    "address": "Porzellangasse 43, 1090 Wien, Österreich",
+    "name": "GM-04-823 Wien, 9. Bez, Porzellang.",
+    "orgType": "SPAR"
   }
 }
