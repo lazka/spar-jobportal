@@ -42,13 +42,13 @@
           <form class="filters nearby" id="nearby" role="search" aria-label="Umkreissuche" data-i18n-aria-label="nearbySearch" autocomplete="off">
             <div class="place-field">
               <div class="place-label">
-                <label class="filter-label" for="place" data-i18n="place">Ort oder Postleitzahl</label>
+                <label class="filter-label" for="place" data-i18n="place">Suche eine Stelle in deiner Nähe</label>
                 <details class="place-info">
                   <summary aria-label="Hinweise zur Umkreissuche" data-i18n-aria-label="placeInfo">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
                   </summary>
                   <div class="muted search-note">
-                     <p><span data-i18n="privacyBefore">Die Umkreissuche sendet deine Eingabe an</span> <a href="https://nominatim.openstreetmap.org/">Nominatim</a> (© <a href="https://www.openstreetmap.org/copyright" data-i18n="osmContributors">OpenStreetMap-Mitwirkende</a>). <span data-i18n="privacyAfter">Gib bitte keine Privatadresse ein.</span></p>
+                    <p><span data-i18n="privacyBefore">Die Umkreissuche sendet deine Eingabe an</span> <a href="https://nominatim.openstreetmap.org/">Nominatim</a> (© <a href="https://www.openstreetmap.org/copyright" data-i18n="osmContributors">OpenStreetMap-Mitwirkende</a>).</p>
                     <p id="map-coverage-note" hidden></p>
                   </div>
                 </details>
@@ -98,7 +98,7 @@
           <button class="advanced-toggle" id="advanced-title" type="button" aria-expanded="false" aria-controls="filters"><span data-i18n="advanced">Weitere Filter</span></button>
           <form class="filters" id="filters" role="search" aria-labelledby="advanced-title" autocomplete="off" hidden>
             <div class="keyword-field">
-              <label class="filter-label" for="search" data-i18n="titleSearch">Titelsuche</label>
+              <label class="filter-label" for="search" data-i18n="titleSearch">Stellentitel</label>
               <div class="search-field">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
                 <input id="search" type="search" placeholder="z. B. Feinkost oder Lehrling" data-i18n-placeholder="titleSearchPlaceholder">
@@ -108,11 +108,11 @@
               </div>
             </div>
             <div class="keyword-field">
-              <label class="filter-label" for="location-search" data-i18n="locationSearch">Ortssuche</label>
+              <label class="filter-label" for="location-search" data-i18n="locationSearch">Arbeitsort</label>
               <div class="search-field">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
-                <input id="location-search" type="search" placeholder="z. B. Graz oder 8010" data-i18n-placeholder="placePlaceholder">
-                <button id="clear-location-search" class="keyword-clear" type="button" title="Ortssuche leeren" aria-label="Ortssuche leeren" data-i18n-title="clearLocationSearch" data-i18n-aria-label="clearLocationSearch" hidden>
+                <input id="location-search" type="search" placeholder="z. B. 8010 Graz oder Annenstraße" data-i18n-placeholder="locationSearchPlaceholder">
+                <button id="clear-location-search" class="keyword-clear" type="button" title="Arbeitsortfilter leeren" aria-label="Arbeitsortfilter leeren" data-i18n-title="clearLocationSearch" data-i18n-aria-label="clearLocationSearch" hidden>
                   <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m4 3 4 4 4-4 1 1-4 4 4 4-1 1-4-4-4 4-1-1 4-4-4-4z"/></svg>
                 </button>
               </div>
