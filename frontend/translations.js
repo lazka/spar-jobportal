@@ -3,7 +3,7 @@ export const de = {
   title: 'Inoffizielles SPAR-Jobportal',
   subtitle: 'Finde offene Stellen bei SPAR',
   nearbySearch: 'Umkreissuche',
-  place: 'Suche eine Stelle in deiner Nähe',
+  place: 'Finde eine Stelle in deiner Nähe',
   placePlaceholder: 'z. B. Graz oder 8010',
   clearRadius: 'Umkreis entfernen',
   radius: 'Umkreis',
