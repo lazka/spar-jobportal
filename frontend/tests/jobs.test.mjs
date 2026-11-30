@@ -47,7 +47,7 @@ await test('location search matches unit addresses regardless of map coverage an
     { id: 4, title: 'Kassa', location: '1180 Wien', unit: { address: 'Neustift, 1190 Wien' } },
   ]);
 
-  assert.deepEqual(filterJobs(openings, { locationQuery: 'WIEN' }), [openings[3], openings[1], openings[0]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'WIEN' }), [openings[3], openings[2], openings[1], openings[0]]);
   assert.deepEqual(filterJobs(openings, { locationQuery: 'Ottakring' }), []);
   assert.deepEqual(filterJobs(openings, { locationQuery: 'Wien, 1160' }), [openings[0]]);
   assert.deepEqual(filterJobs(openings, { locationQuery: '3380 Pochlarn' }), [openings[2]]);
@@ -69,6 +69,8 @@ await test('location search also matches the verified address spelling', () => {
 
   assert.deepEqual(filterJobs([opening], { locationQuery: 'Conrad-v.-Hötzendorf-Straße 37a' }), [opening]);
   assert.deepEqual(filterJobs([opening], { locationQuery: 'Conr. v. Hötzendorf Straße 37A' }), [opening]);
+  assert.deepEqual(filterJobs([opening], { locationQuery: 'Hoetz 37a' }), [opening]);
+  assert.deepEqual(filterJobs([opening], { locationQuery: 'zendorf' }), [opening]);
   assert.equal(jobLocation(opening), opening.unit?.address);
 });
 

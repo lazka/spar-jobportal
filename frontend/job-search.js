@@ -179,11 +179,10 @@ export function createLocationMatcher(query) {
   /** @param {string | null | undefined} location */
   return location => {
     if (!location) return false;
-    // Whole words keep a search for Wien from matching Wiener Straße in another town.
-    const words = normalizeSearch(location).match(LOCATION_WORD);
-    if (words && terms.every(term => words.includes(term))) return true;
-    const spelledWords = normalizeSpelledUmlauts(location).match(LOCATION_WORD);
-    return !!spelledWords && !!spelledTerms && spelledTerms.every(term => spelledWords.includes(term));
+    const text = normalizeSearch(location);
+    if (terms.every(term => text.includes(term))) return true;
+    const spelledText = normalizeSpelledUmlauts(location);
+    return !!spelledTerms && spelledTerms.every(term => spelledText.includes(term));
   };
 }
 
