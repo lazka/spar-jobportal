@@ -37,7 +37,7 @@ await test('job cards prefer the unit address and fall back to the listing locat
   assert.equal(jobLocation(jobs[2]), '');
 });
 
-await test('location search matches listing locations and addresses independently of map coverage', () => {
+await test('location search matches unit addresses regardless of map coverage and ignores listing locations', () => {
   const openings = normalizeJobs([
     { id: 1, title: 'Feinkost', location: 'Ottakring',
       unit: { address: 'Thaliastraße 21, 1160 Wien', coordinates: vienna } },
@@ -48,11 +48,12 @@ await test('location search matches listing locations and addresses independentl
   ]);
 
   assert.deepEqual(filterJobs(openings, { locationQuery: 'WIEN' }), [openings[3], openings[1], openings[0]]);
-  assert.deepEqual(filterJobs(openings, { locationQuery: 'Ottakring' }), [openings[0]]);
+  assert.deepEqual(filterJobs(openings, { locationQuery: 'Ottakring' }), []);
   assert.deepEqual(filterJobs(openings, { locationQuery: 'Wien, 1160' }), [openings[0]]);
   assert.deepEqual(filterJobs(openings, { locationQuery: '3380 Pochlarn' }), [openings[2]]);
   assert.deepEqual(filterJobs(openings, { locationQuery: 'Poechlarn' }), [openings[2]]);
-  assert.deepEqual(filterJobs(openings, { locationQuery: '1180 Neustift' }), []);
+  assert.deepEqual(filterJobs(openings, { locationQuery: '1180 Wien' }), []);
+  assert.deepEqual(filterJobs(openings, { locationQuery: '1190 Wien' }), [openings[3]]);
   assert.deepEqual(filterJobs(openings, { query: 'Feinkost', locationQuery: 'Wien' }), [openings[0]]);
   assert.deepEqual(filterJobs(openings, { locationQuery: 'Wien', center: vienna, radiusKm: 5 }), [openings[0]]);
 });

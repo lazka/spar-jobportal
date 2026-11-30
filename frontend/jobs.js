@@ -151,8 +151,7 @@ export function filterJobs(jobs, { query = '', locationQuery = '', fields = [], 
     (!selectedHours.size || job.workingHours.some(time => selectedHours.has(time))) &&
     (!selectedOrgTypes.size || selectedOrgTypes.has(job.orgType)) &&
     matchesTitle(job) &&
-    (matchesLocation(job.location) || matchesLocation(job.unit?.address) ||
-      matchesLocation(job.unit?.coordinateAddress)));
+    (matchesLocation(job.unit?.address) || matchesLocation(job.unit?.coordinateAddress)));
   if (!center) return matches.sort(compareJobIdsDescending);
 
   return matches.flatMap(job => {
