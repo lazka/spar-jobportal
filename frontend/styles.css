@@ -750,6 +750,7 @@ body:has(.map-fullscreen[open]) { overflow: hidden; }
   #field-options { width: 100%; }
   #find-place { grid-column: 1 / -1; justify-self: end; margin-block-start: .375rem; }
   .place-info .search-note { width: min(20rem, 100%); }
+  .card .actions > .button { font-size: .75rem; }
   .footer-inner { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; }
   .footer-update { margin-inline-start: 0; text-align: start; }
 }
