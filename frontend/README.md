@@ -32,7 +32,7 @@ Pull requests package the checked-in snapshot without contacting SPAR or deployi
 
 - `index.html` and `styles.css`: markup and styling. See the [SPAR Careers style guide](../docs/style-guide.md).
 - `app.js` and `dom.js`: UI state, event handling, and shared DOM helpers.
-- `i18n.js` and `translations.js`: German and English UI strings and the saved language preference. Original SPAR job titles, addresses, and free-text details are not translated.
+- `i18n.js` and `translations.js`: German and English UI strings and the saved language preference. Update both languages together when changing UI copy, and update any test expectations for that copy. Original SPAR job titles, addresses, and free-text details are not translated.
 - `jobs.js` and `job-list.js`: dataset loading, filtering, distances, job cards, and pagination.
 - `map.js` and `place-search.js`: map layers, clusters, popups, and Nominatim search.
 - `job-share.js`: copyable official posting links and QR codes.
