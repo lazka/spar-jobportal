@@ -169,11 +169,11 @@ function jobCard(job, center, onShowSite, onShare) {
 }
 
 /**
- * @param {{list: HTMLElement, more: HTMLElement, count: HTMLElement, notice: HTMLElement, message: HTMLElement}} elements
+ * @param {{list: HTMLElement, more: HTMLElement, backToTop: HTMLElement, count: HTMLElement, notice: HTMLElement, message: HTMLElement}} elements
  * @param {ShowSite} onShowSite
  * @param {ShareJob} onShare
  */
-export function createJobList({ list, more, count, notice, message }, onShowSite, onShare) {
+export function createJobList({ list, more, backToTop, count, notice, message }, onShowSite, onShare) {
   /** @type {Job[]} */
   let shown = [];
   let rendered = 0;
@@ -201,6 +201,7 @@ export function createJobList({ list, more, count, notice, message }, onShowSite
     rendered += next.length;
     more.hidden = rendered >= shown.length;
     if (!more.hidden) more.textContent = t('moreJobsCount', { count: shown.length - rendered });
+    backToTop.hidden = rendered < pageSize;
   }
 
   more.addEventListener('click', () => {

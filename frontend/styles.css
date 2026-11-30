@@ -701,7 +701,13 @@ body:has(.map-fullscreen[open]) { overflow: hidden; }
 .share-link { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .25rem; }
 .share-link input { flex: 1 1 9rem; min-width: 0; }
 .share-copy-status:not(:empty) { margin-top: .5rem; font-size: .875rem; }
-#more { display: block; margin-top: .75rem; }
+.list-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.list-actions:has(> :not([hidden])) { margin-top: .75rem; }
+#back-to-top { width: 2.75rem; margin-inline-start: auto; padding: 0; }
 .map-cluster-marker,
 .map-site-marker {
   display: grid;

@@ -185,7 +185,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   const jobCount = $('count');
   const shareJob = createJobShare(control('share-dialog', HTMLDialogElement));
   const jobList = createJobList({
-    list: $('list'), more: $('more'), count: jobCount,
+    list: $('list'), more: $('more'), backToTop: $('back-to-top'), count: jobCount,
     notice: $('job-notice'), message: $('message')
   }, map ? key => {
     $('map-title').scrollIntoView({ block: 'nearest' });
