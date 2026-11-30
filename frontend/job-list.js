@@ -108,9 +108,16 @@ function jobCard(job, center, onShowSite, onShare) {
     item.append(metadata);
   }
   const actions = node('div', '', 'actions');
-  const posting = sparLink(job.detailUrl, t('posting'));
+  const jobId = job.id == null ? null : encodeURIComponent(job.id);
+  const detailUrl = jobId === null
+    ? null
+    : `https://jobs.spar.at/de_DE/SparCareers/job-detail/${jobId}`;
+  const posting = sparLink(detailUrl, t('posting'));
   if (posting) actions.append(posting);
-  const apply = sparLink(job.applicationUrl, t('apply'));
+  const applicationUrl = jobId === null
+    ? null
+    : `https://jobs.spar.at/de_DE/SparCareers/ApplicationEvaluation?jobId=${jobId}`;
+  const apply = sparLink(applicationUrl, t('apply'));
   if (apply) {
     apply.classList.add('button-primary');
     actions.append(apply);

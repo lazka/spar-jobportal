@@ -117,34 +117,7 @@ def fetch_page(
     return data
 
 
-def safe_links(links: dict[str, Any]) -> dict[str, Any]:
-    """Drop short-lived qtvc query tokens from returned job URLs."""
-    cleaned = {}
-    for key, value in links.items():
-        if not isinstance(value, str):
-            cleaned[key] = value
-            continue
-        parsed = urllib.parse.urlsplit(value)
-        query = [
-            (name, val)
-            for name, val in urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
-            if name.lower() != "qtvc"
-        ]
-        cleaned[key] = urllib.parse.urlunsplit(
-            (
-                parsed.scheme,
-                parsed.netloc,
-                parsed.path,
-                urllib.parse.urlencode(query),
-                parsed.fragment,
-            )
-        )
-    return cleaned
-
-
-def convert_job(
-    record: dict[str, Any], links: dict[str, Any], columns: dict[str, str]
-) -> dict[str, Any]:
+def convert_job(record: dict[str, Any], columns: dict[str, str]) -> dict[str, Any]:
     fields = as_object(record.get("fields"))
     values = {}
     unit_id = None
@@ -167,8 +140,6 @@ def convert_job(
     job.update({key: values.get(key) for key in FIELD_KEYS.values() if key != "organizationUnit"})
     if not isinstance(job["title"], str) or not job["title"]:
         raise ValueError(f"SPAR did not return a title for job {job['id']}.")
-    job["detailUrl"] = links.get("detailPage")
-    job["applicationUrl"] = links.get("applyPage")
     job["unit"] = {"id": unit_id, "name": values.get("organizationUnit")}
     return job
 
@@ -202,10 +173,9 @@ def fetch_jobs(opener: PoliteOpener) -> list[dict[str, Any]]:
                 )
         limit_flag |= bool(data.get("totalLimitReached"))
         records = data["results"]
-        links = data.get("links") or []
         if records and not {"Name", "Organisationseinheit"} <= set(columns.values()):
             raise ValueError("SPAR's response is missing the title or organization-unit column.")
-        for index, record in enumerate(records):
+        for record in records:
             job_id = as_object(record).get("id")
             if not str(job_id).isdecimal():
                 raise ValueError(f"Invalid job ID {job_id} at offset {offset}.")
@@ -214,8 +184,7 @@ def fetch_jobs(opener: PoliteOpener) -> list[dict[str, Any]]:
                     f"Repeated job ID {job_id} at offset {offset}; refusing to save an incomplete jobs snapshot."
                 )
             seen_ids.add(str(job_id))
-            job_links = as_object(links[index]) if index < len(links) else {}
-            jobs.append(convert_job(record, safe_links(job_links), columns))
+            jobs.append(convert_job(record, columns))
 
         next_offsets = [
             control.get("value")

@@ -36,7 +36,11 @@ def page(total, records, next_offset=None, limited=False):
         ],
         "results": records,
         "links": [
-            {"detailPage": "https://jobs.spar.at/posting?qtvc=token&jobId=1"} for _ in records
+            {
+                "detailPage": "https://jobs.spar.at/SparCareers/job-detail/Originaltitel/1",
+                "applyPage": "https://jobs.spar.at/apply?qtvc=token&jobId=1",
+            }
+            for _ in records
         ],
         "navigationControls": (
             [{"linkType": "paginationNextLink", "value": next_offset}]
@@ -105,7 +109,8 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual(known["unit"]["orgType"], "SPAR")
         self.assertNotIn("addressSourceJobId", known["unit"])
         self.assertEqual(known["title"], "Originaltitel (m/w/d)")
-        self.assertEqual(known["detailUrl"], "https://jobs.spar.at/posting?jobId=1")
+        self.assertNotIn("applicationUrl", known)
+        self.assertNotIn("detailUrl", known)
         self.assertEqual(
             unknown["unit"],
             {

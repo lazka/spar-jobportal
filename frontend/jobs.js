@@ -13,8 +13,6 @@ import { cleanJobTitle, extractWeeklyHours, removeWeeklyHours } from './job-titl
  * @property {string | null} [jobField]
  * @property {string | null} [employmentType]
  * @property {string | null} [start]
- * @property {string | null} [detailUrl]
- * @property {string | null} [applicationUrl]
  * @property {JobUnit | null} [unit]
  */
 /** @typedef {RawJob & SearchableTitle & {times: string[], workingHours: string[], weeklyHoursText: string | null, orgType: string, siteKey: string | null, siteCoordinates: Coordinates | null}} Job */
