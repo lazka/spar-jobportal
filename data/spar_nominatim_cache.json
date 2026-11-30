@@ -19224,5 +19224,31 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "stadlauerstrasse 64, 1220 wien": {
+    "status": "matched",
+    "query": "Stadlauerstraße 64, 1220 Wien",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-11-30T19:30:50.562094+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2315651,
+    "longitude": 16.4591694,
+    "displayName": "64, Stadlauer Straße, Katastralgemeinde Hirschstetten, Donaustadt, Wien, 1220, Österreich",
+    "osmType": "way",
+    "osmId": 925625148,
+    "category": "building",
+    "type": "retail",
+    "address": {
+      "house_number": "64",
+      "road": "Stadlauer Straße",
+      "suburb": "Katastralgemeinde Hirschstetten",
+      "city_district": "Donaustadt",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1220",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }

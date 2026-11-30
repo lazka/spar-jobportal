@@ -32,7 +32,7 @@ For a non-store site, add an object to the array in [`data/spar_named_sites.json
 
 ## 3. Add the correction
 
-Add or update the entry keyed by the unit ID in [`data/spar_address_corrections.json`](../data/spar_address_corrections.json). Use one of these approaches:
+Add or update the entry keyed by the unit ID in [`data/spar_address_corrections.json`](../data/spar_address_corrections.json). Prefer an address-only correction when Nominatim can find the verified site. Use a coordinate override only when the corrected query cannot reliably locate it.
 
 **Better lookup query.** Use `address` for a verified spelling or a more specific search term when the geocoder can find the site. It changes the lookup query, not an existing source address shown in the portal. Example:
 

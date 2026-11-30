@@ -739,5 +739,9 @@
   "160262": {
     "address": "Dorfstraße 40, 6212 Maurach",
     "note": "Manually verified Nominatim match against the catalogue: SPAR Buchauer Maurach, Dorfstraße 40, 6212 Maurach."
+  },
+  "154196": {
+    "address": "Stadlauerstraße 64, 1220 Wien",
+    "note": "SPAR store catalogue shop 4677 confirms Stadlauerstraße 64. The job portal misspells the street as Staudlauerstraße."
   }
 }
