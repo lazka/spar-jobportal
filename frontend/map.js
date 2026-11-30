@@ -3,6 +3,7 @@ import { googleMapsDestination, googleMapsLink } from './google-maps.js';
 import { jobLabel, locale, t } from './i18n.js';
 import { siteLocation, summarizeSiteJobs } from './jobs.js';
 
+/** @import { DirectionsOrigin } from './google-maps.js' */
 /** @import { Coordinates, Site } from './jobs.js' */
 /** @import { Circle, LatLngBoundsLiteral, Marker, MarkerCluster, MarkerClusterGroupOptions } from 'leaflet' */
 
@@ -152,7 +153,7 @@ export function createMap(container, onSelectSite) {
    * @param {Map<string, Site>} sites
    * @param {Coordinates | undefined} center
    * @param {number} radiusKm
-   * @param {Coordinates | undefined} directionsOrigin
+   * @param {DirectionsOrigin | undefined} directionsOrigin
    */
   function draw(sites, center, radiusKm, directionsOrigin) {
     pendingSite = null;

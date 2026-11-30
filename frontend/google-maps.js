@@ -3,6 +3,8 @@ import { t } from './i18n.js';
 
 /** @import { Coordinates, RawJob } from './jobs.js' */
 
+/** @typedef {Coordinates | 'current-location'} DirectionsOrigin */
+
 /**
  * @param {RawJob[]} jobs
  * @param {Coordinates | null} coordinates
@@ -26,13 +28,17 @@ export function googleMapsDestination(jobs, coordinates) {
 
 /**
  * @param {string} destination
- * @param {Coordinates | undefined} origin
+ * @param {DirectionsOrigin | undefined} origin
  */
 export function googleMapsLink(destination, origin) {
   const url = new URL(origin ? 'https://www.google.com/maps/dir/' : 'https://www.google.com/maps/search/');
   url.searchParams.set('api', '1');
   if (origin) {
-    url.searchParams.set('origin', origin.join(','));
+    if (origin === 'current-location') {
+      url.searchParams.set('dir_action', 'navigate');
+    } else {
+      url.searchParams.set('origin', origin.join(','));
+    }
     url.searchParams.set('destination', destination);
   } else {
     url.searchParams.set('query', destination);

@@ -3,6 +3,7 @@ import { googleMapsDestination, googleMapsLink } from './google-maps.js';
 import { jobLabel, t } from './i18n.js';
 import { distanceKm, jobLocation } from './jobs.js';
 
+/** @import { DirectionsOrigin } from './google-maps.js' */
 /** @import { Coordinates, Job } from './jobs.js' */
 /** @typedef {((key: string) => void) | null} ShowSite */
 /** @typedef {(url: string, title: Job['title']) => Promise<void>} ShareJob */
@@ -33,7 +34,7 @@ function sparLink(url, label, hostname = 'jobs.spar.at') {
 /**
  * @param {Job} job
  * @param {Coordinates | undefined} center
- * @param {Coordinates | undefined} directionsOrigin
+ * @param {DirectionsOrigin | undefined} directionsOrigin
  * @param {ShowSite} onShowSite
  * @param {ShareJob} onShare
  */
@@ -180,7 +181,7 @@ export function createJobList({ list, more, backToTop, count, notice, message },
   let rendered = 0;
   /** @type {Coordinates | undefined} */
   let center;
-  /** @type {Coordinates | undefined} */
+  /** @type {DirectionsOrigin | undefined} */
   let directionsOrigin;
 
   document.addEventListener('click', event => {
@@ -219,7 +220,7 @@ export function createJobList({ list, more, backToTop, count, notice, message },
 
   /**
    * @param {Job[]} jobs
-   * @param {{center?: Coordinates, directionsOrigin?: Coordinates, preservePages?: boolean, limitToMapView?: boolean}} options
+   * @param {{center?: Coordinates, directionsOrigin?: DirectionsOrigin, preservePages?: boolean, limitToMapView?: boolean}} options
    */
   function render(jobs, { center: activeCenter, directionsOrigin: activeOrigin, preservePages, limitToMapView }) {
     shown = jobs;

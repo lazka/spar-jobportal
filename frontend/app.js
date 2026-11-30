@@ -168,8 +168,11 @@ window.addEventListener('DOMContentLoaded', async () => {
   const mapViewNote = $('map-view-note');
   const radius = () => Number(radiusSelect.value);
   const isLocating = () => placeStatus === 'startingLocation' || placeStatus === 'locating';
-  // Only manually searched places can be included in external directions links.
-  const directionsOrigin = () => center?.label ? center.pair : undefined;
+  // Let Google Maps resolve the device location without sharing its coordinates.
+  const directionsOrigin = () => {
+    if (center?.label === null) return 'current-location';
+    return center?.label ? center.pair : undefined;
+  };
 
   advancedToggle.addEventListener('click', () => {
     filters.hidden = !filters.hidden;
