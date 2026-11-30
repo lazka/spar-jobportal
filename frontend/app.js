@@ -6,8 +6,9 @@ import { createMap } from './map.js';
 import { searchPlaces } from './place-search.js';
 import { changeLanguage, initLanguage, jobLabel, language, locale, t, translateMarkup } from './i18n.js';
 
-/** @import { Job } from './jobs.js' */
+/** @import { Coordinates, Job } from './jobs.js' */
 /** @import { Place } from './place-search.js' */
+/** @typedef {Place | {pair: Coordinates, label: null}} RadiusCenter */
 
 /** @param {string} id */
 function $(id) {
@@ -127,12 +128,14 @@ window.addEventListener('DOMContentLoaded', async () => {
   let sites = groupSites(matches);
   /** @type {string | null} */
   let selected = null;
-  /** @type {Place | null} */
+  /** @type {RadiusCenter | null} */
   let center = null;
   /** @type {Place[]} */
   let placeResults = [];
-  /** @type {'' | 'noPlace' | 'placeError' | 'searchingPlace'} */
+  /** @type {'' | 'noPlace' | 'placeError' | 'searchingPlace' | 'startingLocation' | 'locating' |
+   * 'locationNeedsHttps' | 'locationDenied' | 'locationTimedOut' | 'locationUnavailable'} */
   let placeStatus = '';
+  let searchingPlaces = false;
   let placeSearchVersion = 0;
   /** @type {number | undefined} */
   let debounce;
@@ -153,7 +156,10 @@ window.addEventListener('DOMContentLoaded', async () => {
   const place = control('place', HTMLInputElement);
   const radiusSelect = control('radius', HTMLSelectElement);
   const placeResult = control('place-result', HTMLSelectElement);
+  const placeChoices = $('place-choices');
+  const placeMessage = $('place-status');
   const findPlaceButton = control('find-place', HTMLButtonElement);
+  const useLocationButton = control('use-location', HTMLButtonElement);
   const clearPlace = control('clear-place', HTMLButtonElement);
   const unmappedButton = control('show-unmapped', HTMLButtonElement);
   const unmappedNote = $('unmapped-note');
@@ -161,6 +167,9 @@ window.addEventListener('DOMContentLoaded', async () => {
   mapViewCheckbox.checked = false;
   const mapViewNote = $('map-view-note');
   const radius = () => Number(radiusSelect.value);
+  const isLocating = () => placeStatus === 'startingLocation' || placeStatus === 'locating';
+  // Only manually searched places can be included in external directions links.
+  const directionsOrigin = () => center?.label ? center.pair : undefined;
 
   advancedToggle.addEventListener('click', () => {
     filters.hidden = !filters.hidden;
@@ -197,7 +206,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     translatePage();
     renderLastUpdated();
     map?.translate();
-    renderPlaceStatus();
+    renderPlaceSearch();
     if (loadState === 'ready') {
       renderJobFilters();
       renderActiveFilters();
@@ -262,7 +271,8 @@ window.addEventListener('DOMContentLoaded', async () => {
     suggestionButton.value = suggestion ?? '';
     suggestionButton.textContent = suggestion ? t('jobQuerySuggestion', { query: suggestion }) : '';
     jobList.render(displayedJobs, {
-      center: center?.pair, preservePages, limitToMapView
+      center: center?.pair, directionsOrigin: directionsOrigin(),
+      preservePages, limitToMapView
     });
   }
 
@@ -270,7 +280,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     /** @type {{label: string, remove: () => void}[]} */
     const pills = [];
     if (center) {
-      const label = t('radiusStatus', { radius: radius(), place: center.label });
+      const label = t('radiusStatus', { radius: radius(), place: center.label ?? t('currentLocation') });
       pills.push({ label: showUnmapped ? t('radiusPaused', { filter: label }) : label, remove: () => {
         clearPlaceSelection();
         refreshFilters();
@@ -363,7 +373,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     if (activeCenter) matches = filterJobs(matches, { center: activeCenter, radiusKm });
     sites = groupSites(matches);
     if (selected && !sites.has(selected)) selected = null;
-    map?.draw(sites, activeCenter, radiusKm);
+    map?.draw(sites, activeCenter, radiusKm, activeCenter && directionsOrigin());
     if (fitView && !showUnmapped) map?.fit();
     renderActiveFilters();
     renderList();
@@ -374,31 +384,42 @@ window.addEventListener('DOMContentLoaded', async () => {
     applyFilters();
   }
 
-  /** @param {Place} result */
+  /** @param {RadiusCenter} result */
   function selectPlace(result) {
+    placeSearchVersion++;
     center = result;
-    clearPlace.hidden = false;
     placeStatus = '';
-    renderPlaceStatus();
+    renderPlaceSearch();
     applyFilters(true);
   }
 
-  function renderPlaceStatus() {
-    const status = placeStatus ? t(placeStatus, { radius: radius(), place: center?.label ?? '' }) : '';
-    const keptRadius = center && (placeStatus === 'noPlace' || placeStatus === 'placeError')
-      ? ` ${t('radiusKept', { place: center.label })}` : '';
-    $('place-status').textContent = status + keptRadius;
+  function renderPlaceSearch() {
+    const locating = isLocating();
+    const usingDeviceLocation = center?.label === null;
+    place.disabled = usingDeviceLocation;
+    if (usingDeviceLocation) place.value = t('deviceLocationInput');
+    findPlaceButton.disabled = usingDeviceLocation || searchingPlaces;
+    useLocationButton.disabled = searchingPlaces;
+    useLocationButton.setAttribute('aria-disabled', String(locating));
+    clearPlace.hidden = !center;
+    clearPlace.disabled = searchingPlaces;
+
+    const status = placeStatus && placeStatus !== 'startingLocation' ? t(placeStatus) : '';
+    const keptRadius = center && placeStatus && placeStatus !== 'searchingPlace' && !locating
+      ? ` ${t('radiusKept', { place: center.label ?? t('currentLocation') })}` : '';
+    placeMessage.toggleAttribute('data-locating', placeStatus === 'locating');
+    const text = status + keptRadius;
+    if (placeMessage.textContent !== text) placeMessage.textContent = text;
   }
 
   function clearPlaceSelection() {
     placeSearchVersion++;
     center = null;
     placeResults = [];
-    clearPlace.hidden = true;
-    $('place-choices').hidden = true;
+    placeChoices.hidden = true;
     placeStatus = '';
-    renderPlaceStatus();
     place.value = '';
+    renderPlaceSearch();
   }
 
   /** @param {Event} event */
@@ -406,36 +427,71 @@ window.addEventListener('DOMContentLoaded', async () => {
     event.preventDefault();
     const query = place.value.trim();
     if (!query || findPlaceButton.disabled) return;
-    const version = placeSearchVersion;
-    findPlaceButton.disabled = true;
-    clearPlace.disabled = true;
+    const version = ++placeSearchVersion;
+    searchingPlaces = true;
     placeStatus = 'searchingPlace';
-    renderPlaceStatus();
-    $('place-choices').hidden = true;
+    renderPlaceSearch();
+    placeChoices.hidden = true;
     try {
       const results = await searchPlaces(query, language());
       if (version !== placeSearchVersion) return;
       placeResults = results;
       if (!placeResults.length) {
         placeStatus = 'noPlace';
-        renderPlaceStatus();
         return;
       }
       if (placeResults.length > 1) {
         placeResult.replaceChildren(...placeResults.map((result, i) =>
           new Option(result.label, String(i))));
-        $('place-choices').hidden = false;
+        placeChoices.hidden = false;
       }
       selectPlace(placeResults[0]);
     } catch (error) {
       if (version !== placeSearchVersion) return;
       placeStatus = 'placeError';
-      renderPlaceStatus();
       console.error(error);
     } finally {
-      findPlaceButton.disabled = false;
-      clearPlace.disabled = false;
+      searchingPlaces = false;
+      renderPlaceSearch();
     }
+  }
+
+  function locateUser() {
+    if (isLocating() || searchingPlaces) return;
+    const geolocation = navigator.geolocation;
+    if (!window.isSecureContext || !geolocation) {
+      placeStatus = window.isSecureContext ? 'locationUnavailable' : 'locationNeedsHttps';
+      renderPlaceSearch();
+      return;
+    }
+    const version = ++placeSearchVersion;
+    placeStatus = 'startingLocation';
+    renderPlaceSearch();
+    window.setTimeout(() => {
+      if (version !== placeSearchVersion || placeStatus !== 'startingLocation') return;
+      placeStatus = 'locating';
+      renderPlaceSearch();
+    }, 250);
+    geolocation.getCurrentPosition(({ coords }) => {
+      if (version !== placeSearchVersion) return;
+      placeResults = [];
+      placeChoices.hidden = true;
+      showUnmapped = false;
+      selectPlace({ pair: [coords.latitude, coords.longitude], label: null });
+    }, error => {
+      if (version !== placeSearchVersion) return;
+      switch (error.code) {
+        case error.PERMISSION_DENIED:
+          placeStatus = 'locationDenied';
+          break;
+        case error.TIMEOUT:
+          placeStatus = 'locationTimedOut';
+          break;
+        default:
+          placeStatus = 'locationUnavailable';
+      }
+      renderPlaceSearch();
+    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300_000 });
   }
 
   try {
@@ -501,7 +557,15 @@ window.addEventListener('DOMContentLoaded', async () => {
     map.onViewChange(() => { if (mapViewCheckbox.checked) renderList(true); });
   }
   nearby.addEventListener('submit', findPlace);
-  radiusSelect.addEventListener('change', () => { if (center) selectPlace(center); });
+  useLocationButton.hidden = false;
+  useLocationButton.addEventListener('click', locateUser);
+  place.addEventListener('input', () => {
+    if (!isLocating()) return;
+    placeSearchVersion++;
+    placeStatus = '';
+    renderPlaceSearch();
+  });
+  radiusSelect.addEventListener('change', () => { if (center) applyFilters(true); });
   placeResult.addEventListener('change', () => {
     const result = placeResults[Number(placeResult.value)];
     if (result) selectPlace(result);

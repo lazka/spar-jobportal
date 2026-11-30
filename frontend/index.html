@@ -49,15 +49,20 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
                   </summary>
                   <div class="muted search-note">
-                    <p><span data-i18n="privacyBefore">Die Umkreissuche sendet deine Eingabe an</span> <a href="https://nominatim.openstreetmap.org/">Nominatim</a> (© <a href="https://www.openstreetmap.org/copyright" data-i18n="osmContributors">OpenStreetMap-Mitwirkende</a>).</p>
+                    <p><span data-i18n="privacyBefore">Für eingegebene Ortsnamen und Adressen nutzt die Umkreissuche</span> <a href="https://nominatim.openstreetmap.org/">Nominatim</a> (© <a href="https://www.openstreetmap.org/copyright" data-i18n="osmContributors">OpenStreetMap-Mitwirkende</a>).</p>
                     <p id="map-coverage-note" hidden></p>
                   </div>
                 </details>
               </div>
               <div class="place-input">
-                <input id="place" placeholder="z. B. Graz oder 8010" data-i18n-placeholder="placePlaceholder" required maxlength="100">
-                <button id="clear-place" class="place-clear" type="button" title="Umkreis entfernen" aria-label="Umkreis entfernen" data-i18n-title="clearRadius" data-i18n-aria-label="clearRadius" hidden>
-                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m4 3 4 4 4-4 1 1-4 4 4 4-1 1-4-4-4 4-1-1 4-4-4-4z"/></svg>
+                <div class="place-text">
+                  <input id="place" placeholder="z. B. Graz oder 8010" data-i18n-placeholder="placePlaceholder" required maxlength="100">
+                  <button id="clear-place" class="place-clear" type="button" title="Umkreis entfernen" aria-label="Umkreis entfernen" data-i18n-title="clearRadius" data-i18n-aria-label="clearRadius" hidden>
+                    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m4 3 4 4 4-4 1 1-4 4 4 4-1 1-4-4-4 4-1-1 4-4-4-4z"/></svg>
+                  </button>
+                </div>
+                <button id="use-location" type="button" title="Meinen Standort verwenden" aria-label="Meinen Standort verwenden" data-i18n-title="useLocation" data-i18n-aria-label="useLocation" hidden>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0ZM12 2v5m0 10v5M2 12h5m10 0h5"/></svg>
                 </button>
               </div>
             </div>

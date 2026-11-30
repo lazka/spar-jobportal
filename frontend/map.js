@@ -152,8 +152,9 @@ export function createMap(container, onSelectSite) {
    * @param {Map<string, Site>} sites
    * @param {Coordinates | undefined} center
    * @param {number} radiusKm
+   * @param {Coordinates | undefined} directionsOrigin
    */
-  function draw(sites, center, radiusKm) {
+  function draw(sites, center, radiusKm, directionsOrigin) {
     pendingSite = null;
     map.closePopup();
     clusters.clearLayers();
@@ -218,7 +219,7 @@ export function createMap(container, onSelectSite) {
       const toggle = node('summary');
       toggle.append(lineIcon(ellipsisIconPath));
       const menu = node('div', '', 'more-actions-panel');
-      const googleMaps = googleMapsLink(googleMapsDestination(site.jobs, site.pair), center);
+      const googleMaps = googleMapsLink(googleMapsDestination(site.jobs, site.pair), directionsOrigin);
       menu.append(googleMaps.link);
       actions.append(toggle, menu);
       actions.addEventListener('toggle', () => {

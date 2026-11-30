@@ -33,10 +33,11 @@ function sparLink(url, label, hostname = 'jobs.spar.at') {
 /**
  * @param {Job} job
  * @param {Coordinates | undefined} center
+ * @param {Coordinates | undefined} directionsOrigin
  * @param {ShowSite} onShowSite
  * @param {ShareJob} onShare
  */
-function jobCard(job, center, onShowSite, onShare) {
+function jobCard(job, center, directionsOrigin, onShowSite, onShare) {
   const item = node('li', '', 'card');
   const orgType = job.unit?.orgType;
   if (job.jobField || orgType) {
@@ -134,7 +135,7 @@ function jobCard(job, center, onShowSite, onShare) {
   }
   const shop = sparLink(job.unit?.relatedShop?.pageUrl, t('viewShop'), 'www.spar.at');
   const destination = googleMapsDestination([job], job.siteCoordinates);
-  const googleMaps = destination ? googleMapsLink(destination, center).link : null;
+  const googleMaps = destination ? googleMapsLink(destination, directionsOrigin).link : null;
   if (posting || shop || googleMaps) {
     const more = node('details', '', 'more-actions');
     more.setAttribute('name', 'job-actions');
@@ -179,6 +180,8 @@ export function createJobList({ list, more, backToTop, count, notice, message },
   let rendered = 0;
   /** @type {Coordinates | undefined} */
   let center;
+  /** @type {Coordinates | undefined} */
+  let directionsOrigin;
 
   document.addEventListener('click', event => {
     const open = list.querySelector('details.more-actions[open]');
@@ -197,7 +200,7 @@ export function createJobList({ list, more, backToTop, count, notice, message },
 
   function appendPage(size = pageSize) {
     const next = shown.slice(rendered, rendered + size);
-    list.append(...next.map(job => jobCard(job, center, onShowSite, onShare)));
+    list.append(...next.map(job => jobCard(job, center, directionsOrigin, onShowSite, onShare)));
     rendered += next.length;
     more.hidden = rendered >= shown.length;
     if (!more.hidden) more.textContent = t('moreJobsCount', { count: shown.length - rendered });
@@ -216,11 +219,12 @@ export function createJobList({ list, more, backToTop, count, notice, message },
 
   /**
    * @param {Job[]} jobs
-   * @param {{center?: Coordinates, preservePages?: boolean, limitToMapView?: boolean}} options
+   * @param {{center?: Coordinates, directionsOrigin?: Coordinates, preservePages?: boolean, limitToMapView?: boolean}} options
    */
-  function render(jobs, { center: activeCenter, preservePages, limitToMapView }) {
+  function render(jobs, { center: activeCenter, directionsOrigin: activeOrigin, preservePages, limitToMapView }) {
     shown = jobs;
     center = activeCenter;
+    directionsOrigin = activeOrigin;
     count.textContent = t('jobCount', { count: shown.length });
     notice.hidden = shown.length !== 0;
     message.textContent = t(limitToMapView ? 'noJobsInMapView' : 'noJobs');
