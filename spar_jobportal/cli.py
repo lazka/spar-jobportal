@@ -99,6 +99,9 @@ def write_jobs(
     if shop_urls is None:
         shop_urls = cached_shop_urls(jobs) if shops is not None else {}
     for job in jobs:
+        if "quickApplyWithoutCV" in job:
+            del job["quickApplyWithoutCV"]
+            changed = True
         previous = job["unit"]
         unit = resolve_unit(previous, addresses, corrections, geocodes)
         related_shop = None

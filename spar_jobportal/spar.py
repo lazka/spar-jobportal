@@ -26,7 +26,6 @@ FIELD_KEYS = {
     "Berufsfeld": "jobField",
     "Beschäftigungsausmaß": "employmentType",
     "Eintritt zum": "start",
-    "Schnellbewerbung (ohne Lebenslauf)": "quickApplyWithoutCV",
 }
 
 
@@ -168,8 +167,6 @@ def convert_job(
     job.update({key: values.get(key) for key in FIELD_KEYS.values() if key != "organizationUnit"})
     if not isinstance(job["title"], str) or not job["title"]:
         raise ValueError(f"SPAR did not return a title for job {job['id']}.")
-    if job["quickApplyWithoutCV"] == "Nein":
-        job["quickApplyWithoutCV"] = False
     job["detailUrl"] = links.get("detailPage")
     job["applicationUrl"] = links.get("applyPage")
     job["unit"] = {"id": unit_id, "name": values.get("organizationUnit")}
