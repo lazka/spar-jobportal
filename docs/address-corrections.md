@@ -28,6 +28,8 @@ The [SPAR Austria app's public shops endpoint](https://api-scp.spar-ics.com/mobi
 
 The updater uses this endpoint for shop types, not coordinates. Google Maps links use the related shop type and the existing unit address when both are available. If you manually use catalogue coordinates, cite the endpoint and shop ID in `source`.
 
+For a non-store site, add an object to the array in [`data/spar_named_sites.json`](../data/spar_named_sites.json) with its public-facing `name` and a list of its unit IDs under `units`. The updater exports the name as `unit.type`. Google Maps combines it with the corrected address (`unit.coordinateAddress`) when available, or with `unit.address` otherwise.
+
 ## 3. Add the correction
 
 Add or update the entry keyed by the unit ID in [`data/spar_address_corrections.json`](../data/spar_address_corrections.json). Use one of these approaches:

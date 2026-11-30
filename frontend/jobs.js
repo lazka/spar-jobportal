@@ -3,7 +3,7 @@ import { cleanJobTitle, extractWeeklyHours, removeWeeklyHours } from './job-titl
 
 /** @import { SearchableTitle } from './job-search.js' */
 /** @typedef {[number, number]} Coordinates */
-/** @typedef {{id?: number | string | null, address?: string | null, coordinateAddress?: string, name?: string | null, coordinates?: Coordinates | null, orgType?: string | null, relatedShop?: {pageUrl?: string | null, shopType?: string | null} | null}} JobUnit */
+/** @typedef {{id?: number | string | null, address?: string | null, coordinateAddress?: string, name?: string | null, coordinates?: Coordinates | null, orgType?: string | null, type?: string, relatedShop?: {pageUrl?: string | null, shopType?: string | null} | null}} JobUnit */
 /**
  * @typedef {object} RawJob
  * @property {number} [id]

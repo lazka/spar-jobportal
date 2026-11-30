@@ -11,13 +11,15 @@ export function googleMapsDestination(jobs, coordinates) {
   /** @type {Map<string, string>} */
   const addresses = new Map();
   for (const { unit } of jobs) {
-    const shopType = unit?.relatedShop?.shopType?.trim();
-    const address = unit?.address?.trim();
-    if (shopType && address && !addresses.has(shopType)) addresses.set(shopType, address);
+    const siteName = unit?.type?.trim();
+    const type = siteName || unit?.relatedShop?.shopType?.trim();
+    const correctedAddress = siteName ? unit?.coordinateAddress?.trim() : '';
+    const address = correctedAddress || unit?.address?.trim();
+    if (type && address && !addresses.has(type)) addresses.set(type, address);
   }
   if (addresses.size === 1) {
-    const [[shopType, address]] = addresses;
-    return `${shopType}, ${address}`;
+    const [[type, address]] = addresses;
+    return `${type}, ${address}`;
   }
   return coordinates?.join(',') ?? '';
 }

@@ -13,7 +13,15 @@ from pathlib import Path
 from typing import Any
 
 from .http_client import PoliteOpener
-from .locations import coordinates, geocode, geocode_key, load_corrections, resolve_unit, unit_query
+from .locations import (
+    coordinates,
+    geocode,
+    geocode_key,
+    load_corrections,
+    load_named_sites,
+    resolve_unit,
+    unit_query,
+)
 from .shops import fetch_shop_urls, fetch_shops, map_unit
 from .spar import RepeatedJobError, fetch_jobs, fetch_site_details
 from .storage import as_object, clean_text, read_object, save_json
@@ -23,6 +31,7 @@ ADDRESSES = ROOT / "data/spar_unit_details.json"
 CORRECTIONS = ROOT / "data/spar_address_corrections.json"
 GEOCODES = ROOT / "data/spar_nominatim_cache.json"
 SHOPS_CACHE = ROOT / "data/spar_shops.json"
+NAMED_SITES = ROOT / "data/spar_named_sites.json"
 OUTPUT = ROOT / "frontend/spar_jobs_final.json"
 LOGGER = logging.getLogger(__name__)
 
@@ -83,6 +92,7 @@ def write_jobs(
 ) -> None:
     changed = False
     missing_details = 0
+    named_sites = load_named_sites(NAMED_SITES)
     if shop_urls is None:
         shop_urls = cached_shop_urls(jobs) if shops is not None else {}
     for job in jobs:
@@ -92,6 +102,8 @@ def write_jobs(
                 changed = True
         previous = job["unit"]
         unit = resolve_unit(previous, addresses, corrections, geocodes)
+        if site_name := named_sites.get(str(unit["id"])):
+            unit["type"] = site_name
         related_shop = None
         if shops is None:
             related_shop = previous.get("relatedShop")

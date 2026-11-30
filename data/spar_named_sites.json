@@ -1,0 +1,58 @@
+[
+  {
+    "name": "SPAR ICS",
+    "units": [150358, 150362, 150364, 150756, 151475, 152551, 152677, 161173, 165711, 165714, 165722, 165726, 165729, 165746, 165747, 165748, 165759, 443631, 443632]
+  },
+  {
+    "name": "SPAR Hauptzentrale Salzburg",
+    "units": [150191, 150495, 151700, 152346, 152348, 152833, 157247, 157269, 160789, 160806, 161930, 165486]
+  },
+  {
+    "name": "SPAR Logistikzentrum Marchtrenk",
+    "units": [150864, 151445, 151454, 152453, 152466, 153346]
+  },
+  {
+    "name": "SPAR-Zentrale Graz",
+    "units": [151788, 153267, 153271, 162048]
+  },
+  {
+    "name": "SPAR-Zentrale Dornbirn",
+    "units": [150315, 150975, 152185, 152564, 152566, 153442, 153483]
+  },
+  {
+    "name": "SPAR-Zentrale St. Pölten",
+    "units": [151178, 152126, 152468, 153305, 153307, 153311, 153322]
+  },
+  {
+    "name": "SPAR-Zentrale Maria Saal",
+    "units": [150165, 150734, 151155, 151789, 153031, 153225]
+  },
+  {
+    "name": "SPAR-Zentrale Wörgl",
+    "units": [150904, 151407, 151829, 152580, 152598, 152600, 152659, 152666, 152706, 153404]
+  },
+  {
+    "name": "TANN Wörgl",
+    "units": [152599, 152608]
+  },
+  {
+    "name": "INTERSPAR Bäckerei Wörgl",
+    "units": [152127]
+  },
+  {
+    "name": "INTERSPAR Bäckerei Graz",
+    "units": [152111]
+  },
+  {
+    "name": "SES Spar European Shopping Centers",
+    "units": [165222, 165591, 165600]
+  },
+  {
+    "name": "TANN Föderlach",
+    "units": [152301]
+  },
+  {
+    "name": "MARIANDL Einkaufszentrum",
+    "units": [162456]
+  }
+]

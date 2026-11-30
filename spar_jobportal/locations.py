@@ -54,6 +54,24 @@ def unit_query(address: dict[str, Any], correction: Any) -> str | None:
     return correction_address(correction) or clean_text(address.get("address"))
 
 
+def load_named_sites(path: Path) -> dict[str, str]:
+    sites = json.loads(path.read_text(encoding="utf-8-sig"))
+    if not isinstance(sites, list):
+        raise ValueError(f"{path} must contain an array of named sites.")
+    by_unit: dict[str, str] = {}
+    for index, value in enumerate(sites, start=1):
+        entry = as_object(value)
+        name = clean_text(entry.get("name"))
+        units = entry.get("units")
+        if not name or not isinstance(units, list) or not units:
+            raise ValueError(f"Named site #{index} needs a name and unit IDs.")
+        for unit_id in units:
+            if type(unit_id) is not int or str(unit_id) in by_unit:
+                raise ValueError(f"Invalid or duplicate unit ID {unit_id} at named site {name}.")
+            by_unit[str(unit_id)] = name
+    return by_unit
+
+
 def geocode_key(query: str | None) -> str:
     return query.casefold() if query else ""
 

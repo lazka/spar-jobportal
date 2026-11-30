@@ -62,12 +62,14 @@ class UpdateTests(unittest.TestCase):
             CORRECTIONS=root / "corrections.json",
             GEOCODES=root / "geocodes.json",
             SHOPS_CACHE=root / "spar_shops.json",
+            NAMED_SITES=root / "named_sites.json",
             OUTPUT=root / "jobs.json",
         )
         paths.start()
         self.addCleanup(paths.stop)
         for path in (updater.ADDRESSES, updater.CORRECTIONS, updater.GEOCODES):
             updater.save_json(path, {})
+        updater.save_json(updater.NAMED_SITES, [])
         shops = patch.object(updater, "fetch_shops", return_value={})
         self.fetch_shops = shops.start()
         self.addCleanup(shops.stop)
@@ -76,6 +78,7 @@ class UpdateTests(unittest.TestCase):
         return updater.main(args)
 
     def test_update_uses_only_local_locations_and_preserves_new_jobs(self):
+        updater.save_json(updater.NAMED_SITES, [{"name": "SPAR Regional Office", "units": [10]}])
         updater.save_json(
             updater.ADDRESSES, {"10": {"address": "Hauptplatz 1, Graz", "orgType": "SPAR"}}
         )
@@ -107,6 +110,8 @@ class UpdateTests(unittest.TestCase):
         known, unknown = dataset["jobs"]
         self.assertEqual(known["unit"]["coordinates"], [47, 15])
         self.assertEqual(known["unit"]["orgType"], "SPAR")
+        self.assertEqual(known["unit"]["type"], "SPAR Regional Office")
+        self.assertEqual(known["unit"]["address"], "Hauptplatz 1, Graz")
         self.assertNotIn("coordinateAddress", known["unit"])
         self.assertNotIn("addressSourceJobId", known["unit"])
         self.assertEqual(known["title"], "Originaltitel (m/w/d)")
