@@ -1,5 +1,5 @@
 import { ellipsisIconPath, lineIcon, node } from './dom.js';
-import { googleMapsLink } from './google-maps.js';
+import { googleMapsDestination, googleMapsLink } from './google-maps.js';
 import { jobLabel, locale, t } from './i18n.js';
 import { siteLocation, summarizeSiteJobs } from './jobs.js';
 
@@ -218,7 +218,7 @@ export function createMap(container, onSelectSite) {
       const toggle = node('summary');
       toggle.append(lineIcon(ellipsisIconPath));
       const menu = node('div', '', 'more-actions-panel');
-      const googleMaps = googleMapsLink(site.pair, center);
+      const googleMaps = googleMapsLink(googleMapsDestination(site.jobs, site.pair), center);
       menu.append(googleMaps.link);
       actions.append(toggle, menu);
       actions.addEventListener('toggle', () => {

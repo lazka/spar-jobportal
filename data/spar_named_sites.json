@@ -1,0 +1,22 @@
+{
+  "spar-ics-salzburg": {
+    "name": "SPAR ICS",
+    "units": [150358, 150362, 150364, 150756, 151475, 152551, 152677, 161173, 165711, 165714, 165726, 165729, 165746, 165747, 165748, 165759, 443631, 443632]
+  },
+  "spar-marchtrenk": {
+    "name": "SPAR Logistikzentrum Marchtrenk",
+    "units": [150864, 151445, 151454, 152453, 152466, 153346]
+  },
+  "ses-salzburg": {
+    "name": "SES Spar European Shopping Centers",
+    "units": [165222, 165591, 165600]
+  },
+  "tann-foederlach": {
+    "name": "TANN Föderlach",
+    "units": [152301]
+  },
+  "mariandl-krems": {
+    "name": "MARIANDL Einkaufszentrum",
+    "units": [162456]
+  }
+}

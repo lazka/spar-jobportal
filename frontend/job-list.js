@@ -1,5 +1,5 @@
 import { ellipsisIconPath, lineIcon, node } from './dom.js';
-import { googleMapsLink } from './google-maps.js';
+import { googleMapsDestination, googleMapsLink } from './google-maps.js';
 import { jobLabel, t } from './i18n.js';
 import { distanceKm, jobLocation } from './jobs.js';
 
@@ -126,7 +126,8 @@ function jobCard(job, center, onShowSite, onShare) {
     actions.append(button);
   }
   const shop = sparLink(job.unit?.relatedShop?.pageUrl, t('viewShop'), 'www.spar.at');
-  const googleMaps = siteKey && job.siteCoordinates ? googleMapsLink(job.siteCoordinates, center).link : null;
+  const destination = googleMapsDestination([job], job.siteCoordinates);
+  const googleMaps = destination ? googleMapsLink(destination, center).link : null;
   if (posting || shop || googleMaps) {
     const more = node('details', '', 'more-actions');
     more.setAttribute('name', 'job-actions');

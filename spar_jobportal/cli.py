@@ -13,8 +13,16 @@ from pathlib import Path
 from typing import Any
 
 from .http_client import PoliteOpener
-from .locations import coordinates, geocode, geocode_key, load_corrections, resolve_unit, unit_query
-from .shops import fetch_shop_urls, fetch_shops, map_unit
+from .locations import (
+    coordinates,
+    geocode,
+    geocode_key,
+    load_corrections,
+    load_named_sites,
+    resolve_unit,
+    unit_query,
+)
+from .shops import fetch_shop_urls, fetch_shops, index_shops, map_unit, shop_site_name
 from .spar import RepeatedJobError, fetch_jobs, fetch_site_details
 from .storage import as_object, clean_text, read_object, save_json
 
@@ -23,6 +31,7 @@ ADDRESSES = ROOT / "data/spar_unit_details.json"
 CORRECTIONS = ROOT / "data/spar_address_corrections.json"
 GEOCODES = ROOT / "data/spar_nominatim_cache.json"
 SHOPS_CACHE = ROOT / "data/spar_shops.json"
+NAMED_SITES = ROOT / "data/spar_named_sites.json"
 OUTPUT = ROOT / "frontend/spar_jobs_final.json"
 LOGGER = logging.getLogger(__name__)
 
@@ -83,23 +92,33 @@ def write_jobs(
 ) -> None:
     changed = False
     missing_details = 0
-    by_bnr = shops if shops is not None else {}
+    by_bnr = shops
+    if by_bnr is None:
+        by_bnr = index_shops(read_object(SHOPS_CACHE)) if SHOPS_CACHE.exists() else {}
+    named_sites = load_named_sites(NAMED_SITES)
     if shop_urls is None:
         shop_urls = cached_shop_urls(jobs) if shops is not None else {}
     for job in jobs:
         previous = job["unit"]
         unit = resolve_unit(previous, addresses, corrections, geocodes)
-        mapped = map_unit(unit, by_bnr)
         related_shop = None
         if shops is None:
             related_shop = previous.get("relatedShop")
-        elif (bnr := mapped["bnr"]) is not None:
-            related_shop = {
-                "bnr": bnr,
-                "shopType": mapped["shopTypeName"],
-                "pageUrl": shop_urls.get(bnr),
-            }
+        else:
+            mapped = map_unit(unit, by_bnr)
+            if (bnr := mapped["bnr"]) is not None:
+                related_shop = {
+                    "bnr": bnr,
+                    "shopType": mapped["shopTypeName"],
+                    "pageUrl": shop_urls.get(bnr),
+                }
         unit["relatedShop"] = related_shop
+        location_name = named_sites.get(str(unit["id"]))
+        if location_name is None:
+            bnr = clean_text(as_object(related_shop).get("bnr"))
+            location_name = shop_site_name(unit, by_bnr.get(bnr, {})) if bnr else None
+        if location_name:
+            unit["locationName"] = location_name
         changed |= unit != previous
         job["unit"] = unit
         missing_details += not has_unit_details(as_object(addresses.get(str(unit["id"]))))

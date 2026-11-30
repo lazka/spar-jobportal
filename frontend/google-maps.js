@@ -1,10 +1,28 @@
 import { node } from './dom.js';
 import { t } from './i18n.js';
 
-/** @import { Coordinates } from './jobs.js' */
+/** @import { Coordinates, RawJob } from './jobs.js' */
 
 /**
- * @param {Coordinates} destination
+ * @param {RawJob[]} jobs
+ * @param {Coordinates | null} coordinates
+ */
+export function googleMapsDestination(jobs, coordinates) {
+  /** @type {Map<string, string>} */
+  const addresses = new Map();
+  for (const { unit } of jobs) {
+    const name = unit?.locationName?.trim();
+    if (name && !addresses.get(name)) addresses.set(name, unit?.address?.trim() ?? '');
+  }
+  if (addresses.size === 1) {
+    const [[name, address]] = addresses;
+    return address ? `${name}, ${address}` : name;
+  }
+  return coordinates?.join(',') ?? '';
+}
+
+/**
+ * @param {string} destination
  * @param {Coordinates | undefined} origin
  */
 export function googleMapsLink(destination, origin) {
@@ -12,9 +30,9 @@ export function googleMapsLink(destination, origin) {
   url.searchParams.set('api', '1');
   if (origin) {
     url.searchParams.set('origin', origin.join(','));
-    url.searchParams.set('destination', destination.join(','));
+    url.searchParams.set('destination', destination);
   } else {
-    url.searchParams.set('query', destination.join(','));
+    url.searchParams.set('query', destination);
   }
 
   const link = node('a', '', 'button');
