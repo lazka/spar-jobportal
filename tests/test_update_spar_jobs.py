@@ -58,12 +58,11 @@ class UpdateTests(unittest.TestCase):
             CORRECTIONS=root / "corrections.json",
             GEOCODES=root / "geocodes.json",
             SHOPS_CACHE=root / "spar_shops.json",
-            NAMED_SITES=root / "named_sites.json",
             OUTPUT=root / "jobs.json",
         )
         paths.start()
         self.addCleanup(paths.stop)
-        for path in (updater.ADDRESSES, updater.CORRECTIONS, updater.GEOCODES, updater.NAMED_SITES):
+        for path in (updater.ADDRESSES, updater.CORRECTIONS, updater.GEOCODES):
             updater.save_json(path, {})
         shops = patch.object(updater, "fetch_shops", return_value={})
         self.fetch_shops = shops.start()
@@ -128,10 +127,9 @@ class UpdateTests(unittest.TestCase):
         self.fetch_shops.return_value = {
             "3500": {
                 "bnr": "3500",
-                "name": "EUROSPAR Frankenburg",
                 "type": 4,
                 "shopTypeName": "EUROSPAR",
-                "location": {"address": "Hauptstraße 42", "post": "4873", "city": "Frankenburg"},
+                "location": {"address": "Hauptstraße 42", "post": "4873"},
             }
         }
         job = {"id": 1, "unit": {"id": 10, "name": name}}
@@ -154,7 +152,6 @@ class UpdateTests(unittest.TestCase):
             unit["relatedShop"], {"bnr": "3500", "shopType": "EUROSPAR", "pageUrl": page_url}
         )
         self.assertNotIn("shopType", unit)
-        self.assertEqual(unit["locationName"], "EUROSPAR Frankenburg")
         dataset["jobs"][0]["unit"] = {**unit, "unitGroup": "ES1", "addressSourceJobId": 1}
         updater.save_json(updater.OUTPUT, dataset)
         shops_before = updater.SHOPS_CACHE.read_bytes()

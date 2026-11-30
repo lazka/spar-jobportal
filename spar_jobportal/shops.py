@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-import math
 import re
 from typing import Any
 
@@ -22,11 +21,7 @@ INTERSPAR_UNIT = re.compile(r"IM([0-9]{2})(-100)?")
 def fetch_shops(opener: PoliteOpener) -> dict[str, dict[str, Any]]:
     """Fetch and index the mobile catalogue by branch number."""
     _, body = opener.get(SHOPS_ENDPOINT, "application/json")
-    return index_shops(as_object(json.loads(body)))
-
-
-def index_shops(catalogue: dict[str, Any]) -> dict[str, dict[str, Any]]:
-    shops = catalogue.get("shop")
+    shops = as_object(json.loads(body)).get("shop")
     if not isinstance(shops, list) or not shops:
         raise ValueError("Expected a non-empty mobile shop catalogue.")
     by_bnr: dict[str, dict[str, Any]] = {}
@@ -37,33 +32,6 @@ def index_shops(catalogue: dict[str, Any]) -> dict[str, dict[str, Any]]:
             raise ValueError("The mobile shop catalogue has an invalid or duplicate shop entry.")
         by_bnr[bnr] = shop
     return by_bnr
-
-
-def shop_site_name(unit: dict[str, Any], shop: dict[str, Any]) -> str | None:
-    name = clean_text(shop.get("name"))
-    location = as_object(shop.get("location"))
-    street = clean_text(location.get("address"))
-    post = clean_text(location.get("post"))
-    if not (name and street and post):
-        return None
-
-    # A related shop can be at a different address from the hiring unit's site.
-    address = clean_text(unit.get("address")) or ""
-    unit_street, _, locality = address.rpartition(",")
-    same_address = (
-        re.sub(r"\W+", "", unit_street.casefold()) == re.sub(r"\W+", "", street.casefold())
-        and locality.strip().split(" ", 1)[0] == post
-    )
-    point = unit.get("coordinates")
-    geo = as_object(location.get("geo"))
-    lat, lon = geo.get("lat"), geo.get("lon")
-    if not same_address:
-        if point is None or not isinstance(lat, (int, float)) or not isinstance(lon, (int, float)):
-            return None
-        # Approximate metres per degree at Austrian latitudes.
-        if math.hypot((point[0] - lat) * 111_000, (point[1] - lon) * 75_000) > 250:
-            return None
-    return name
 
 
 def fetch_shop_urls(opener: PoliteOpener) -> dict[str, str]:

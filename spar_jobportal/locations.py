@@ -45,21 +45,6 @@ def load_corrections(path: Path) -> dict[str, Any]:
     return corrections
 
 
-def load_named_sites(path: Path) -> dict[str, str]:
-    by_unit: dict[str, str] = {}
-    for key, value in read_object(path).items():
-        entry = as_object(value)
-        name = clean_text(entry.get("name"))
-        units = entry.get("units")
-        if not name or not isinstance(units, list) or not units:
-            raise ValueError(f"Named site {key} needs a name and unit IDs.")
-        for unit_id in units:
-            if type(unit_id) is not int or str(unit_id) in by_unit:
-                raise ValueError(f"Invalid or duplicate unit ID {unit_id} at named site {key}.")
-            by_unit[str(unit_id)] = name
-    return by_unit
-
-
 def unit_query(address: dict[str, Any], correction: Any) -> str | None:
     query = correction if isinstance(correction, str) else as_object(correction).get("address")
     return clean_text(query) or clean_text(address.get("address"))

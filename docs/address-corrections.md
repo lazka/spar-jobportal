@@ -26,9 +26,7 @@ This prints unresolved units without making network requests. It can still rebui
 
 The [SPAR Austria app's public shops endpoint](https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops) returns the shop catalogue as JSON. In the top-level `shop` array, match `name` and the full address (`location.address`, `location.post`, `location.city`). The coordinates are `location.geo.lat` and `location.geo.lon`. For example, shop `1277` is SPAR Lech at Omesberg 211, 6764 Lech. The catalogue's `id` and `bnr` identify the **shop**, not the jobs **unit**; keep using `unit.id` as the correction key.
 
-The updater uses the catalogue for shop types and for Google Maps names when the shop matches the unit's site. The catalogue does not set the portal's pin. If you manually use its coordinates, cite the endpoint and shop ID in `source`.
-
-For a verified public-facing name that the shop catalogue does not supply, add an entry to [`data/spar_named_sites.json`](../data/spar_named_sites.json) with the site's `name` and `units` (all unit IDs based there). The portal combines `unit.locationName` with `unit.address` for Google Maps.
+The updater uses this endpoint for shop types, not coordinates. Google Maps links use the related shop type and the existing unit address when both are available. If you manually use catalogue coordinates, cite the endpoint and shop ID in `source`.
 
 ## 3. Add the correction
 
