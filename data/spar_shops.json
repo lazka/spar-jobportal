@@ -22172,8 +22172,8 @@
         "post": "1100",
         "city": "Wien",
         "geo": {
-          "lat": 48.1676,
-          "lon": 16.35555
+          "lat": 48.167355,
+          "lon": 16.356513
         }
       },
       "openhours": {
@@ -89559,104 +89559,6 @@
       }
     },
     {
-      "id": 4103,
-      "bnr": "4103",
-      "name": "EUROSPAR Hinterleitner Oberschützen",
-      "type": 4,
-      "shopTypeName": "EUROSPAR",
-      "contact": "Herr Hinterleitner",
-      "phonenumber": "03353/36808",
-      "faxnumber": "03353/36808-20",
-      "email": "hubert.hinterleitner@sparmarkt.at",
-      "location": {
-        "address": "",
-        "post": "0",
-        "city": "",
-        "geo": {
-          "lat": 47.335222,
-          "lon": 16.220492
-        }
-      },
-      "openhours": {
-        "fri": [],
-        "mon": [],
-        "sat": [],
-        "sun": [],
-        "thu": [],
-        "tue": [],
-        "wed": []
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "cashMachine",
-          "name": "Bankomat/ATM"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "chargingStation",
-          "name": "E-Tankstelle"
-        },
-        {
-          "icon": "freshFish",
-          "name": "Frischfisch"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "flowers",
-          "name": "Blumen"
-        },
-        {
-          "icon": "breadSelfService",
-          "name": "Brot in Selbstbedienung"
-        },
-        {
-          "icon": "veganProducts",
-          "name": "Vegane Produkte"
-        },
-        {
-          "icon": "coffeeToGo",
-          "name": "Coffee to go"
-        },
-        {
-          "icon": "wifi",
-          "name": "WLAN"
-        },
-        {
-          "icon": "returnCookingOil",
-          "name": "Rücknahme Speisealtöl"
-        },
-        {
-          "icon": "lottery",
-          "name": "Lotto/Toto"
-        }
-      ],
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": true,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 0,
-      "provinceType": {
-        "id": 4,
-        "name": "Burgenland"
-      }
-    },
-    {
       "id": 4993,
       "bnr": "4993",
       "name": "EUROSPAR Supper & Holly Siegendorf",
@@ -89890,6 +89792,134 @@
       "pwShowPrices": true,
       "independentMarket": true,
       "pwPreorder": true,
+      "salesChannel": 3,
+      "provinceType": {
+        "id": 4,
+        "name": "Burgenland"
+      }
+    },
+    {
+      "id": 5287,
+      "bnr": "5287",
+      "name": "EUROSPAR Hinterleitner Oberschützen",
+      "type": 4,
+      "shopTypeName": "EUROSPAR",
+      "contact": "Herr Hinterleitner",
+      "phonenumber": "03353/36808",
+      "faxnumber": "03353/36808-20",
+      "email": "hubert.hinterleitner@sparmarkt.at",
+      "location": {
+        "address": "Tatzmannsdorferstraße  51",
+        "post": "7432",
+        "city": "Oberschützen",
+        "geo": {
+          "lat": 47.335222,
+          "lon": 16.220492
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:50",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "cashMachine",
+          "name": "Bankomat/ATM"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "freshFish",
+          "name": "Frischfisch"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "breadSelfService",
+          "name": "Brot in Selbstbedienung"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "returnCookingOil",
+          "name": "Rücknahme Speisealtöl"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        }
+      ],
+      "pwIsSelectable": true,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
       "salesChannel": 3,
       "provinceType": {
         "id": 4,
@@ -95008,7 +95038,7 @@
           "name": "EC"
         }
       ],
-      "pwIsSelectable": false,
+      "pwIsSelectable": true,
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
@@ -95614,16 +95644,21 @@
         "fri": [
           {
             "open": "08:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "mon": [
           {
             "open": "08:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
-        "sat": [],
+        "sat": [
+          {
+            "open": "08:00",
+            "close": "18:00"
+          }
+        ],
         "sun": [
           {
             "open": "14:00",
@@ -95633,19 +95668,19 @@
         "thu": [
           {
             "open": "08:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "tue": [
           {
             "open": "08:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "wed": [
           {
             "open": "08:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ]
       },
@@ -124789,7 +124824,12 @@
             "close": "18:00"
           }
         ],
-        "mon": [],
+        "mon": [
+          {
+            "open": "07:30",
+            "close": "12:30"
+          }
+        ],
         "sat": [
           {
             "open": "07:30",
@@ -128161,7 +128201,7 @@
           }
         ]
       },
-      "partyService": false,
+      "partyService": true,
       "features": [
         {
           "icon": "parking",
@@ -128194,6 +128234,10 @@
         {
           "icon": "breadSelfService",
           "name": "Brot in Selbstbedienung"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
         },
         {
           "icon": "sushi",
@@ -131428,7 +131472,12 @@
             "close": "17:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -133845,6 +133894,92 @@
             "close": "24:00"
           }
         ]
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "breadSelfService",
+          "name": "Brot in Selbstbedienung"
+        },
+        {
+          "icon": "chilledBeveragesBulkUnits",
+          "name": "Gekühlte Getränke"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
+        }
+      ],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 7,
+        "name": "Vorarlberg"
+      }
+    },
+    {
+      "id": 1502,
+      "bnr": "1502",
+      "name": "ENI Beer Bregenz Rhienstrasse",
+      "type": 40,
+      "shopTypeName": "SE-TM DESPAR Express",
+      "contact": "BEER Jacqueline",
+      "phonenumber": "05574/43760",
+      "faxnumber": "",
+      "email": "beer_station.bregenz@gmx.at",
+      "location": {
+        "address": "Rheinstraße 4",
+        "post": "6900",
+        "city": "Bregenz",
+        "geo": {
+          "lat": 47.49664306640625,
+          "lon": 9.722860336303711
+        }
+      },
+      "openhours": {
+        "fri": [],
+        "mon": [],
+        "sat": [],
+        "sun": [],
+        "thu": [],
+        "tue": [],
+        "wed": []
       },
       "partyService": false,
       "features": [
@@ -148635,7 +148770,7 @@
         "sat": [
           {
             "open": "07:00",
-            "close": "17:30"
+            "close": "18:00"
           }
         ],
         "sun": [],
@@ -151723,7 +151858,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,

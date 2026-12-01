@@ -462,6 +462,10 @@
     "address": "Spar-Straße 1, 6300 Wörgl",
     "note": "SPAR's published Wörgl headquarters address; this is the unit base, not necessarily the job location."
   },
+  "152268": {
+    "address": "Spar-Straße 1, 6300 Wörgl",
+    "note": "The listing uses Madersbacherweg 11 for the Wörgl back office. SPAR publishes Spar-Straße 1 for the same regional headquarters: https://www.spar.at/unternehmen. This is the unit base, not the job's sales territory."
+  },
   "152580": {
     "address": "Spar-Straße 1, 6300 Wörgl",
     "note": "SPAR's published Wörgl headquarters address; this is the unit base, not necessarily the job location."

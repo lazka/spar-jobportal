@@ -3793,5 +3793,15 @@
     "address": "Porzellangasse 43, 1090 Wien, Österreich",
     "name": "GM-04-823 Wien, 9. Bez, Porzellang.",
     "orgType": "SPAR"
+  },
+  "152938": {
+    "address": "Grazer Straße 79, 8605 Kapfenberg, Österreich",
+    "name": "TANN-05-0365 Fil. Kapfenberg IM47",
+    "orgType": "SPAR"
+  },
+  "152268": {
+    "address": "Madersbacherweg 11, 6300 Wörgl, Österreich",
+    "name": "ZN02-840 Backoffice",
+    "orgType": "SPAR"
   }
 }
