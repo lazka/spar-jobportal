@@ -402,8 +402,8 @@ window.addEventListener('DOMContentLoaded', async () => {
     findPlaceButton.disabled = locating || searchingPlaces;
     useLocationButton.disabled = searchingPlaces;
     useLocationButton.setAttribute('aria-disabled', String(locating));
-    clearPlace.hidden = !center;
-    clearPlace.disabled = searchingPlaces;
+    clearPlace.hidden = !place.value;
+    clearPlace.disabled = locating || searchingPlaces;
 
     const status = placeStatus && placeStatus !== 'startingLocation' ? t(placeStatus) : '';
     const keptRadius = center && placeStatus && placeStatus !== 'searchingPlace' && !locating
@@ -498,14 +498,16 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   nearby.addEventListener('submit', findPlace);
   useLocationButton.addEventListener('click', locateUser);
+  place.addEventListener('input', renderPlaceSearch);
   radiusSelect.addEventListener('change', () => { if (center) applyFilters(true); });
   placeResult.addEventListener('change', () => {
     const result = placeResults[Number(placeResult.value)];
     if (result) selectPlace(result);
   });
   clearPlace.addEventListener('click', () => {
-    clearPlaceSelection();
-    refreshFilters();
+    place.value = '';
+    if (placeStatus === 'noPlace' || placeStatus === 'placeError') placeStatus = '';
+    renderPlaceSearch();
     place.focus();
   });
   renderPlaceSearch();
