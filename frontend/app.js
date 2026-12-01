@@ -398,12 +398,15 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   function renderPlaceSearch() {
     const locating = isLocating();
+    const hasSearchedPlace = center?.label != null;
     place.disabled = locating;
     findPlaceButton.disabled = locating || searchingPlaces;
     useLocationButton.disabled = searchingPlaces;
     useLocationButton.setAttribute('aria-disabled', String(locating));
-    clearPlace.hidden = !place.value;
+    clearPlace.hidden = !place.value && !hasSearchedPlace;
     clearPlace.disabled = locating || searchingPlaces;
+    clearPlace.title = t(hasSearchedPlace ? 'clearRadius' : 'clearPlaceSearch');
+    clearPlace.setAttribute('aria-label', clearPlace.title);
 
     const status = placeStatus && placeStatus !== 'startingLocation' ? t(placeStatus) : '';
     const keptRadius = center && placeStatus && placeStatus !== 'searchingPlace' && !locating
@@ -505,9 +508,14 @@ window.addEventListener('DOMContentLoaded', async () => {
     if (result) selectPlace(result);
   });
   clearPlace.addEventListener('click', () => {
-    place.value = '';
-    if (placeStatus === 'noPlace' || placeStatus === 'placeError') placeStatus = '';
-    renderPlaceSearch();
+    if (center?.label != null) {
+      clearPlaceSelection();
+      refreshFilters();
+    } else {
+      place.value = '';
+      if (placeStatus === 'noPlace' || placeStatus === 'placeError') placeStatus = '';
+      renderPlaceSearch();
+    }
     place.focus();
   });
   renderPlaceSearch();
