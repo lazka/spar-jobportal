@@ -109,7 +109,6 @@ window.addEventListener('DOMContentLoaded', async () => {
   try {
     await initLanguage();
     translatePage();
-    languageToggle.hidden = false;
   } finally {
     document.documentElement.classList.remove('awaiting-language');
   }
@@ -367,6 +366,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   }
 
   function applyFilters(fitView = !mapViewCheckbox.checked) {
+    if (loadState !== 'ready') return;
     const radiusKm = radius();
     appliedQuery = search.value.trim();
     const matchingFilters = filterJobs(jobs, { ...jobFilters(), query: appliedQuery });
@@ -497,6 +497,26 @@ window.addEventListener('DOMContentLoaded', async () => {
     }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300_000 });
   }
 
+  nearby.addEventListener('submit', findPlace);
+  useLocationButton.addEventListener('click', locateUser);
+  place.addEventListener('input', () => {
+    if (!isLocating()) return;
+    placeSearchVersion++;
+    placeStatus = '';
+    renderPlaceSearch();
+  });
+  radiusSelect.addEventListener('change', () => { if (center) applyFilters(true); });
+  placeResult.addEventListener('change', () => {
+    const result = placeResults[Number(placeResult.value)];
+    if (result) selectPlace(result);
+  });
+  clearPlace.addEventListener('click', () => {
+    clearPlaceSelection();
+    refreshFilters();
+    place.focus();
+  });
+  renderPlaceSearch();
+
   try {
     ({ jobs, lastUpdated } = await loadJobs());
   } catch (error) {
@@ -559,24 +579,5 @@ window.addEventListener('DOMContentLoaded', async () => {
     });
     map.onViewChange(() => { if (mapViewCheckbox.checked) renderList(true); });
   }
-  nearby.addEventListener('submit', findPlace);
-  useLocationButton.hidden = false;
-  useLocationButton.addEventListener('click', locateUser);
-  place.addEventListener('input', () => {
-    if (!isLocating()) return;
-    placeSearchVersion++;
-    placeStatus = '';
-    renderPlaceSearch();
-  });
-  radiusSelect.addEventListener('change', () => { if (center) applyFilters(true); });
-  placeResult.addEventListener('change', () => {
-    const result = placeResults[Number(placeResult.value)];
-    if (result) selectPlace(result);
-  });
-  clearPlace.addEventListener('click', () => {
-    clearPlaceSelection();
-    refreshFilters();
-    place.focus();
-  });
   applyFilters();
 });
