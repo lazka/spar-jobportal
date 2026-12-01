@@ -398,10 +398,8 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   function renderPlaceSearch() {
     const locating = isLocating();
-    const usingDeviceLocation = center?.label === null;
-    place.disabled = usingDeviceLocation;
-    if (usingDeviceLocation) place.value = t('deviceLocationInput');
-    findPlaceButton.disabled = usingDeviceLocation || searchingPlaces;
+    place.disabled = locating;
+    findPlaceButton.disabled = locating || searchingPlaces;
     useLocationButton.disabled = searchingPlaces;
     useLocationButton.setAttribute('aria-disabled', String(locating));
     clearPlace.hidden = !center;
@@ -480,6 +478,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       placeResults = [];
       placeChoices.hidden = true;
       showUnmapped = false;
+      place.value = '';
       selectPlace({ pair: [coords.latitude, coords.longitude], label: null });
     }, error => {
       if (version !== placeSearchVersion) return;
@@ -499,12 +498,6 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   nearby.addEventListener('submit', findPlace);
   useLocationButton.addEventListener('click', locateUser);
-  place.addEventListener('input', () => {
-    if (!isLocating()) return;
-    placeSearchVersion++;
-    placeStatus = '';
-    renderPlaceSearch();
-  });
   radiusSelect.addEventListener('change', () => { if (center) applyFilters(true); });
   placeResult.addEventListener('change', () => {
     const result = placeResults[Number(placeResult.value)];
