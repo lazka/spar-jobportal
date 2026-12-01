@@ -3803,5 +3803,35 @@
     "address": "Madersbacherweg 11, 6300 Wörgl, Österreich",
     "name": "ZN02-840 Backoffice",
     "orgType": "SPAR"
+  },
+  "150657": {
+    "address": "Weidlinger Straße 7, 3400 Klosterneuburg, Österreich",
+    "name": "SM1-04-887 Klosterneuburg, Weidlinger",
+    "orgType": "SPAR"
+  },
+  "152331": {
+    "address": "Nr. 358, 5090 Lofer, Österreich",
+    "name": "SM2-02-218 Lofer",
+    "orgType": "SPAR"
+  },
+  "161896": {
+    "address": "Ikea-Platz 2, 4053 Haid, Österreich",
+    "name": "MM06-055 Lager",
+    "orgType": "Maximarkt"
+  },
+  "160689": {
+    "address": "Zehnergürtel 12-24, 2700 Wr. Neustadt, Österreich",
+    "name": "TANN-04-0370 Fil. Fischap. IM70",
+    "orgType": "SPAR"
+  },
+  "151108": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "HZ340 Employer Branding & Recruiting",
+    "orgType": "SPAR"
+  },
+  "152793": {
+    "address": "Großfeldstraße 18, 1210 Wien, Österreich",
+    "name": "SM1-04-150 Wien, 21.Bez, Großfeldstr.",
+    "orgType": "SPAR"
   }
 }

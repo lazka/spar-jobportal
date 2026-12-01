@@ -19424,5 +19424,95 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "weidlinger strasse 7, 3400 klosterneuburg, österreich": {
+    "status": "matched",
+    "query": "Weidlinger Straße 7, 3400 Klosterneuburg, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-01T20:35:32.024863+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2963448,
+    "longitude": 16.3330021,
+    "displayName": "Spar, 7, Weidlinger Straße, Katastralgemeinde Klosterneuburg, Weidling, Klosterneuburg, Bezirk Tulln, Niederösterreich, 3400, Österreich",
+    "osmType": "way",
+    "osmId": 162721425,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "7",
+      "road": "Weidlinger Straße",
+      "suburb": "Katastralgemeinde Klosterneuburg",
+      "village": "Weidling",
+      "town": "Klosterneuburg",
+      "county": "Bezirk Tulln",
+      "state": "Niederösterreich",
+      "ISO3166-2-lvl4": "AT-3",
+      "postcode": "3400",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "nr. 358, 5090 lofer, österreich": {
+    "status": "not_found",
+    "query": "Nr. 358, 5090 Lofer, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-01T20:35:47.267553+00:00",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "zehnergürtel 12-24, 2700 wr. neustadt, österreich": {
+    "status": "matched",
+    "query": "Zehnergürtel 12-24, 2700 Wr. Neustadt, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-01T20:36:02.299420+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.8191305,
+    "longitude": 16.2169972,
+    "displayName": "Fischapark, 12-24, Zehnergürtel, Katastralgemeinde Wiener Neustadt, Wiener Neustadt, Niederösterreich, 2700, Österreich",
+    "osmType": "way",
+    "osmId": 1117310330,
+    "category": "shop",
+    "type": "mall",
+    "address": {
+      "shop": "Fischapark",
+      "house_number": "12-24",
+      "road": "Zehnergürtel",
+      "suburb": "Katastralgemeinde Wiener Neustadt",
+      "town": "Wiener Neustadt",
+      "state": "Niederösterreich",
+      "ISO3166-2-lvl4": "AT-3",
+      "postcode": "2700",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "grossfeldstrasse 18, 1210 wien, österreich": {
+    "status": "matched",
+    "query": "Großfeldstraße 18, 1210 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-01T20:36:17.329741+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2688653,
+    "longitude": 16.4393299,
+    "displayName": "18, Großfeldstraße, Großfeldsiedlung, Katastralgemeinde Leopoldau, Floridsdorf, Wien, 1210, Österreich",
+    "osmType": "way",
+    "osmId": 236837137,
+    "category": "building",
+    "type": "yes",
+    "address": {
+      "house_number": "18",
+      "road": "Großfeldstraße",
+      "quarter": "Großfeldsiedlung",
+      "suburb": "Katastralgemeinde Leopoldau",
+      "city_district": "Floridsdorf",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1210",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }

@@ -1,4 +1,10 @@
 {
+  "152331": {
+    "latitude": 47.583199,
+    "longitude": 12.693513,
+    "source": "SPAR Lofer store page, shop 2218: https://www.spar.at/standorte/spar-lofer-5090-lofer-358",
+    "note": "Job 8185 lists Nr. 358, 5090 Lofer. Nominatim found no match for that address; the pin comes from the official shop catalogue and matches the store page's route link."
+  },
   "153424": {
     "latitude": 47.056909,
     "longitude": 16.073475,
