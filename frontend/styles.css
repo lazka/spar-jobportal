@@ -386,6 +386,7 @@ button.button-primary:enabled:hover, .button.button-primary:hover {
   color: var(--white);
 }
 
+.results-view-switch { display: none; }
 .layout { display: grid; grid-template-columns: minmax(19rem, 2fr) minmax(0, 3fr); align-items: start; gap: 1.5rem; }
 .panel { min-width: 0; }
 .panel-head {
@@ -791,9 +792,51 @@ body:has(.map-fullscreen[open]) { overflow: hidden; }
 @media (max-width: 760px) {
   .nearby { grid-template-columns: minmax(6rem, 7rem) minmax(0, 1fr); }
   .place-field { grid-column: 1 / -1; }
-  .layout { grid-template-columns: 1fr; }
-  .map-panel { grid-row: 1; position: static; }
+  .results-view-switch {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .1875rem;
+    margin-bottom: .75rem;
+    padding: .1875rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--pale-red);
+  }
+  .results-view-switch button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .125rem .35rem;
+    padding-inline: .35rem;
+    border-color: transparent;
+    background: transparent;
+    color: var(--deep-red);
+  }
+  .results-view-switch button:hover { border-color: var(--deep-red); }
+  .results-view-switch button[aria-pressed="true"] {
+    background: var(--spar-red);
+    color: var(--white);
+  }
+  .results-view-switch svg { width: 1rem; flex: none; }
+  .view-jobs-count { font-weight: 400; font-variant-numeric: tabular-nums; }
+  .view-jobs-count:empty { display: none; }
+  .layout { position: relative; grid-template-columns: minmax(0, 1fr); }
+  .map-panel { position: static; }
+  .layout[data-mobile-view="map"] > .jobs-panel { display: none; }
+  /* Keep Leaflet sized while hidden so its bounds still work as a list filter. */
+  .layout[data-mobile-view="jobs"] > .map-panel {
+    position: absolute;
+    inset: 0 0 auto;
+    height: 0;
+    overflow: clip;
+    visibility: hidden;
+  }
   .map-frame { height: clamp(22rem, 65vh, 38rem); }
+}
+
+@media (forced-colors: active) {
+  .results-view-switch button[aria-pressed="true"] { border-color: Highlight; }
 }
 
 @media (max-width: 550px) {

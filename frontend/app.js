@@ -165,6 +165,11 @@ window.addEventListener('DOMContentLoaded', async () => {
   const mapViewCheckbox = control('filter-map-view', HTMLInputElement);
   mapViewCheckbox.checked = false;
   const mapViewNote = $('map-view-note');
+  const mobileResults = window.matchMedia('(max-width: 760px)');
+  const resultsLayout = $('results-layout');
+  const viewJobsButton = $('view-jobs');
+  const viewMapButton = $('view-map');
+  const viewJobsCount = $('view-jobs-count');
   const radius = () => Number(radiusSelect.value);
   const isLocating = () => placeStatus === 'startingLocation' || placeStatus === 'locating';
   // Let Google Maps resolve the device location without sharing its coordinates.
@@ -182,15 +187,26 @@ window.addEventListener('DOMContentLoaded', async () => {
     }
   });
 
+  /** @param {'jobs' | 'map'} view */
+  function setMobileView(view) {
+    resultsLayout.dataset.mobileView = view;
+    viewJobsButton.setAttribute('aria-pressed', String(view === 'jobs'));
+    viewMapButton.setAttribute('aria-pressed', String(view === 'map'));
+  }
+
+  viewJobsButton.addEventListener('click', () => setMobileView('jobs'));
+  viewMapButton.addEventListener('click', () => setMobileView('map'));
+  $('results-view-switch').hidden = false;
+
+  const jobsTitle = $('jobs-title');
+  const mapTitle = $('map-title');
   const map = createMap($('map'), key => {
     selected = key;
     renderActiveFilters();
     renderList();
-    const jobsTitle = $('jobs-title');
+    if (mobileResults.matches) setMobileView('jobs');
     jobsTitle.focus({ preventScroll: true });
-    if (window.matchMedia('(max-width: 760px)').matches) {
-      jobsTitle.scrollIntoView({ block: 'start' });
-    }
+    if (mobileResults.matches) jobsTitle.scrollIntoView({ block: 'start' });
   });
 
   const jobCount = $('count');
@@ -199,7 +215,11 @@ window.addEventListener('DOMContentLoaded', async () => {
     list: $('list'), more: $('more'), backToTop: $('back-to-top'), count: jobCount,
     notice: $('job-notice'), message: $('message')
   }, map ? key => {
-    $('map-title').scrollIntoView({ block: 'nearest' });
+    if (mobileResults.matches) {
+      setMobileView('map');
+      mapTitle.focus({ preventScroll: true });
+    }
+    mapTitle.scrollIntoView({ block: 'nearest' });
     map.showSite(key);
   } : null, shareJob);
 
@@ -249,6 +269,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       renderActiveFilters();
     }
     const displayedJobs = selected && site ? site.jobs : visibleJobs;
+    viewJobsCount.textContent = t('viewJobsCount', { count: displayedJobs.length });
     clearKeyword.hidden = !search.value;
     clearLocationSearch.hidden = !locationSearch.value;
     field.renderSummary();
@@ -552,7 +573,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   suggestionButton.addEventListener('click', () => {
     search.value = suggestionButton.value;
     refreshFilters();
-    (filters.hidden ? $('jobs-title') : search).focus();
+    (filters.hidden ? jobsTitle : search).focus();
   });
   resetAllFilters.addEventListener('click', () => {
     selected = null;

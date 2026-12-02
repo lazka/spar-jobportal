@@ -161,8 +161,19 @@
           <span data-i18n="resetAllFilters">Filter zurücksetzen</span>
         </button>
       </section>
-      <div class="layout">
-        <section class="panel" aria-labelledby="jobs-title">
+      <div class="results-view-switch" id="results-view-switch" role="group" aria-label="Ergebnisansicht" data-i18n-aria-label="resultsView" hidden>
+        <button id="view-jobs" type="button" aria-pressed="true" aria-controls="jobs-panel">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M7 5h10M7 10h10M7 15h10M3 5h.01M3 10h.01M3 15h.01"/></svg>
+          <span data-i18n="viewJobs">Stellen</span>
+          <span class="view-jobs-count" id="view-jobs-count"></span>
+        </button>
+        <button id="view-map" type="button" aria-pressed="false" aria-controls="map-panel">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 5-2 6 2 5-2v12l-5 2-6-2-5 2Zm5-2v12m6-10v12"/></svg>
+          <span data-i18n="viewMap">Karte</span>
+        </button>
+      </div>
+      <div class="layout" id="results-layout" data-mobile-view="jobs">
+        <section class="panel jobs-panel" id="jobs-panel" aria-labelledby="jobs-title">
           <div class="panel-head">
             <h2 id="jobs-title" data-i18n="jobs" tabindex="-1">Offene Stellen</h2>
             <p class="muted" id="count" role="status" data-i18n="loadingJobs">Stellen werden geladen …</p>
@@ -180,9 +191,9 @@
             </a>
           </div>
         </section>
-        <section class="panel map-panel" aria-labelledby="map-title">
+        <section class="panel map-panel" id="map-panel" aria-labelledby="map-title">
           <div class="panel-head">
-            <h2 id="map-title" data-i18n="locations">Standorte</h2>
+            <h2 id="map-title" data-i18n="locations" tabindex="-1">Standorte</h2>
           </div>
           <div class="map-frame">
             <div id="map" role="region" aria-label="Karte der SPAR-Standorte" data-i18n-aria-label="mapRegion"><p data-i18n="loadingMap">Karte wird geladen …</p></div>
