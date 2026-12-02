@@ -3833,5 +3833,55 @@
     "address": "Großfeldstraße 18, 1210 Wien, Österreich",
     "name": "SM1-04-150 Wien, 21.Bez, Großfeldstr.",
     "orgType": "SPAR"
+  },
+  "161136": {
+    "address": "Jedleseerstraße 96, 1210 Wien, Österreich",
+    "name": "SM3-04-862 Wien, 21.Bez, Jedleseerstr.",
+    "orgType": "SPAR"
+  },
+  "159745": {
+    "address": "Rosentalerstraße 136, 9020 Klagenfurt, Österreich",
+    "name": "IM81 Klagenfurt, Rosentalerstr.",
+    "orgType": "INTERSPAR"
+  },
+  "152195": {
+    "address": "Weberzeile 1, 4910 Ried, Österreich",
+    "name": "Weberzeile Marketing",
+    "orgType": "SES / Shopping Center"
+  },
+  "150513": {
+    "address": "Stadtplatz 6, 8680 Mürzzuschlag, Österreich",
+    "name": "EH05-0757 Reinhard Kroiss e.U.",
+    "orgType": "SPAR"
+  },
+  "152788": {
+    "address": "Hafner Strasse 20, 8055 Graz / Puntigam, Österreich",
+    "name": "ZN05-810 Vertrieb",
+    "orgType": "SPAR"
+  },
+  "155551": {
+    "address": "Urstein Süd 2, 5412 Puch bei Hallein, Österreich",
+    "name": "SYS02-0540 Reichl Georg e.U.",
+    "orgType": "SPAR"
+  },
+  "150376": {
+    "address": "Ringstraße 33, 4600 Wels, Österreich",
+    "name": "SM3-03-648 SM Wels Ringstraße",
+    "orgType": "SPAR"
+  },
+  "159705": {
+    "address": "Niederhofstraße 23, 1120 Wien, Österreich",
+    "name": "IM33-100 Restaurant",
+    "orgType": "INTERSPAR"
+  },
+  "161924": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "BPM302 Projekt Portfoliomanagement",
+    "orgType": "SPAR"
+  },
+  "153578": {
+    "address": "Maria-Platzer-Straße 4, 9020 Klagenfurt, Österreich",
+    "name": "SM3-06-438 Klgft-M.Platzerst.",
+    "orgType": "SPAR"
   }
 }
