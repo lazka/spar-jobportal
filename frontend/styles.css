@@ -752,11 +752,12 @@ body:has(.map-fullscreen[open]) { overflow: hidden; }
 .share-copy-status:not(:empty) { margin-top: .5rem; font-size: .875rem; }
 .list-actions {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   gap: .5rem;
 }
 .list-actions:has(> :not([hidden])) { margin-top: .75rem; }
-#back-to-top { width: 2.75rem; margin-inline-start: auto; padding: 0; }
+#more { min-width: 0; overflow-wrap: anywhere; }
+#back-to-top { flex: 0 0 2.75rem; margin-inline-start: auto; padding: 0; }
 .map-cluster-marker,
 .map-site-marker {
   display: grid;
