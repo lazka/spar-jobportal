@@ -4,7 +4,7 @@ See the [frontend README](frontend/README.md) to run, develop, or deploy the por
 
 ## Updating job data
 
-Both commands use Python 3.10+ and the standard library. Run them from the repository root. Without uv, use `python3 update_spar_jobs.py` with the same subcommands.
+Both commands require Python 3.11 or later. Run them from the repository root using uv.
 
 ```sh
 uv run update-spar-jobs update
@@ -13,6 +13,8 @@ uv run update-spar-jobs update
 `update` saves the SPAR mobile v8 shop catalogue to `data/spar_shops.json`, then fetches the current listings from SPAR's public jobs API and regenerates `frontend/spar_jobs_final.json` using local location data. If the jobs API repeats a job ID, `update` restarts pagination once. A failed or incomplete jobs fetch leaves the previous frontend snapshot in place, even if the catalogue was refreshed. It doesn't fetch job detail pages or call Nominatim. Jobs for new units stay in the dataset with no coordinates. `maintain` does not rewrite `data/spar_shops.json`.
 
 `update` also fetches SPAR's full store-finder listing once and matches `locationId` to `bnr` to include official shop-page URLs in the jobs snapshot. If the finder is unavailable, `update` reuses URLs from the previous snapshot where possible.
+
+The updater uses HTTPX2 with HTTP/2 enabled and reuses the connection between requests to the jobs API.
 
 The JSON contains `jobs` and a UTC `lastUpdated` timestamp. The timestamp records when the snapshot was written, not when individual SPAR listings changed. Maintenance also advances it when it changes the output.
 
@@ -49,7 +51,7 @@ uv run --locked ty check
 uv run --locked pytest
 ```
 
-Pytest discovers tests in `tests/`. The updater has no runtime dependencies.
+Pytest discovers tests in `tests/`.
 
 ## License
 

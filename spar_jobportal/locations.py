@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import re
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -167,7 +167,7 @@ def geocode(opener: PoliteOpener, query: str) -> dict[str, Any]:
         "status": "not_specific" if results else "not_found",
         "query": query,
         "provider": "Nominatim",
-        "checkedAtUtc": datetime.now(timezone.utc).isoformat(),
+        "checkedAtUtc": datetime.now(UTC).isoformat(),
         "attribution": "© OpenStreetMap contributors",
     }
     for candidate in results:

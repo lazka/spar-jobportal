@@ -6,11 +6,12 @@ import argparse
 import json
 import logging
 import sys
-import urllib.error
 from collections.abc import Sequence
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
+
+from httpx2 import HTTPStatusError
 
 from .http_client import PoliteOpener
 from .locations import (
@@ -71,7 +72,7 @@ def cached_shop_urls(jobs: list[dict[str, Any]]) -> dict[str, str]:
 def update_shop_urls(opener: PoliteOpener) -> dict[str, str]:
     try:
         return fetch_shop_urls(opener)
-    except (OSError, ValueError) as error:
+    except (OSError, HTTPStatusError, ValueError) as error:
         LOGGER.warning("Store page lookup failed; reusing URLs from the jobs snapshot: %s", error)
         try:
             jobs, _ = read_jobs_snapshot()
@@ -122,7 +123,7 @@ def write_jobs(
     if changed or force:
         save_json(
             OUTPUT,
-            {"lastUpdated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "jobs": jobs},
+            {"lastUpdated": datetime.now(UTC).isoformat(timespec="seconds"), "jobs": jobs},
         )
     unmapped = sum(job["unit"]["coordinates"] is None for job in jobs)
     label = "Updated" if changed or force else "Unchanged:"
@@ -139,6 +140,8 @@ def maintain(
     geocodes: dict[str, Any],
     limit: int,
     *,
+    spar: PoliteOpener,
+    nominatim: PoliteOpener,
     migrate: bool = False,
 ) -> None:
     representatives: dict[str, dict[str, Any]] = {}
@@ -147,10 +150,7 @@ def maintain(
         if unit_id is not None:
             representatives.setdefault(str(unit_id), job)
 
-    spar = PoliteOpener(delay=0.6, timeout=25, retries=2)
     shops = fetch_shops(spar) if limit > 0 else None
-    # The public service limits regularly run scripts to four requests per minute.
-    nominatim = PoliteOpener(delay=15.1, timeout=25, retries=0)
     entries = {key: as_object(addresses.get(key)) for key in representatives}
     pending_details = {key for key, entry in entries.items() if not has_unit_details(entry)}
     detail_count = lookup_count = 0
@@ -169,8 +169,8 @@ def maintain(
             )
             try:
                 details = fetch_site_details(spar, job["id"])
-            except urllib.error.HTTPError as error:
-                if error.code not in (404, 410):
+            except HTTPStatusError as error:
+                if error.response.status_code not in (404, 410):
                     raise OSError(
                         f"Site details for unit {key}, job {job['id']}: {error}"
                     ) from error
@@ -248,27 +248,43 @@ def main(argv: Sequence[str] | None = None) -> int:
     logging.basicConfig(
         level=logging.INFO if args.verbose else logging.WARNING, format="%(levelname)s: %(message)s"
     )
+    # HTTPX2 logs full URLs at INFO; use our redacted request logs instead.
+    logging.getLogger("httpx2").setLevel(logging.WARNING)
 
     try:
         addresses = read_object(ADDRESSES)
         corrections = load_corrections(CORRECTIONS)
         geocodes = read_object(GEOCODES)
         if args.command == "update":
-            spar = PoliteOpener(delay=0.4, timeout=30, retries=3)
-            shops = fetch_shops(spar)
-            save_json(SHOPS_CACHE, {"shop": list(shops.values())})
-            print(f"Updated {SHOPS_CACHE.relative_to(ROOT)}: {len(shops)} shops.")
-            try:
-                jobs = fetch_jobs(spar)
-            except RepeatedJobError as error:
-                LOGGER.warning("%s Restarting the jobs fetch once.", error)
-                jobs = fetch_jobs(spar)
-            urls = update_shop_urls(spar) if shops else {}
+            with PoliteOpener(delay=0.4, timeout=30, retries=3) as spar:
+                shops = fetch_shops(spar)
+                save_json(SHOPS_CACHE, {"shop": list(shops.values())})
+                print(f"Updated {SHOPS_CACHE.relative_to(ROOT)}: {len(shops)} shops.")
+                try:
+                    jobs = fetch_jobs(spar)
+                except RepeatedJobError as error:
+                    LOGGER.warning("%s Restarting the jobs fetch once.", error)
+                    jobs = fetch_jobs(spar)
+                urls = update_shop_urls(spar) if shops else {}
             write_jobs(jobs, addresses, corrections, geocodes, shops=shops, shop_urls=urls)
         else:
             jobs, legacy = read_jobs_snapshot()
-            maintain(jobs, addresses, corrections, geocodes, args.max_requests, migrate=legacy)
-    except (OSError, RuntimeError, ValueError, KeyError, TypeError) as error:
+            # The public service limits regularly run scripts to four requests per minute.
+            with (
+                PoliteOpener(delay=0.6, timeout=25, retries=2) as spar,
+                PoliteOpener(delay=15.1, timeout=25, retries=0) as nominatim,
+            ):
+                maintain(
+                    jobs,
+                    addresses,
+                    corrections,
+                    geocodes,
+                    args.max_requests,
+                    spar=spar,
+                    nominatim=nominatim,
+                    migrate=legacy,
+                )
+    except (OSError, HTTPStatusError, RuntimeError, ValueError, KeyError, TypeError) as error:
         print(f"{args.command}: {error}", file=sys.stderr)
         return 1
     return 0

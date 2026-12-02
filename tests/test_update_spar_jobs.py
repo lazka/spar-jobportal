@@ -2,10 +2,12 @@ import json
 import tempfile
 import unittest
 from contextlib import redirect_stdout
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from io import StringIO
 from pathlib import Path
 from unittest.mock import Mock, patch
+
+from httpx2 import HTTPStatusError, Request, Response
 
 from spar_jobportal import cli as updater
 from spar_jobportal import locations, shops, spar
@@ -229,8 +231,11 @@ class UpdateTests(unittest.TestCase):
             patch.object(updater, "fetch_jobs", return_value=jobs),
             patch.object(updater.PoliteOpener, "get") as get,
         ):
+            request = Request("GET", shops.STORE_FINDER_ENDPOINT)
             get.side_effect = [
-                OSError("temporary failure"),
+                HTTPStatusError(
+                    "HTTP 503", request=request, response=Response(503, request=request)
+                ),
                 (None, json.dumps(results).encode()),
             ]
             self.assertEqual(self.run_command("update"), 0)
@@ -448,7 +453,7 @@ class UpdateTests(unittest.TestCase):
             patch.object(updater, "datetime") as clock,
             redirect_stdout(StringIO()) as output,
         ):
-            clock.now.return_value = datetime(2026, 11, 26, 8, tzinfo=timezone.utc)
+            clock.now.return_value = datetime(2026, 11, 26, 8, tzinfo=UTC)
             self.assertEqual(self.run_command("maintain", "--max-requests", "0"), 0)
         get.assert_not_called()
         self.assertIn(

@@ -48,10 +48,9 @@ class SearchListConfigParser(HTMLParser):
 
 
 def bootstrap(opener: PoliteOpener) -> tuple[dict[str, Any], str]:
-    response, body = opener.get(SEARCH_PAGE, "text/html,application/xhtml+xml")
-    html = body.decode(response.headers.get_content_charset() or "utf-8", "replace")
+    response, _ = opener.get(SEARCH_PAGE, "text/html,application/xhtml+xml")
     parser = SearchListConfigParser()
-    parser.feed(html)
+    parser.feed(response.text)
     config = parser.config
     if not config:
         raise RuntimeError("Search widget configuration was not found on the public jobs page.")
@@ -59,7 +58,7 @@ def bootstrap(opener: PoliteOpener) -> tuple[dict[str, Any], str]:
     missing = [key for key in required if not config.get(key)]
     if missing:
         raise RuntimeError(f"Search widget configuration is missing: {', '.join(missing)}")
-    return config, response.url
+    return config, str(response.url)
 
 
 def api_params(config: dict[str, Any], offset: int, page_size: int) -> dict[str, str]:
@@ -290,8 +289,8 @@ class SiteDetailsParser(HTMLParser):
 
 def fetch_site_details(opener: PoliteOpener, job_id: int | str) -> SiteDetails:
     url = DETAIL_URL + urllib.parse.quote(str(job_id), safe="")
-    response, body = opener.get(url, "text/html,application/xhtml+xml")
+    response, _ = opener.get(url, "text/html,application/xhtml+xml")
     parser = SiteDetailsParser()
-    parser.feed(body.decode(response.headers.get_content_charset() or "utf-8", "replace"))
+    parser.feed(response.text)
     parser.close()
     return parser.details
