@@ -17481,7 +17481,7 @@
       "name": "SPAR 1050, Embelgasse",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Herr HÖPOLTSEDER",
+      "contact": "Herr KIZILKAYA",
       "phonenumber": "01/5441976",
       "faxnumber": "",
       "email": "",
@@ -23266,6 +23266,91 @@
       "independentMarket": false,
       "pwPreorder": false,
       "salesChannel": 0,
+      "provinceType": {
+        "id": 1,
+        "name": "Wien"
+      }
+    },
+    {
+      "id": 7502,
+      "bnr": "7502",
+      "name": "Nikola Milosevic eU",
+      "type": 40,
+      "shopTypeName": "SE-TM DESPAR Express",
+      "contact": "Herr Milosevic",
+      "phonenumber": "01 3696149",
+      "faxnumber": "",
+      "email": "nikola.milosevic@netz.eniaustria.at",
+      "location": {
+        "address": "Krottenbachstraße 32-34",
+        "post": "1190",
+        "city": "Wien",
+        "geo": {
+          "lat": 48.240871,
+          "lon": 16.33954
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        }
+      ],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
       "provinceType": {
         "id": 1,
         "name": "Wien"
@@ -39632,7 +39717,7 @@
           }
         ]
       },
-      "partyService": false,
+      "partyService": true,
       "features": [
         {
           "icon": "parking",
@@ -39649,6 +39734,10 @@
         {
           "icon": "convenience",
           "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
         },
         {
           "icon": "breadSelfService",
@@ -58555,6 +58644,72 @@
       }
     },
     {
+      "id": 3967,
+      "bnr": "3967",
+      "name": "Klammer Handels GmbH",
+      "type": 2,
+      "shopTypeName": "SPAR Supermarkt",
+      "contact": "Herr Klammer",
+      "phonenumber": "06605642945",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Perger Straße 14b",
+        "post": "4311",
+        "city": "Schwertberg",
+        "geo": {
+          "lat": 48.6806,
+          "lon": 14.587225
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "07:00",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
+        "tue": [],
+        "wed": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [],
+      "pwIsSelectable": true,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 3,
+        "name": "Oberösterreich"
+      }
+    },
+    {
       "id": 3425,
       "bnr": "3425",
       "name": "SPAR Supermarkt  Linz, Stieglbauernstraße",
@@ -74689,6 +74844,10 @@
         {
           "icon": "accessible",
           "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "cashMachine",
+          "name": "Bankomat/ATM"
         },
         {
           "icon": "creditcardEC",
@@ -90982,105 +91141,6 @@
       }
     },
     {
-      "id": 2426,
-      "bnr": "2426",
-      "name": "SPAR Ripper Maishofen",
-      "type": 1,
-      "shopTypeName": "SPAR Markt",
-      "contact": "Herr Ripper",
-      "phonenumber": "+43 6542/68280",
-      "faxnumber": "6828020",
-      "email": "eh20426@sparmarkt.at",
-      "location": {
-        "address": "Anton-Faistauer-Platz 6",
-        "post": "5751",
-        "city": "Maishofen",
-        "geo": {
-          "lat": 47.361592,
-          "lon": 12.806114
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ],
-        "sat": [
-          {
-            "open": "07:00",
-            "close": "18:00"
-          }
-        ],
-        "sun": [],
-        "thu": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ],
-        "tue": [],
-        "wed": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "cigaretteMachine",
-          "name": "Zigarettenautomat (außen)"
-        },
-        {
-          "icon": "veganProducts",
-          "name": "Vegane Produkte"
-        },
-        {
-          "icon": "deliveryserviceFood",
-          "name": "Hauszustellung"
-        },
-        {
-          "icon": "wifi",
-          "name": "WLAN"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
-        }
-      ],
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": false,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 5,
-        "name": "Salzburg"
-      }
-    },
-    {
       "id": 2441,
       "bnr": "2441",
       "name": "SPAR Putz Eugendorf",
@@ -93081,6 +93141,72 @@
       ],
       "pwIsSelectable": true,
       "pwShowAvailabilities": false,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 5,
+        "name": "Salzburg"
+      }
+    },
+    {
+      "id": 2532,
+      "bnr": "2532",
+      "name": "SPAR Elik Maishofen",
+      "type": 1,
+      "shopTypeName": "SPAR Markt",
+      "contact": "",
+      "phonenumber": "+43 6542/68280",
+      "faxnumber": "",
+      "email": "eh20532@sparmarkt.at",
+      "location": {
+        "address": "Anton-Faistauer-Platz 6",
+        "post": "5751",
+        "city": "Maishofen",
+        "geo": {
+          "lat": 47.361592,
+          "lon": 12.806114
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:50",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "tue": [],
+        "wed": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [],
+      "pwIsSelectable": true,
+      "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
       "pwPreorder": false,
@@ -127792,19 +127918,19 @@
       "openhours": {
         "fri": [
           {
-            "open": "07:30",
+            "open": "07:15",
             "close": "19:00"
           }
         ],
         "mon": [
           {
-            "open": "07:30",
+            "open": "07:15",
             "close": "19:30"
           }
         ],
         "sat": [
           {
-            "open": "07:30",
+            "open": "07:15",
             "close": "17:00"
           }
         ],
@@ -127816,7 +127942,7 @@
         ],
         "thu": [
           {
-            "open": "07:30",
+            "open": "07:15",
             "close": "19:00"
           }
         ],
@@ -127828,7 +127954,7 @@
         ],
         "wed": [
           {
-            "open": "07:30",
+            "open": "07:15",
             "close": "19:00"
           }
         ]
@@ -149627,6 +149753,10 @@
           "name": "EC/Kreditkarte"
         },
         {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
           "icon": "convenience",
           "name": "Verzehrfertige Snacks"
         },
@@ -156471,7 +156601,7 @@
       "name": "SPAR Supermarkt  Graz, Floßlendplatz",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Herr Maloku",
+      "contact": "Herr Pirsch",
       "phonenumber": "0316/674646",
       "faxnumber": "",
       "email": "",

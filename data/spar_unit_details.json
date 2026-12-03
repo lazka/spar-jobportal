@@ -3883,5 +3883,15 @@
     "address": "Maria-Platzer-Straße 4, 9020 Klagenfurt, Österreich",
     "name": "SM3-06-438 Klgft-M.Platzerst.",
     "orgType": "SPAR"
+  },
+  "151632": {
+    "address": "Sparstrasse 1, 2435 Ebergassing, Österreich",
+    "name": "ZN04-530 Lagerwesen Ebergassing NEU",
+    "orgType": "SPAR"
+  },
+  "153393": {
+    "address": "SPAR-Straße 1, 6300 Wörgl, Österreich",
+    "name": "ZN02-380 Personalentwicklung u. Ausb.",
+    "orgType": "SPAR"
   }
 }
