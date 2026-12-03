@@ -8,9 +8,9 @@ const HOUR_AMOUNT = String.raw`(?:(?:ab|bis)\s+|geringfügig\s*[-–—]\s*)?${H
 const WEEKLY_UNIT = String.raw`(?:Wochenstunden\b|(?:Std\.?|Stunden|h)\s*(?:\/\s*Wo(?:che)?\b\.?|pro\s+Woche\b|Wo\/))`;
 const WEEKDAY = '(?:Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)';
 const MARGINAL_WORKDAYS = String.raw`geringfügig(?:\s*[-–—]\s*|\s+)${WEEKDAY}(?:\s+(?:oder|und)\s+${WEEKDAY})?\b`;
-// SPAR also uses bare "Std." for weekly hours. Preserve the source text, including typos.
+// SPAR also uses bare "Std." and "Stunden" for weekly hours. Preserve the source text, including typos.
 const WEEKLY_HOURS = new RegExp(
-  String.raw`(?<![\p{L}\p{N}])(?<!\d[.,])(?:(?:${HOUR_AMOUNT}|geringfügig)\s*${WEEKLY_UNIT}|${HOUR_AMOUNT}\s*Std\.(?!\p{L}|\s*(?:\/|pro\b))|${MARGINAL_WORKDAYS})`,
+  String.raw`(?<![\p{L}\p{N}])(?<!\d[.,])(?:(?:${HOUR_AMOUNT}|geringfügig)\s*${WEEKLY_UNIT}|${HOUR_AMOUNT}\s*(?:Std\.|Stunden\b)(?!\p{L}|\s*(?:\/|pro\b))|${MARGINAL_WORKDAYS})`,
   'iu'
 );
 const EMPLOYMENT_SCHEDULE = /(?<![\p{L}\p{N}])(?:(?:geringfügig|vollzeit|teilzeit)(?=\s*(?:$|[,;:)|]|[-–—](?:\s|$)))|(?:teilzeit(?:\s+bis\s+|\s*\/\s*)vollzeit|vollzeit\s*\/\s*teilzeit)(?![\p{L}\p{N}]))/iu;

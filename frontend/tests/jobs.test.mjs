@@ -99,6 +99,22 @@ await test('weekly hours keep the wording from titles, including bare Std. and s
   ]);
 });
 
+await test('bare Stunden moves to the weekly hours display without treating daily hours as weekly', () => {
+  const openings = normalizeJobs([
+    { title: 'Abteilungsleitung Haustechnik  38,5 Stunden' },
+    { title: 'Verkauf 20–30 Stunden/Woche' },
+    { title: 'Verkauf 4 Stunden/Tag' },
+    { title: 'Verkauf 4 Stunden pro Tag' },
+  ]);
+
+  assert.deepEqual(openings.map(job => [job.title, job.weeklyHoursText]), [
+    ['Abteilungsleitung Haustechnik', '38,5 Stunden'],
+    ['Verkauf', '20–30 Stunden/Woche'],
+    ['Verkauf 4 Stunden/Tag', null],
+    ['Verkauf 4 Stunden pro Tag', null],
+  ]);
+});
+
 await test('display and title search omit places, branch codes, and extracted hours', () => {
   const openings = normalizeJobs([
     { title: 'Mitarbeiter Kassa für unser maxi.restaurant (m/w/d), 30 - 40 Std./Woche, MM07G',
