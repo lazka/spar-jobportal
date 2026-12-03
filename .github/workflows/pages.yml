@@ -2,7 +2,7 @@ name: GitHub Pages
 
 on:
   schedule:
-    - cron: '0 6,10,14,18 * * *'
+    - cron: '17 6,10,14,18 * * *'
       timezone: 'Europe/Vienna'
   workflow_dispatch:
   push:
