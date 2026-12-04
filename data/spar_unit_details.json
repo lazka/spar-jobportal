@@ -3893,5 +3893,15 @@
     "address": "SPAR-Straße 1, 6300 Wörgl, Österreich",
     "name": "ZN02-380 Personalentwicklung u. Ausb.",
     "orgType": "SPAR"
+  },
+  "1108034": {
+    "address": "Anton Faistauer Platz 6, 5751 Maishofen, Österreich",
+    "name": "SYS02-0532 Emel Elik e.U.",
+    "orgType": "SPAR"
+  },
+  "160793": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "IZ820 Marketing/Werbung",
+    "orgType": "INTERSPAR"
   }
 }

@@ -47837,6 +47837,130 @@
       }
     },
     {
+      "id": 7644,
+      "bnr": "7644",
+      "name": "SPAR Harmannsdorf",
+      "type": 2,
+      "shopTypeName": "SPAR Supermarkt",
+      "contact": "Herr GRATKE",
+      "phonenumber": "02264/40403",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Am Platzgraben 1",
+        "post": "2111",
+        "city": "Harmannsdorf",
+        "geo": {
+          "lat": 48.392725,
+          "lon": 16.380541
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "07:15",
+            "close": "19:30"
+          }
+        ],
+        "mon": [
+          {
+            "open": "07:15",
+            "close": "19:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "07:15",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [
+          {
+            "open": "07:15",
+            "close": "19:30"
+          }
+        ],
+        "tue": [
+          {
+            "open": "10:00",
+            "close": "18:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "07:15",
+            "close": "19:30"
+          }
+        ]
+      },
+      "partyService": true,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "cashMachine",
+          "name": "Bankomat/ATM"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "breadSelfService",
+          "name": "Brot in Selbstbedienung"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "sushi",
+          "name": "Sushi"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "atmCashDesk",
+          "name": "EC"
+        }
+      ],
+      "pwIsSelectable": true,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": false,
+      "pwPreorder": true,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 2,
+        "name": "Niederösterreich"
+      }
+    },
+    {
       "id": 7646,
       "bnr": "7646",
       "name": "SPAR Felixdorf",
@@ -70315,7 +70439,7 @@
       "contact": "Frau Haderer-Lackinger",
       "phonenumber": "07286/8326",
       "faxnumber": "07286/8326-22",
-      "email": "office@kaufhaus-haderer.at",
+      "email": "eh30076@sparmarkt.at",
       "location": {
         "address": "Marktplatz 7",
         "post": "4132",
@@ -76740,7 +76864,7 @@
       "contact": "Herr HARTL",
       "phonenumber": "07217/20714",
       "faxnumber": "07217/20714-4",
-      "email": "eh30081@sparmarkt.at",
+      "email": "hartl.gmbh@aon.at",
       "location": {
         "address": "Schulstraße 1",
         "post": "4173",
@@ -79285,7 +79409,7 @@
       "contact": "Frau Straßer",
       "phonenumber": "07273/6246",
       "faxnumber": "",
-      "email": "office@spar-strasser.at",
+      "email": "strasser.hartkirchen@aon.at",
       "location": {
         "address": "Schaunbergstraße 9",
         "post": "4081",
@@ -120870,7 +120994,11 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "12:30"
+            "close": "12:00"
+          },
+          {
+            "open": "14:00",
+            "close": "18:00"
           }
         ]
       },
@@ -121493,7 +121621,7 @@
             "close": "12:30"
           },
           {
-            "open": "15:00",
+            "open": "15:30",
             "close": "18:00"
           }
         ],
@@ -121503,7 +121631,7 @@
             "close": "12:30"
           },
           {
-            "open": "15:00",
+            "open": "15:30",
             "close": "18:00"
           }
         ],
@@ -121513,7 +121641,7 @@
             "close": "12:30"
           },
           {
-            "open": "15:00",
+            "open": "15:30",
             "close": "18:00"
           }
         ],
@@ -121529,6 +121657,10 @@
           {
             "open": "07:30",
             "close": "12:30"
+          },
+          {
+            "open": "15:30",
+            "close": "18:00"
           }
         ]
       },
@@ -122592,6 +122724,88 @@
       }
     },
     {
+      "id": 1231,
+      "bnr": "1231",
+      "name": "SPAR SUPERMARKT Hittisau",
+      "type": 2,
+      "shopTypeName": "SPAR Supermarkt",
+      "contact": "Frau Nikolasch",
+      "phonenumber": "05513/4123",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Platz 188/b",
+        "post": "6952",
+        "city": "Hittisau",
+        "geo": {
+          "lat": 0,
+          "lon": 0
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:50",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [],
+        "tue": [],
+        "wed": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        }
+      ],
+      "pwIsSelectable": true,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": false,
+      "pwPreorder": true,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 7,
+        "name": "Vorarlberg"
+      }
+    },
+    {
       "id": 1236,
       "bnr": "1236",
       "name": "SM Langen b. Bregenz",
@@ -123308,7 +123522,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
         "id": 7,
@@ -124812,11 +125026,11 @@
           "name": "Rücknahme Speisealtöl"
         }
       ],
-      "pwIsSelectable": false,
+      "pwIsSelectable": true,
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 3,
       "provinceType": {
         "id": 7,
@@ -127955,7 +128169,7 @@
         "wed": [
           {
             "open": "07:15",
-            "close": "19:00"
+            "close": "19:30"
           }
         ]
       },
@@ -163252,7 +163466,7 @@
         "mon": [
           {
             "open": "07:15",
-            "close": "12:30"
+            "close": "18:00"
           }
         ],
         "sat": [
@@ -163265,14 +163479,14 @@
         "thu": [
           {
             "open": "07:15",
-            "close": "12:30"
+            "close": "18:00"
           }
         ],
         "tue": [],
         "wed": [
           {
             "open": "07:15",
-            "close": "12:30"
+            "close": "18:00"
           }
         ]
       },
@@ -165636,8 +165850,8 @@
         ],
         "wed": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ]
       },
@@ -172457,8 +172671,8 @@
         ],
         "wed": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ]
       },

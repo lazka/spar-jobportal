@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T18:39:30+00:00",
+  "lastUpdated": "2026-12-04T08:31:14+00:00",
   "jobs": [
     {
       "id": 8092,
@@ -20,6 +20,30 @@
         ],
         "type": "SPAR-Zentrale St. Pölten",
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8234,
+      "title": "Verkäufer Feinkost (m/w/d) 30 Std./Wo - 2103 Langenzersdorf, Wiener Straße",
+      "state": "Niederösterreich",
+      "location": "2103 Langenzersdorf, Wiener Straße",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "sofort",
+      "unit": {
+        "id": 161104,
+        "name": "SM3-04-361 Langenzersdorf",
+        "orgType": "SPAR",
+        "address": "Wiener Straße 138, 2103 Langenzersdorf",
+        "coordinates": [
+          48.3028228,
+          16.3711849
+        ],
+        "relatedShop": {
+          "bnr": "4361",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-langenzersdorf-2103-wiener-strasse-138"
+        }
       }
     },
     {
@@ -8343,6 +8367,54 @@
       }
     },
     {
+      "id": 8239,
+      "title": "Verkäufer Feinkost (m/w/d) 25 Std./Wo - Wildon",
+      "state": "Steiermark",
+      "location": "8410 Wildon",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 152824,
+        "name": "SM1-05-356 Wildon",
+        "orgType": "SPAR",
+        "address": "Untere Aue 1, 8410 Wildon",
+        "coordinates": [
+          46.8847425,
+          15.5261355
+        ],
+        "relatedShop": {
+          "bnr": "5356",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-wildon-8410-untere-aue-1"
+        }
+      }
+    },
+    {
+      "id": 8224,
+      "title": "Verkäufer Obst und Gemüse (m/w/d) 15-30 Std./Wo",
+      "state": "Oberösterreich",
+      "location": "SPAR-SUPERMARKT 4073 Wilhering",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 160975,
+        "name": "SM1-03-619 Wilhering",
+        "orgType": "SPAR",
+        "address": "Hitzinger Straße 19, 4073 Wilhering",
+        "coordinates": [
+          48.2721746,
+          14.2014139
+        ],
+        "relatedShop": {
+          "bnr": "3619",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-wilhering-4073-hitzinger-strasse-19"
+        }
+      }
+    },
+    {
       "id": 8233,
       "title": "Lehre LKW-Fahrer (m/w/d)",
       "state": "Tirol",
@@ -9613,7 +9685,11 @@
           48.390979,
           16.378529
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "7644",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-harmannsdorf-2111-am-platzgraben-1"
+        }
       }
     },
     {
@@ -10741,6 +10817,54 @@
       }
     },
     {
+      "id": 8237,
+      "title": "Verkäufer Trockensortiment (m/w/d) 30-38,5 Std./Wo für unseren NEUEN STANDORT in Klagenfurt",
+      "state": "Kärnten",
+      "location": "9020 Klagenfurt",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 151995,
+        "name": "SM2-06-458 Bahnweg 1",
+        "orgType": "SPAR",
+        "address": "Bahnweg 1, 9063 Maria Saal",
+        "coordinates": [
+          46.6834807,
+          14.339026
+        ],
+        "relatedShop": {
+          "bnr": "6458",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-maria-saal-9063-bahnweg-1"
+        }
+      }
+    },
+    {
+      "id": 8236,
+      "title": "Mitarbeiter Kassa (m/w/d) 30-38,5 Std./Wo für unseren NEUEN STANDORT in Klagenfurt",
+      "state": "Kärnten",
+      "location": "9020 Klagenfurt",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 151995,
+        "name": "SM2-06-458 Bahnweg 1",
+        "orgType": "SPAR",
+        "address": "Bahnweg 1, 9063 Maria Saal",
+        "coordinates": [
+          46.6834807,
+          14.339026
+        ],
+        "relatedShop": {
+          "bnr": "6458",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-maria-saal-9063-bahnweg-1"
+        }
+      }
+    },
+    {
       "id": 8079,
       "title": "Mitarbeiter Immobilien- und Hausverwaltung (m/w/d) 25 Std./Woche",
       "state": "Niederösterreich",
@@ -10758,54 +10882,6 @@
           15.6169158
         ],
         "relatedShop": null
-      }
-    },
-    {
-      "id": 8077,
-      "title": "Verkäufer Trockensortiment (m/w/d) 30-38,5 Std./Wo für unseren NEUEN STANDORT in Klagenfurt",
-      "state": "Kärnten",
-      "location": "9020 Klagenfurt",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153578,
-        "name": "SM3-06-438 Klgft-M.Platzerst.",
-        "orgType": "SPAR",
-        "address": "Maria-Platzer-Straße 4, 9020 Klagenfurt",
-        "coordinates": [
-          46.6131302,
-          14.2833676
-        ],
-        "relatedShop": {
-          "bnr": "6438",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-klagenfurt-04-bez-innere-stadt-9020-maria-platzerstrasse-4"
-        }
-      }
-    },
-    {
-      "id": 8075,
-      "title": "Mitarbeiter Kassa (m/w/d) 30-38,5 Std./Wo für unseren NEUEN STANDORT in Klagenfurt",
-      "state": "Kärnten",
-      "location": "9020 Klagenfurt",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153578,
-        "name": "SM3-06-438 Klgft-M.Platzerst.",
-        "orgType": "SPAR",
-        "address": "Maria-Platzer-Straße 4, 9020 Klagenfurt",
-        "coordinates": [
-          46.6131302,
-          14.2833676
-        ],
-        "relatedShop": {
-          "bnr": "6438",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-klagenfurt-04-bez-innere-stadt-9020-maria-platzerstrasse-4"
-        }
       }
     },
     {
@@ -11402,30 +11478,6 @@
         "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
         "type": "SPAR-Zentrale Wörgl",
         "relatedShop": null
-      }
-    },
-    {
-      "id": 8044,
-      "title": "Verkäufer Trockensortiment (m/w/d) 20 bis 25  Std./Wo - 3100 St. Pölten, Kremser Landstraße",
-      "state": "Niederösterreich",
-      "location": "Kremser Landstraße 34, 3100 St. Pölten",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150410,
-        "name": "SM1-04-883 St. Pölten, Kremser Landstr.",
-        "orgType": "SPAR",
-        "address": "Kremser Landstraße 34, 3100 St. Pölten",
-        "coordinates": [
-          48.2127489,
-          15.6258457
-        ],
-        "relatedShop": {
-          "bnr": "4883",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-st-poelten-3100-kremser-landstrasse-34"
-        }
       }
     },
     {
@@ -14808,7 +14860,11 @@
           48.390979,
           16.378529
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "7644",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-harmannsdorf-2111-am-platzgraben-1"
+        }
       }
     },
     {
@@ -15136,47 +15192,27 @@
       }
     },
     {
-      "id": 6969,
-      "title": "Küchengehilfe (m/w/d), 30 - 40 Std./Woche, IM29G",
-      "state": "Tirol",
-      "location": "Langgasse, 38, 6460, Imst, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 155486,
-        "name": "IM29-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Langgasse 38, 6460 Imst",
-        "coordinates": [
-          47.2337233,
-          10.7430448
-        ],
-        "relatedShop": {
-          "bnr": "8291",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-imst-6460-langgasse-38"
-        }
-      }
-    },
-    {
       "id": 7734,
-      "title": "Mitarbeiter Verkauf Feinkost (m/w/d) 20-38,5 Std./Wo - SPAR Maishofen",
+      "title": "Mitarbeiter Verkauf Feinkost (m/w/d) 20-38,5 Std./Wo - SPAR Elik, Maishofen",
       "state": "Salzburg",
       "location": "Maishofen",
       "jobField": "Verkauf",
       "employmentType": "Vollzeit/Teilzeit",
       "start": "ab sofort",
       "unit": {
-        "id": 161660,
-        "name": "EH02-0426 Ripper",
+        "id": 1108034,
+        "name": "SYS02-0532 Emel Elik e.U.",
         "orgType": "SPAR",
         "address": "Anton Faistauer Platz 6, 5751 Maishofen",
         "coordinates": [
           47.3614797,
           12.8061243
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2532",
+          "shopType": "SPAR Markt",
+          "pageUrl": "https://www.spar.at/standorte/spar-maishofen-5751-anton-faistauer-platz-60"
+        }
       }
     },
     {
@@ -19293,6 +19329,26 @@
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-stockerau-2000-manhartstrasse-13-16"
         }
+      }
+    },
+    {
+      "id": 6812,
+      "title": "Verkäufer im Wurstabteilung (m/w/d) 20 bis 30 Std./Wo.  TEILZEIT",
+      "state": "Oberösterreich",
+      "location": "Maximarkt, Robert-Kunz-Strasse, 4, 4840, Vöcklabruck, Austria",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154765,
+        "name": "MM05-080 Fleisch/Wurst",
+        "orgType": "Maximarkt",
+        "address": "Robert-Kunz-Strasse 4, 4840 Vöcklabruck",
+        "coordinates": [
+          48.0014598,
+          13.6486321
+        ],
+        "relatedShop": null
       }
     },
     {
@@ -24291,6 +24347,26 @@
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-rinn-6074-hauptstrasse-2e"
         }
+      }
+    },
+    {
+      "id": 3305,
+      "title": "Verkäufer:in Wurstabteilung, 38,5 Std./Wo  VOLLZEIT",
+      "state": "Oberösterreich",
+      "location": "Maximarkt, Robert-Kunz-Straße 4, 4840 Vöcklabruck",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 165500,
+        "name": "MM 05 Maximarkt Vöcklabruck",
+        "orgType": "Maximarkt",
+        "address": "Robert-Kunz-Strasse 4, 4840 Vöcklabruck",
+        "coordinates": [
+          48.0014598,
+          13.6486321
+        ],
+        "relatedShop": null
       }
     },
     {
@@ -29580,30 +29656,6 @@
       }
     },
     {
-      "id": 8043,
-      "title": "Mitarbeiter Verkauf (m/w/d) 20 Std./Wo - 2534 Alland, Mayerlinger Straße",
-      "state": "Niederösterreich",
-      "location": "Mayerlinger Straße 4, 2534 Alland",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "01.12.2026",
-      "unit": {
-        "id": 150681,
-        "name": "SM3-04-775 Alland",
-        "orgType": "SPAR",
-        "address": "Mayerlinger Straße 4, 2534 Alland",
-        "coordinates": [
-          48.0574132,
-          16.0818325
-        ],
-        "relatedShop": {
-          "bnr": "4775",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-alland-2534-mayerlinger-strasse-4"
-        }
-      }
-    },
-    {
       "id": 8040,
       "title": "Verkäufer Feinkost (m/w/d) 20 bis 30 Std./Wo - 2320 Schwechat-Rannersdorf, Brauhausstrasse",
       "state": "Niederösterreich",
@@ -30230,30 +30282,6 @@
       }
     },
     {
-      "id": 7535,
-      "title": "Mitarbeiter Verkauf Samstag (m/w/d) 9 Std./Wo - 2371 Hinterbrühl, Gaadnerstr.",
-      "state": "Niederösterreich",
-      "location": "Gaadnerstr. 52, 2371 Hinterbrühl",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "01.12.2026",
-      "unit": {
-        "id": 150675,
-        "name": "SM3-04-694 Hinterbrühl",
-        "orgType": "SPAR",
-        "address": "Gaadnerstr. 52, 2371 Hinterbrühl",
-        "coordinates": [
-          48.0769459,
-          16.2322635
-        ],
-        "relatedShop": {
-          "bnr": "4694",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-hinterbruehl-2371-gaadnerstrasse-52"
-        }
-      }
-    },
-    {
       "id": 7503,
       "title": "Verkäufer Fleisch- und Wurstabteilung TANN (m/w/d) 30 Std./Wo - 4-Tage-Woche möglich",
       "state": "Oberösterreich, Salzburg",
@@ -30295,31 +30323,6 @@
           "bnr": "2292",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-kitzbuehel-6370-jochberger-strasse-66"
-        }
-      }
-    },
-    {
-      "id": 7473,
-      "title": "Mitarbeiter Verkauf Samstag (m/w/d) 9 Std./Wo - 2481 Achau, Leopoldsdorfer Str.",
-      "state": "Niederösterreich",
-      "location": "Leopoldsdorfer Str, 2481 Achau",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "01.12.2026",
-      "unit": {
-        "id": 150671,
-        "name": "SM3-04-864 SM Achau",
-        "orgType": "SPAR",
-        "address": "Leopoldsdorfer Str , 2481 Achau",
-        "coordinates": [
-          48.0829476,
-          16.3923198
-        ],
-        "coordinateAddress": "Lanzendorfer Straße 11, 2481 Achau",
-        "relatedShop": {
-          "bnr": "4864",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-achau-2481-lanzendorfer-strasse-11"
         }
       }
     },
@@ -36933,6 +36936,26 @@
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-neulengbach-3040-tullner-strasse-29"
         }
+      }
+    },
+    {
+      "id": 8147,
+      "title": "Projekt Manager Handelsmarketing (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Vollzeit",
+      "start": "01.02.2027",
+      "unit": {
+        "id": 160793,
+        "name": "IZ820 Marketing/Werbung",
+        "orgType": "INTERSPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
+        ],
+        "relatedShop": null
       }
     },
     {
