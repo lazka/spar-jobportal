@@ -157,6 +157,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   const placeResult = control('place-result', HTMLSelectElement);
   const placeChoices = $('place-choices');
   const placeMessage = $('place-status');
+  const dismissPlaceError = control('dismiss-place-error', HTMLButtonElement);
   const findPlaceButton = control('find-place', HTMLButtonElement);
   const useLocationButton = control('use-location', HTMLButtonElement);
   const clearPlace = control('clear-place', HTMLButtonElement);
@@ -172,6 +173,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   const viewJobsCount = $('view-jobs-count');
   const radius = () => Number(radiusSelect.value);
   const isLocating = () => placeStatus === 'startingLocation' || placeStatus === 'locating';
+  const hasPlaceError = () => Boolean(placeStatus) && placeStatus !== 'searchingPlace' && !isLocating();
   // Let Google Maps resolve the device location without sharing its coordinates.
   const directionsOrigin = () => {
     if (center?.label === null) return 'current-location';
@@ -430,8 +432,10 @@ window.addEventListener('DOMContentLoaded', async () => {
     clearPlace.setAttribute('aria-label', clearPlace.title);
 
     const status = placeStatus && placeStatus !== 'startingLocation' ? t(placeStatus) : '';
-    const keptRadius = center && placeStatus && placeStatus !== 'searchingPlace' && !locating
+    const error = hasPlaceError();
+    const keptRadius = center && error
       ? ` ${t('radiusKept', { place: center.label ?? t('currentLocation') })}` : '';
+    dismissPlaceError.hidden = !error;
     placeMessage.toggleAttribute('data-locating', placeStatus === 'locating');
     const text = status + keptRadius;
     if (placeMessage.textContent !== text) placeMessage.textContent = text;
@@ -522,7 +526,15 @@ window.addEventListener('DOMContentLoaded', async () => {
 
   nearby.addEventListener('submit', findPlace);
   useLocationButton.addEventListener('click', locateUser);
-  place.addEventListener('input', renderPlaceSearch);
+  place.addEventListener('input', () => {
+    if (hasPlaceError()) placeStatus = '';
+    renderPlaceSearch();
+  });
+  dismissPlaceError.addEventListener('click', () => {
+    placeStatus = '';
+    renderPlaceSearch();
+    place.focus();
+  });
   radiusSelect.addEventListener('change', () => { if (center) applyFilters(true); });
   placeResult.addEventListener('change', () => {
     const result = placeResults[Number(placeResult.value)];
@@ -534,7 +546,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       refreshFilters();
     } else {
       place.value = '';
-      if (placeStatus === 'noPlace' || placeStatus === 'placeError') placeStatus = '';
+      if (hasPlaceError()) placeStatus = '';
       renderPlaceSearch();
     }
     place.focus();

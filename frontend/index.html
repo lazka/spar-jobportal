@@ -101,7 +101,12 @@
               <span class="select-control"><select id="place-result"></select></span>
             </label>
           </form>
-          <p id="place-status" role="status"></p>
+          <div class="place-feedback">
+            <button id="dismiss-place-error" type="button" title="Fehlermeldung schließen" aria-label="Fehlermeldung schließen" data-i18n-title="dismissPlaceError" data-i18n-aria-label="dismissPlaceError" hidden>
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m4 3 4 4 4-4 1 1-4 4 4 4-1 1-4-4-4 4-1-1 4-4-4-4z"/></svg>
+            </button>
+            <p id="place-status" role="status"></p>
+          </div>
         </div>
         <div class="advanced-search">
           <button class="advanced-toggle" id="advanced-title" type="button" aria-expanded="false" aria-controls="filters"><span data-i18n="advanced">Weitere Filter</span></button>
