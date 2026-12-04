@@ -438,32 +438,32 @@ class UpdateTests(unittest.TestCase):
         self.assertIsNone(jobs[1]["unit"]["address"])
 
     def test_offline_maintenance_applies_verified_corrections_without_requests(self):
-        updater.save_json(
-            updater.OUTPUT,
-            {
-                "lastUpdated": "2026-11-25T21:21:10+00:00",
-                "jobs": [{"id": 1, "unit": {"id": 10}}, {"id": 2, "unit": {"id": 20}}],
-            },
-        )
+        snapshot = {
+            "lastUpdated": "2026-11-25T21:21:10+00:00",
+            "jobs": [{"id": 1, "unit": {"id": 10}}, {"id": 2, "unit": {"id": 20}}],
+        }
         updater.save_json(
             updater.CORRECTIONS, {"10": {"latitude": 48, "longitude": 14, "source": "Map"}}
         )
-        with (
-            patch.object(updater.PoliteOpener, "get") as get,
-            patch.object(updater, "datetime") as clock,
-            redirect_stdout(StringIO()) as output,
-        ):
-            clock.now.return_value = datetime(2026, 11, 26, 8, tzinfo=UTC)
-            self.assertEqual(self.run_command("maintain", "--max-requests", "0"), 0)
-        get.assert_not_called()
-        self.assertIn(
-            "Updated jobs.json: 2 jobs (1 without coordinates, 2 without complete unit details).",
-            output.getvalue(),
-        )
-        dataset = updater.read_object(updater.OUTPUT)
-        self.assertEqual(dataset["lastUpdated"], "2026-11-26T08:00:00+00:00")
-        self.assertEqual(dataset["jobs"][0]["unit"]["coordinates"], [48, 14])
-        self.assertNotIn("coordinateAddress", dataset["jobs"][0]["unit"])
+        for args in (("maintain", "--max-requests", "0"), ("rebuild", "-v")):
+            with self.subTest(args=args):
+                updater.save_json(updater.OUTPUT, snapshot)
+                with (
+                    patch.object(updater.PoliteOpener, "get") as get,
+                    patch.object(updater, "datetime") as clock,
+                    redirect_stdout(StringIO()) as output,
+                ):
+                    clock.now.return_value = datetime(2026, 11, 26, 8, tzinfo=UTC)
+                    self.assertEqual(self.run_command(*args), 0)
+                get.assert_not_called()
+                self.assertIn(
+                    "Updated jobs.json: 2 jobs (1 without coordinates, 2 without complete unit details).",
+                    output.getvalue(),
+                )
+                dataset = updater.read_object(updater.OUTPUT)
+                self.assertEqual(dataset["lastUpdated"], "2026-11-26T08:00:00+00:00")
+                self.assertEqual(dataset["jobs"][0]["unit"]["coordinates"], [48, 14])
+                self.assertNotIn("coordinateAddress", dataset["jobs"][0]["unit"])
 
     def test_offline_maintenance_migrates_older_output_only_once(self):
         updater.save_json(updater.OUTPUT, [])

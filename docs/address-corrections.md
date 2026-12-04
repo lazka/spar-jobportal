@@ -7,7 +7,7 @@ Corrections in [`data/spar_address_corrections.json`](../data/spar_address_corre
 From the repository root, run:
 
 ```sh
-uv run update-spar-jobs maintain --max-requests 0
+uv run update-spar-jobs rebuild -v
 ```
 
 This prints unresolved units without making network requests. It can still rebuild the snapshot if there are unapplied local changes. The number before the unit name is the **unit ID**, not the job ID. For a pin that already exists but looks wrong, find the listing in [`frontend/spar_jobs_final.json`](../frontend/spar_jobs_final.json) and use its `unit.id` and `unit.address`; the unresolved report won't list it.
@@ -62,6 +62,6 @@ Use the examples as individual entries, not replacements for the whole file. `no
 
 ## 4. Apply and check
 
-- Run `uv run update-spar-jobs maintain --max-requests 0` for coordinate overrides or queries already in the cache. For a new query, run `uv run update-spar-jobs maintain` instead. Cached misses won't be retried with the same query; use a different verified query or verified coordinates.
+- Run `uv run update-spar-jobs rebuild -v` for coordinate overrides or queries already in the cache. For a new query, run `uv run update-spar-jobs maintain` instead. Cached misses won't be retried with the same query; use a different verified query or verified coordinates.
 - Check that the unit is no longer reported as unresolved and that the expected `unit.coordinates` appear in `frontend/spar_jobs_final.json`. A correction with an address also exports `unit.coordinateAddress`, which the portal's location filter searches alongside `unit.address`. For a pin that was already present, check that the point changed to the intended location. Open the portal locally and confirm the pin lands on the verified site.
 - Review the diff before committing. Keep the correction, any changes to the active caches made by maintenance, and the regenerated snapshot together. Don't hand-edit the generated snapshot or turn a cached miss into a match.

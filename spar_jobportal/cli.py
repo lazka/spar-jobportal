@@ -1,4 +1,4 @@
-"""Refresh the SPAR jobs dataset or maintain its organization-unit locations."""
+"""Refresh, maintain, or rebuild the SPAR jobs dataset."""
 
 from __future__ import annotations
 
@@ -218,7 +218,8 @@ def maintain(
     )
     if unresolved:
         print(
-            f"Add verified corrections in {CORRECTIONS.relative_to(ROOT)}, or rerun to process deferred lookups."
+            f"Add verified corrections in {CORRECTIONS.relative_to(ROOT)}, "
+            "or run maintain to process deferred lookups."
         )
     write_jobs(jobs, addresses, corrections, geocodes, shops=shops, force=migrate)
 
@@ -232,7 +233,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     maintenance = commands.add_parser(
         "maintain", help="Look up missing unit details and locations for the current dataset."
     )
-    for command in (update, maintenance):
+    rebuild = commands.add_parser(
+        "rebuild", help="Apply local corrections and cached data without network requests."
+    )
+    rebuild.set_defaults(max_requests=0)
+    for command in (update, maintenance, rebuild):
         command.add_argument(
             "--verbose", "-v", action="store_true", help="Log all HTTP requests to stderr."
         )

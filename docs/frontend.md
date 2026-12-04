@@ -4,15 +4,22 @@ The portal is a static bilingual site. There is no frontend build step.
 
 ## Run locally
 
-From `frontend/`, run either command:
+From `frontend/`, run:
 
 ```sh
 npm run dev
-# Or, without npm:
-python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:8000/>. Both commands use Python 3 and neither needs `npm install`. Serve the site over HTTP rather than opening `index.html` directly: the browser loads JavaScript modules and fetches `spar_jobs_final.json`.
+The script uses `python3`. You can also start the server directly:
+
+```sh
+# macOS / Linux
+python3 -m http.server 8000 --bind 127.0.0.1
+# Windows
+py -3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open <http://127.0.0.1:8000/>. No `npm install` is needed. Serve the site over HTTP rather than opening `index.html` directly: the browser loads JavaScript modules and fetches `spar_jobs_final.json`.
 
 ## Static hosting
 
@@ -20,7 +27,7 @@ Publish `index.html`, `favicon.svg`, `styles.css`, the top-level JavaScript modu
 
 The state borders use the [BEV administrative boundaries dated 1 April 2026](https://doi.org/10.48677/2d7b8f24-deb9-42eb-82f2-c7c1c7ff7075), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The cadastral polygons were dissolved by state (`BL`), simplified to a 250 m tolerance for the overview and 20 m for the detail layer, then converted to boundary lines. The lines were reprojected from EPSG:31287 to WGS84 and stored as one [encoded polyline](https://developers.google.com/maps/documentation/utilities/polylinealgorithm) per line, at four decimal places instead of five. The detail file loads on demand at zoom 11 and above.
 
-The job snapshot is generated separately; see [Updating job data](../README.md#updating-job-data). The footer shows how long ago the snapshot was written, with the exact Austrian local time on hover.
+The job snapshot is generated separately; see [Updating job data](job-data.md#updating-job-data). The footer shows how long ago the snapshot was written, with the exact Austrian local time on hover.
 
 ### GitHub Pages
 
@@ -30,7 +37,7 @@ Pull requests package the checked-in snapshot without contacting SPAR or deployi
 
 ## Source layout
 
-- `index.html` and `styles.css`: markup and styling. See the [SPAR Careers style guide](../docs/style-guide.md).
+- `index.html` and `styles.css`: markup and styling. See the [SPAR Careers style guide](style-guide.md).
 - `app.js` and `dom.js`: UI state, event handling, and shared DOM helpers.
 - `i18n.js` and `translations.js`: German and English UI strings and the saved language preference. Update both languages together when changing UI copy, and update any test expectations for that copy. Original SPAR job titles, addresses, and free-text details are not translated.
 - `jobs.js` and `job-list.js`: dataset loading, filtering, distances, job cards, and pagination.
