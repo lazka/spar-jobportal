@@ -29870,113 +29870,6 @@
       }
     },
     {
-      "id": 4398,
-      "bnr": "4398",
-      "name": "SPAR Andert Reidling",
-      "type": 2,
-      "shopTypeName": "SPAR Supermarkt",
-      "contact": "Margit Andert",
-      "phonenumber": "+43 2276/2216",
-      "faxnumber": "02276/2216-4",
-      "email": "eh40398@sparmarkt.at",
-      "location": {
-        "address": "Leopold Figl-Platz 8",
-        "post": "3454",
-        "city": "Reidling",
-        "geo": {
-          "lat": 48.319756,
-          "lon": 15.817978
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "06:30",
-            "close": "18:45"
-          }
-        ],
-        "mon": [
-          {
-            "open": "06:30",
-            "close": "18:45"
-          }
-        ],
-        "sat": [
-          {
-            "open": "06:45",
-            "close": "18:00"
-          }
-        ],
-        "sun": [],
-        "thu": [
-          {
-            "open": "06:30",
-            "close": "18:45"
-          }
-        ],
-        "tue": [],
-        "wed": [
-          {
-            "open": "06:30",
-            "close": "18:45"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "flowers",
-          "name": "Blumen"
-        },
-        {
-          "icon": "breadSelfService",
-          "name": "Brot in Selbstbedienung"
-        },
-        {
-          "icon": "cigaretteMachine",
-          "name": "Zigarettenautomat (außen)"
-        },
-        {
-          "icon": "lottery",
-          "name": "Lotto/Toto"
-        },
-        {
-          "icon": "postPartner",
-          "name": "Postpartner"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
-        }
-      ],
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": false,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": true,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 2,
-        "name": "Niederösterreich"
-      }
-    },
-    {
       "id": 4410,
       "bnr": "4410",
       "name": "SPAR Koller Scheiblingkirchen",
@@ -33402,38 +33295,18 @@
         }
       },
       "openhours": {
-        "fri": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ],
+        "fri": [],
+        "mon": [],
         "sat": [
           {
             "open": "07:00",
-            "close": "18:00"
+            "close": "12:00"
           }
         ],
         "sun": [],
-        "thu": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ],
+        "thu": [],
         "tue": [],
-        "wed": [
-          {
-            "open": "07:00",
-            "close": "19:00"
-          }
-        ]
+        "wed": []
       },
       "partyService": false,
       "features": [
@@ -42058,12 +41931,7 @@
             "close": "18:00"
           }
         ],
-        "tue": [
-          {
-            "open": "10:00",
-            "close": "18:00"
-          }
-        ],
+        "tue": [],
         "wed": [
           {
             "open": "07:00",
@@ -53992,125 +53860,6 @@
         {
           "icon": "wifi",
           "name": "WLAN"
-        }
-      ],
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": false,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 3,
-        "name": "Oberösterreich"
-      }
-    },
-    {
-      "id": 3050,
-      "bnr": "3050",
-      "name": "SPAR Witzeneder Enzenkirchen",
-      "type": 1,
-      "shopTypeName": "SPAR Markt",
-      "contact": "Herr WITZENEDER",
-      "phonenumber": "07762/3304",
-      "faxnumber": "",
-      "email": "eh30050@sparmarkt.at",
-      "location": {
-        "address": "Kriegener Straße 6",
-        "post": "4761",
-        "city": "Enzenkirchen",
-        "geo": {
-          "lat": 48.38795325,
-          "lon": 13.64685553
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "14:30",
-            "close": "18:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "14:30",
-            "close": "18:00"
-          }
-        ],
-        "sat": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          }
-        ],
-        "sun": [],
-        "thu": [
-          {
-            "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "14:30",
-            "close": "18:00"
-          }
-        ],
-        "tue": [],
-        "wed": [
-          {
-            "open": "07:30",
-            "close": "12:30"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "cigaretteMachine",
-          "name": "Zigarettenautomat (außen)"
-        },
-        {
-          "icon": "veganProducts",
-          "name": "Vegane Produkte"
-        },
-        {
-          "icon": "deliveryserviceFood",
-          "name": "Hauszustellung"
-        },
-        {
-          "icon": "wifi",
-          "name": "WLAN"
-        },
-        {
-          "icon": "lottery",
-          "name": "Lotto/Toto"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
         }
       ],
       "pwIsSelectable": true,
@@ -85893,7 +85642,7 @@
         "mon": [
           {
             "open": "06:30",
-            "close": "18:30"
+            "close": "19:00"
           }
         ],
         "sat": [
@@ -86219,7 +85968,7 @@
         "mon": [
           {
             "open": "06:30",
-            "close": "18:30"
+            "close": "19:00"
           }
         ],
         "sat": [
@@ -90045,19 +89794,19 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
             "close": "19:00"
           }
         ],
-        "tue": [
-          {
-            "open": "14:00",
-            "close": "18:00"
-          }
-        ],
+        "tue": [],
         "wed": [
           {
             "open": "06:50",
@@ -90389,6 +90138,10 @@
           {
             "open": "07:30",
             "close": "12:00"
+          },
+          {
+            "open": "14:30",
+            "close": "18:00"
           }
         ],
         "sun": [],
@@ -90518,7 +90271,12 @@
             "close": "19:00"
           }
         ],
-        "tue": [],
+        "tue": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "wed": [
           {
             "open": "07:30",
@@ -90956,6 +90714,10 @@
           {
             "open": "07:00",
             "close": "13:00"
+          },
+          {
+            "open": "14:00",
+            "close": "17:00"
           }
         ],
         "sun": [],
@@ -92981,7 +92743,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -93209,7 +92976,7 @@
         ],
         "tue": [
           {
-            "open": "08:00",
+            "open": "14:00",
             "close": "18:00"
           }
         ],
@@ -94730,7 +94497,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
@@ -97451,6 +97223,10 @@
         {
           "icon": "creditcardEC",
           "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
         },
         {
           "icon": "freshFish",
@@ -102479,7 +102255,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "16:00",
+            "close": "18:30"
+          }
+        ],
         "thu": [
           {
             "open": "06:30",
@@ -103251,7 +103032,16 @@
             "close": "12:15"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "07:30",
+            "close": "11:00"
+          },
+          {
+            "open": "15:30",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:00",
@@ -107323,7 +107113,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -119667,97 +119462,6 @@
       }
     },
     {
-      "id": 1050,
-      "bnr": "1050",
-      "name": "SPAR Arnoldi Hittisau",
-      "type": 1,
-      "shopTypeName": "SPAR Markt",
-      "contact": "Sabine Arnoldi",
-      "phonenumber": "05513/4123",
-      "faxnumber": "",
-      "email": "eh10050@sparmarkt.at",
-      "location": {
-        "address": "Platz 188/b",
-        "post": "6952",
-        "city": "Hittisau",
-        "geo": {
-          "lat": 47.458017,
-          "lon": 9.960438
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "06:50",
-            "close": "19:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "06:50",
-            "close": "19:00"
-          }
-        ],
-        "sat": [
-          {
-            "open": "06:50",
-            "close": "18:00"
-          }
-        ],
-        "sun": [],
-        "thu": [
-          {
-            "open": "06:50",
-            "close": "19:00"
-          }
-        ],
-        "tue": [],
-        "wed": [
-          {
-            "open": "06:50",
-            "close": "19:00"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "breadSelfService",
-          "name": "Brot in Selbstbedienung"
-        },
-        {
-          "icon": "veganProducts",
-          "name": "Vegane Produkte"
-        },
-        {
-          "icon": "wifi",
-          "name": "WLAN"
-        }
-      ],
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": false,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 7,
-        "name": "Vorarlberg"
-      }
-    },
-    {
       "id": 1062,
       "bnr": "1062",
       "name": "SPAR Konsumverein Schnifis",
@@ -120987,7 +120691,11 @@
         "thu": [
           {
             "open": "07:30",
-            "close": "12:30"
+            "close": "12:00"
+          },
+          {
+            "open": "14:00",
+            "close": "18:00"
           }
         ],
         "tue": [],
@@ -121650,6 +121358,10 @@
           {
             "open": "07:30",
             "close": "12:30"
+          },
+          {
+            "open": "15:30",
+            "close": "18:00"
           }
         ],
         "tue": [],
@@ -122762,7 +122474,12 @@
           }
         ],
         "sun": [],
-        "thu": [],
+        "thu": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
         "tue": [],
         "wed": [
           {
@@ -128133,7 +127850,7 @@
         "fri": [
           {
             "open": "07:15",
-            "close": "19:00"
+            "close": "19:30"
           }
         ],
         "mon": [
@@ -128145,7 +127862,7 @@
         "sat": [
           {
             "open": "07:15",
-            "close": "17:00"
+            "close": "18:00"
           }
         ],
         "sun": [
@@ -128157,7 +127874,7 @@
         "thu": [
           {
             "open": "07:15",
-            "close": "19:00"
+            "close": "19:30"
           }
         ],
         "tue": [
@@ -130442,127 +130159,6 @@
         {
           "icon": "coffeeToGo",
           "name": "Coffee to go"
-        },
-        {
-          "icon": "snackaway",
-          "name": "Snackaway Bestellung (App)"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
-        }
-      ],
-      "pwIsSelectable": false,
-      "pwShowAvailabilities": true,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 7,
-        "name": "Vorarlberg"
-      }
-    },
-    {
-      "id": 1196,
-      "bnr": "1196",
-      "name": "ENI Beer Bregenz Rheinstrasse",
-      "type": 40,
-      "shopTypeName": "SE-TM DESPAR Express",
-      "contact": "Frau Beer",
-      "phonenumber": "0557443760",
-      "faxnumber": "",
-      "email": "beer_station.bregenz@gmx.at",
-      "location": {
-        "address": "Rheinstraße 4",
-        "post": "6900",
-        "city": "Bregenz",
-        "geo": {
-          "lat": 47.49664306640625,
-          "lon": 9.722860336303711
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ],
-        "sat": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ],
-        "sun": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ],
-        "thu": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ],
-        "tue": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ],
-        "wed": [
-          {
-            "open": "00:00",
-            "close": "24:00"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "chargingStation",
-          "name": "E-Tankstelle"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "breadSelfService",
-          "name": "Brot in Selbstbedienung"
-        },
-        {
-          "icon": "chilledBeveragesBulkUnits",
-          "name": "Gekühlte Getränke"
-        },
-        {
-          "icon": "coffeeToGo",
-          "name": "Coffee to go"
-        },
-        {
-          "icon": "wifi",
-          "name": "WLAN"
         },
         {
           "icon": "snackaway",
@@ -165819,8 +165415,8 @@
       "openhours": {
         "fri": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ],
         "mon": [
@@ -165831,15 +165427,15 @@
         ],
         "sat": [
           {
-            "open": "06:50",
-            "close": "18:00"
+            "open": "08:00",
+            "close": "17:50"
           }
         ],
         "sun": [],
         "thu": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ],
         "tue": [
@@ -172640,8 +172236,8 @@
       "openhours": {
         "fri": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ],
         "mon": [
@@ -172652,15 +172248,15 @@
         ],
         "sat": [
           {
-            "open": "06:50",
-            "close": "18:00"
+            "open": "08:00",
+            "close": "17:50"
           }
         ],
         "sun": [],
         "thu": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ],
         "tue": [

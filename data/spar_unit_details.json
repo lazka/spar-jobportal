@@ -3908,5 +3908,20 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "IZ780 Wäsche, Strumpfware, T-Shirts",
     "orgType": "INTERSPAR"
+  },
+  "153904": {
+    "address": "Koralmstraße 4, 8401 Kalsdorf bei Graz, Österreich",
+    "name": "SM3-05-634 Kalsdorf II",
+    "orgType": "SPAR"
+  },
+  "161342": {
+    "address": "Bundesstraße 83, 8071 Gössendorf, Österreich",
+    "name": "SM2-05-384 Gössendorf",
+    "orgType": "SPAR"
+  },
+  "165713": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "eStore",
+    "orgType": "SPAR ICS"
   }
 }

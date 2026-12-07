@@ -19651,5 +19651,61 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "koralmstrasse 4, 8401 kalsdorf bei graz, österreich": {
+    "status": "matched",
+    "query": "Koralmstraße 4, 8401 Kalsdorf bei Graz, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-07T16:54:39.825127+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 46.9518157,
+    "longitude": 15.4815322,
+    "displayName": "4, Koralmstraße, Kleinsulz, Katastralgemeinde Kalsdorf, Großsulz, Kalsdorf, Bezirk Graz-Umgebung, Steiermark, 8401, Österreich",
+    "osmType": "node",
+    "osmId": 5428452692,
+    "category": "place",
+    "type": "house",
+    "address": {
+      "house_number": "4",
+      "road": "Koralmstraße",
+      "hamlet": "Kleinsulz",
+      "suburb": "Katastralgemeinde Kalsdorf",
+      "village": "Großsulz",
+      "county": "Bezirk Graz-Umgebung",
+      "state": "Steiermark",
+      "ISO3166-2-lvl4": "AT-6",
+      "postcode": "8401",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "bundesstrasse 83, 8071 gössendorf, österreich": {
+    "status": "matched",
+    "query": "Bundesstraße 83, 8071 Gössendorf, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-07T16:54:54.518298+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.0076587,
+    "longitude": 15.4815763,
+    "displayName": "Gemeindeamt Gössendorf, 83, Bundesstraße, Katastralgemeinde Gössendorf, Dörfla, Gössendorf, Bezirk Graz-Umgebung, Steiermark, 8077, Österreich",
+    "osmType": "node",
+    "osmId": 11217812842,
+    "category": "amenity",
+    "type": "townhall",
+    "address": {
+      "amenity": "Gemeindeamt Gössendorf",
+      "house_number": "83",
+      "road": "Bundesstraße",
+      "suburb": "Katastralgemeinde Gössendorf",
+      "village": "Dörfla",
+      "county": "Bezirk Graz-Umgebung",
+      "state": "Steiermark",
+      "ISO3166-2-lvl4": "AT-6",
+      "postcode": "8077",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
