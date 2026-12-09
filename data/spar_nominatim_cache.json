@@ -19707,5 +19707,60 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "an den alten schanzen 33, 1220 wien, österreich": {
+    "status": "matched",
+    "query": "An den alten Schanzen 33, 1220 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-09T17:05:54.307796+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2274627,
+    "longitude": 16.4864113,
+    "displayName": "Spar, 33, An den alten Schanzen, Katastralgemeinde Aspern, Donaustadt, Wien, 1220, Österreich",
+    "osmType": "way",
+    "osmId": 132333717,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "33",
+      "road": "An den alten Schanzen",
+      "suburb": "Katastralgemeinde Aspern",
+      "city_district": "Donaustadt",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1220",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "feldkirchnerstrasse 175, 8055 seiersberg, österreich": {
+    "status": "matched",
+    "query": "Feldkirchnerstraße 175, 8055 Seiersberg, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-09T17:06:08.431487+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.0133707,
+    "longitude": 15.4298262,
+    "displayName": "Spar, 175, Feldkirchner Straße, Katastralgemeinde Seiersberg, Seiersberg-Pirka, Bezirk Graz-Umgebung, Steiermark, 8055, Österreich",
+    "osmType": "way",
+    "osmId": 243137184,
+    "category": "amenity",
+    "type": "recycling",
+    "address": {
+      "amenity": "Spar",
+      "house_number": "175",
+      "road": "Feldkirchner Straße",
+      "suburb": "Katastralgemeinde Seiersberg",
+      "city": "Seiersberg-Pirka",
+      "county": "Bezirk Graz-Umgebung",
+      "state": "Steiermark",
+      "ISO3166-2-lvl4": "AT-6",
+      "postcode": "8055",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }

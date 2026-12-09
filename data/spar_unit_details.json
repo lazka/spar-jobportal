@@ -3923,5 +3923,25 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "eStore",
     "orgType": "SPAR ICS"
+  },
+  "161129": {
+    "address": "An den alten Schanzen 33, 1220 Wien, Österreich",
+    "name": "SM2-04-211 Wien,22.B., A.d.alten Schan",
+    "orgType": "SPAR"
+  },
+  "155171": {
+    "address": "Feldkirchnerstraße 175, 8055 Seiersberg, Österreich",
+    "name": "SM3-05-411 Seiersberg",
+    "orgType": "SPAR"
+  },
+  "159734": {
+    "address": "Niederhofstraße 23, 1120 Wien, Österreich",
+    "name": "IM33 Wien, 12.Bez, Niederhofstr.",
+    "orgType": "INTERSPAR"
+  },
+  "150357": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "ICS440F-COM Enterprise Compute",
+    "orgType": "SPAR ICS"
   }
 }
