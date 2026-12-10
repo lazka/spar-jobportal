@@ -3943,5 +3943,50 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "ICS440F-COM Enterprise Compute",
     "orgType": "SPAR ICS"
+  },
+  "160379": {
+    "address": "ERZHERZOG-JOHANN-STR. 213, 8970 SCHLADMING, Österreich",
+    "name": "EH05-0431 LANDMARKT Schladming",
+    "orgType": "SPAR"
+  },
+  "160390": {
+    "address": "NR. 109, 8943 AIGEN, Österreich",
+    "name": "EH05-0440 LANDMARKT Aigen",
+    "orgType": "SPAR"
+  },
+  "161710": {
+    "address": "Ramsau 380, 8972 Ramsau, Österreich",
+    "name": "EH05-0459 LANDMARKT Ramsau",
+    "orgType": "SPAR"
+  },
+  "155731": {
+    "address": "Bundesstraße 186, 8966 Aich, Österreich",
+    "name": "EH05-0471 LANDMARKT KG",
+    "orgType": "SPAR"
+  },
+  "160923": {
+    "address": "Hall 356, 8911 Hall, Österreich",
+    "name": "EH05-0434 Landmarkt Hall",
+    "orgType": "SPAR"
+  },
+  "160378": {
+    "address": "WIESACKSTRASSE 513, 8962 GRÖBMING, Österreich",
+    "name": "EH05-0432 LANDMARKT",
+    "orgType": "SPAR"
+  },
+  "160374": {
+    "address": "AN DER BUNDESSTRASSE 446, 8983 BAD MITTERNDORF, Österreich",
+    "name": "EH05-0439 LANDMARKT Bad Mitterndorf",
+    "orgType": "SPAR"
+  },
+  "151964": {
+    "address": "Madersbacherweg 11, 6300 Wörgl, Österreich",
+    "name": "ZN02-700BK Betriebskantine",
+    "orgType": "SPAR"
+  },
+  "160377": {
+    "address": "NR. 221, 8960 ÖBLARN, Österreich",
+    "name": "EH05-0433 LANDMARKT Öblarn",
+    "orgType": "SPAR"
   }
 }

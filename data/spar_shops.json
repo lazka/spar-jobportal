@@ -30716,6 +30716,130 @@
       }
     },
     {
+      "id": 4398,
+      "bnr": "4398",
+      "name": "SPAR Andert Reidling",
+      "type": 2,
+      "shopTypeName": "SPAR Supermarkt",
+      "contact": "Margit Andert",
+      "phonenumber": "+43 2276/2216",
+      "faxnumber": "02276/2216-4",
+      "email": "eh40398@sparmarkt.at",
+      "location": {
+        "address": "Getreidegasse 25",
+        "post": "3454",
+        "city": "Reidling",
+        "geo": {
+          "lat": 48.322144,
+          "lon": 15.814575
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:30",
+            "close": "18:45"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:30",
+            "close": "18:45"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:45",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [
+          {
+            "open": "06:30",
+            "close": "18:45"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:30",
+            "close": "18:45"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:30",
+            "close": "18:45"
+          }
+        ]
+      },
+      "partyService": true,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "breadSelfService",
+          "name": "Brot in Selbstbedienung"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "sushi",
+          "name": "Sushi"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "postPartner",
+          "name": "Postpartner"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
+        }
+      ],
+      "pwIsSelectable": true,
+      "pwShowAvailabilities": false,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": true,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 2,
+        "name": "Niederösterreich"
+      }
+    },
+    {
       "id": 4410,
       "bnr": "4410",
       "name": "SPAR Koller Scheiblingkirchen",
@@ -34271,18 +34395,43 @@
         }
       },
       "openhours": {
-        "fri": [],
-        "mon": [],
+        "fri": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
         "sat": [
           {
             "open": "07:00",
-            "close": "12:00"
+            "close": "18:00"
           }
         ],
         "sun": [],
-        "thu": [],
-        "tue": [],
-        "wed": []
+        "thu": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "07:00",
+            "close": "19:00"
+          }
+        ]
       },
       "partyService": false,
       "features": [
@@ -53940,6 +54089,95 @@
       }
     },
     {
+      "id": 7676,
+      "bnr": "7676",
+      "name": "JET Kittsee, Eisenstädter Straße",
+      "type": 15,
+      "shopTypeName": "SPAR Express",
+      "contact": "Frau Falb",
+      "phonenumber": "02143 20641",
+      "faxnumber": "",
+      "email": "szbobetti@gmail.com",
+      "location": {
+        "address": "Eisenstädter Straße 39",
+        "post": "2421",
+        "city": "Kittsee",
+        "geo": {
+          "lat": 48.08441337927996,
+          "lon": 17.038680758126127
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
+        }
+      ],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 2,
+        "name": "Niederösterreich"
+      }
+    },
+    {
       "id": 100108,
       "bnr": "100108",
       "name": "*CAFÉ Cappuccino St. Pölten",
@@ -66363,6 +66601,10 @@
         {
           "icon": "creditcardEC",
           "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
         },
         {
           "icon": "convenience",
@@ -86922,7 +87164,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": false,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 4,
@@ -94400,7 +94642,50 @@
           "lon": 12.12409
         }
       },
-      "openhours": {},
+      "openhours": {
+        "fri": [
+          {
+            "open": "07:30",
+            "close": "17:30"
+          }
+        ],
+        "mon": [
+          {
+            "open": "07:30",
+            "close": "17:30"
+          }
+        ],
+        "sat": [
+          {
+            "open": "07:30",
+            "close": "17:30"
+          }
+        ],
+        "sun": [
+          {
+            "open": "14:30",
+            "close": "17:30"
+          }
+        ],
+        "thu": [
+          {
+            "open": "07:30",
+            "close": "17:30"
+          }
+        ],
+        "tue": [
+          {
+            "open": "07:30",
+            "close": "17:30"
+          }
+        ],
+        "wed": [
+          {
+            "open": "07:30",
+            "close": "17:30"
+          }
+        ]
+      },
       "partyService": false,
       "features": [
         {
@@ -94420,75 +94705,6 @@
           "name": "WLAN"
         }
       ],
-      "temporarilyClosed": {
-        "dateFrom": "2026-04-11T22:00:00Z",
-        "dateTo": "2026-12-09T23:00:00Z",
-        "opening": [
-          {
-            "date": "2026-12-10T23:00:00Z",
-            "hours": [
-              {
-                "open": "07:30",
-                "close": "17:30"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-11T23:00:00Z",
-            "hours": [
-              {
-                "open": "07:30",
-                "close": "17:30"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-12T23:00:00Z",
-            "hours": [
-              {
-                "open": "14:30",
-                "close": "17:30"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-13T23:00:00Z",
-            "hours": [
-              {
-                "open": "07:30",
-                "close": "17:30"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-14T23:00:00Z",
-            "hours": [
-              {
-                "open": "07:30",
-                "close": "17:30"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-15T23:00:00Z",
-            "hours": [
-              {
-                "open": "07:30",
-                "close": "17:30"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-16T23:00:00Z",
-            "hours": [
-              {
-                "open": "07:30",
-                "close": "17:30"
-              }
-            ]
-          }
-        ]
-      },
       "pwIsSelectable": false,
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
@@ -118587,7 +118803,7 @@
       "name": "SPAR Supermarkt  Innsbruck, Fürstenweg",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Herr Schmidt",
+      "contact": "Frau Uhlarik",
       "phonenumber": "0512/278191",
       "faxnumber": "0512/278191-20",
       "email": "",
@@ -124921,7 +125137,16 @@
         "sat": [],
         "sun": [],
         "thu": [],
-        "tue": [],
+        "tue": [
+          {
+            "open": "08:00",
+            "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "wed": []
       },
       "partyService": false,
@@ -125358,7 +125583,7 @@
         "tue": [
           {
             "open": "07:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "wed": [
@@ -131880,10 +132105,6 @@
         {
           "icon": "atmCashDesk",
           "name": "EC"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
         }
       ],
       "pwIsSelectable": true,
@@ -165229,6 +165450,80 @@
       }
     },
     {
+      "id": 5198,
+      "bnr": "5198",
+      "name": "DESPAR express ENI Graz",
+      "type": 40,
+      "shopTypeName": "SE-TM DESPAR Express",
+      "contact": "Frau Gojnovci",
+      "phonenumber": "0316586692",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Alte Poststraße 87",
+        "post": "8020",
+        "city": "Graz",
+        "geo": {
+          "lat": 47.08142,
+          "lon": 15.40566
+        }
+      },
+      "openhours": {
+        "fri": [],
+        "mon": [],
+        "sat": [],
+        "sun": [],
+        "thu": [],
+        "tue": [],
+        "wed": []
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
+        }
+      ],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 8,
+        "name": "Steiermark"
+      }
+    },
+    {
       "id": 5586,
       "bnr": "5586",
       "name": "DESPAR express ENI Graz",
@@ -166991,7 +167286,7 @@
       "type": 1,
       "shopTypeName": "SPAR Markt",
       "contact": "Frau Obermüller",
-      "phonenumber": "",
+      "phonenumber": "06648159409",
       "faxnumber": "",
       "email": "eh60264@sparmarkt.at",
       "location": {
@@ -169201,7 +169496,7 @@
         "sun": [],
         "thu": [
           {
-            "open": "09:00",
+            "open": "07:00",
             "close": "19:00"
           }
         ],
@@ -170140,8 +170435,8 @@
         ],
         "tue": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ],
         "wed": [
@@ -177018,8 +177313,8 @@
         ],
         "tue": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "08:00",
+            "close": "18:50"
           }
         ],
         "wed": [
