@@ -3988,5 +3988,20 @@
     "address": "NR. 221, 8960 ÖBLARN, Österreich",
     "name": "EH05-0433 LANDMARKT Öblarn",
     "orgType": "SPAR"
+  },
+  "153579": {
+    "address": "Rosentaler Straße 74, 9220 Velden, Österreich",
+    "name": "ES1-06-465 Velden",
+    "orgType": "SPAR"
+  },
+  "161535": {
+    "address": "Lagergasse 30, 3100 St. Pölten, Österreich",
+    "name": "HZ373QZ Qualitätssicherung ZN04",
+    "orgType": "SPAR"
+  },
+  "151158": {
+    "address": "Josefstädter Straße 13, 1080 Wien, Österreich",
+    "name": "GM-04-821 Wien, 6. Bez, Josefstädter",
+    "orgType": "SPAR"
   }
 }

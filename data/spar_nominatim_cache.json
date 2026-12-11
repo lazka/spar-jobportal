@@ -19907,5 +19907,60 @@
     "provider": "Nominatim",
     "checkedAtUtc": "2026-12-10T22:09:03.735172+00:00",
     "attribution": "© OpenStreetMap contributors"
+  },
+  "rosentaler strasse 74, 9220 velden, österreich": {
+    "status": "matched",
+    "query": "Rosentaler Straße 74, 9220 Velden, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-11T08:42:10.464348+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 46.6052622,
+    "longitude": 14.0367673,
+    "displayName": "Eurospar, 74, Rosentaler Straße, Selpritsch, Velden am Wörther See, Bezirk Villach-Land, Kärnten, 9220, Österreich",
+    "osmType": "way",
+    "osmId": 155023438,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Eurospar",
+      "house_number": "74",
+      "road": "Rosentaler Straße",
+      "village": "Selpritsch",
+      "town": "Velden am Wörther See",
+      "county": "Bezirk Villach-Land",
+      "state": "Kärnten",
+      "ISO3166-2-lvl4": "AT-2",
+      "postcode": "9220",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "josefstädter strasse 13, 1080 wien, österreich": {
+    "status": "matched",
+    "query": "Josefstädter Straße 13, 1080 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-11T08:42:26.000279+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2092408,
+    "longitude": 16.352552,
+    "displayName": "13, Josefstädter Straße, Buchfeld, Josefstadt, Katastralgemeinde Josefstadt, Josefstadt, Wien, 1080, Österreich",
+    "osmType": "node",
+    "osmId": 2458558733,
+    "category": "place",
+    "type": "house",
+    "address": {
+      "house_number": "13",
+      "road": "Josefstädter Straße",
+      "neighbourhood": "Buchfeld",
+      "suburb": "Josefstadt",
+      "city_district": "Josefstadt",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1080",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
