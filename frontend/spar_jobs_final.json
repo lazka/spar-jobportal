@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T08:42:26+00:00",
+  "lastUpdated": "2026-12-11T13:50:45+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -549,31 +549,6 @@
           "bnr": "7514",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-kematen-an-der-ybbs-3331-33-a-strasse-4"
-        }
-      }
-    },
-    {
-      "id": 7745,
-      "title": "Verkäufer Trockensortiment (m/w/d) 20 Std./Wo - 1210 Wien, Donaufelderstraße",
-      "state": "Wien",
-      "location": "Donaufelderstraße 2-4, 1210 Wien",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "sofort",
-      "unit": {
-        "id": 161149,
-        "name": "SM1-04-861 Wien, 21.Bez, Donaufelderstr.",
-        "orgType": "SPAR",
-        "address": "Donaufelderstraße 2-4, 1210 Wien",
-        "coordinates": [
-          48.254689,
-          16.4086322
-        ],
-        "coordinateAddress": "Donaufelder Straße 2, 1210 Wien",
-        "relatedShop": {
-          "bnr": "4861",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-wien-1210-donaufelder-strasse-2-4"
         }
       }
     },
@@ -1164,6 +1139,46 @@
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-hohenems-6845-lustenauerstrasse-107a"
         }
+      }
+    },
+    {
+      "id": 8286,
+      "title": "Lehrling - Einkauf (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "September 2027",
+      "unit": {
+        "id": 160277,
+        "name": "HZ380 Personalentwicklung u. Ausbildung",
+        "orgType": "SPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8344,
+      "title": "Lehrling - Bürokaufmann/-frau (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "September 2027",
+      "unit": {
+        "id": 160277,
+        "name": "HZ380 Personalentwicklung u. Ausbildung",
+        "orgType": "SPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
+        ],
+        "relatedShop": null
       }
     },
     {
@@ -8660,6 +8675,47 @@
       }
     },
     {
+      "id": 8365,
+      "title": "Stv. Abteilungsleitung Kassenaufsicht (m/w/d) 38,5 Std./Wo.",
+      "state": "Salzburg",
+      "location": "5081 Anif",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 165499,
+        "name": "MM 03 Maximarkt Anif",
+        "orgType": "Maximarkt",
+        "address": "Waldbadstrasse 2, 5081 Anif",
+        "coordinates": [
+          47.7366873,
+          13.0680198
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8360,
+      "title": "Abwäscher (m/w/d) 20 Std./Wo",
+      "state": "Tirol",
+      "location": "6300 Wörgl",
+      "jobField": "Gastronomie",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 151964,
+        "name": "ZN02-700BK Betriebskantine",
+        "orgType": "SPAR",
+        "address": "Madersbacherweg 11, 6300 Wörgl",
+        "coordinates": [
+          47.4866959,
+          12.0537503
+        ],
+        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
+        "relatedShop": null
+      }
+    },
+    {
       "id": 8347,
       "title": "Küchengehilfe für unser maxi.restaurant (m/w/d), 20 - 30 Std./Woche, MM01G",
       "state": "Oberösterreich",
@@ -8700,6 +8756,31 @@
       }
     },
     {
+      "id": 8342,
+      "title": "Verkäufer Feinkost (m/w/d) 10-18 Std./Wo",
+      "state": [],
+      "location": "SPAR-Supermarkt 4870 Schärding-Allerheiligen",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161763,
+        "name": "SM3-03-486 Schärding-Allerheiligen",
+        "orgType": "SPAR",
+        "address": "Passauerstr. 35, 4780 Allerheiligen",
+        "coordinates": [
+          48.4644861,
+          13.4357396
+        ],
+        "coordinateAddress": "Passauer Straße 35, 4780 Schärding",
+        "relatedShop": {
+          "bnr": "3486",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-allerheiligen-4780-passauer-strasse-35"
+        }
+      }
+    },
+    {
       "id": 8288,
       "title": "Mitarbeiter (m/w/d) Qualitätssicherung Lebensmittel (Karenzvertretung)",
       "state": "Niederösterreich",
@@ -8715,6 +8796,26 @@
         "coordinates": [
           48.1681437,
           15.6169158
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 7958,
+      "title": "Teamlead Identity Platform & Integration (m/w/d)",
+      "state": "Kärnten, Salzburg, Wien",
+      "location": "Salzburg, Wernberg, Wien",
+      "jobField": "IT - Informationstechnologie",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 152645,
+        "name": "ICS445-IDC Identity Core",
+        "orgType": "SPAR ICS",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
         ],
         "relatedShop": null
       }
@@ -9560,7 +9661,7 @@
       "id": 8292,
       "title": "Mitarbeiter Lebensmittel / Trockensortiment (m/w/d), Geringfügig Samstag, IM90",
       "state": "Steiermark",
-      "location": "8054",
+      "location": "Weblinger Gürtel, 25, 8054, Graz, Österreich",
       "jobField": "Verkauf",
       "employmentType": "Geringfügig",
       "start": "ab sofort",
@@ -17137,30 +17238,6 @@
       }
     },
     {
-      "id": 7698,
-      "title": "Verkäufer Feinkost (m/w/d) 30 Std./Wo - 2201 Gerasdorf, Leopoldauerstr.",
-      "state": "Niederösterreich",
-      "location": "Leopoldauerstr. 3, 2201 Gerasdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150673,
-        "name": "SM3-04-969 Gerasdorf",
-        "orgType": "SPAR",
-        "address": "Leopoldauerstr. 3, 2201 Gerasdorf",
-        "coordinates": [
-          48.2939106,
-          16.4680545
-        ],
-        "relatedShop": {
-          "bnr": "4969",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-gerasdorf-2201-leopoldauerstrasse-3"
-        }
-      }
-    },
-    {
       "id": 7697,
       "title": "Assistenz Sortimentsmanagement (m/w/d) - Molkereiprodukte VZ od. TZ ab 20h/Wo.",
       "state": "Salzburg",
@@ -20847,28 +20924,6 @@
           "shopType": "INTERSPAR",
           "pageUrl": "https://www.spar.at/standorte/interspar-st-poelten-3100-daniel-gran-strasse-13"
         }
-      }
-    },
-    {
-      "id": 6780,
-      "title": "Leitung Facility Management (m/w/d)",
-      "state": "Tirol",
-      "location": "Wörgl",
-      "jobField": "Bau / Energie / Technik",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 152580,
-        "name": "ZN02-500HT Haustechnik",
-        "orgType": "SPAR",
-        "address": "Madersbacherweg 11, 6300 Wörgl",
-        "coordinates": [
-          47.4866959,
-          12.0537503
-        ],
-        "coordinateAddress": "Spar-Straße 1, 6300 Wörgl",
-        "type": "SPAR-Zentrale Wörgl",
-        "relatedShop": null
       }
     },
     {
@@ -28939,30 +28994,6 @@
           "bnr": "1289",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-bregenz-6900-kennelbacherstrasse-1"
-        }
-      }
-    },
-    {
-      "id": 6288,
-      "title": "Mitarbeiter Kassa (m/w/d) 18-35 Std./Wo - 3002 Purkersdorf, Herrengasse",
-      "state": "Niederösterreich",
-      "location": "Herrengasse 2, 3002 Purkersdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "16.09.26",
-      "unit": {
-        "id": 150412,
-        "name": "ES1-04-649 Purkersdorf",
-        "orgType": "SPAR",
-        "address": "Herrengasse 2, 3002 Purkersdorf",
-        "coordinates": [
-          48.2080457,
-          16.1785639
-        ],
-        "relatedShop": {
-          "bnr": "4649",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-purkersdorf-3002-herrengasse-2"
         }
       }
     },
@@ -37177,6 +37208,26 @@
       }
     },
     {
+      "id": 8217,
+      "title": "Berufspraktikant Trainings- & Travel Management (m/w/d) VZ od. TZ ab 25 Std./Wo.",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "01.03.2027",
+      "unit": {
+        "id": 152906,
+        "name": "HZ380TTM Training- & Travel Management",
+        "orgType": "SPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
+        ],
+        "relatedShop": null
+      }
+    },
+    {
       "id": 8147,
       "title": "Projekt Manager Handelsmarketing (m/w/d)",
       "state": "Salzburg",
@@ -37256,6 +37307,30 @@
         ],
         "type": "SPAR Hauptzentrale Salzburg",
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8364,
+      "title": "Verkäufer Feinkost (m/w/d) 18 bis 20 Std./Wo - 3002 Purkersdorf, Herrengasse",
+      "state": "Niederösterreich",
+      "location": "Herrengasse 2, 3002 Purkersdorf",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.01.27",
+      "unit": {
+        "id": 150412,
+        "name": "ES1-04-649 Purkersdorf",
+        "orgType": "SPAR",
+        "address": "Herrengasse 2, 3002 Purkersdorf",
+        "coordinates": [
+          48.2080457,
+          16.1785639
+        ],
+        "relatedShop": {
+          "bnr": "4649",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-purkersdorf-3002-herrengasse-2"
+        }
       }
     },
     {

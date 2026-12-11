@@ -4003,5 +4003,20 @@
     "address": "Josefstädter Straße 13, 1080 Wien, Österreich",
     "name": "GM-04-821 Wien, 6. Bez, Josefstädter",
     "orgType": "SPAR"
+  },
+  "160277": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "HZ380 Personalentwicklung u. Ausbildung",
+    "orgType": "SPAR"
+  },
+  "152645": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "ICS445-IDC Identity Core",
+    "orgType": "SPAR ICS"
+  },
+  "152906": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "HZ380TTM Training- & Travel Management",
+    "orgType": "SPAR"
   }
 }
