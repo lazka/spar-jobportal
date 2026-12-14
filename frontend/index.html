@@ -9,6 +9,15 @@
   <style>.awaiting-language body { visibility: hidden; }</style>
   <script>
     try {
+      // Apply a saved override before the stylesheet loads.
+      const appearance = localStorage.getItem('spar-jobportal-appearance');
+      if (appearance === 'light' || appearance === 'dark') {
+        document.documentElement.dataset.appearance = appearance;
+      }
+    } catch {
+      // The stylesheet follows the system appearance by default.
+    }
+    try {
       // The HTML already uses the default language; only a saved English preference needs to wait.
       if (localStorage.getItem('spar-jobportal-language') === 'en') {
         document.documentElement.classList.add('awaiting-language');
@@ -29,9 +38,22 @@
 <body>
   <main id="page-top" tabindex="-1">
     <section class="intro">
-      <div class="page-width">
-        <div class="intro-heading">
-          <h1 data-i18n="title">Inoffizielles SPAR-Jobportal</h1>
+      <div class="page-width intro-heading">
+        <h1 data-i18n="title">Inoffizielles SPAR-Jobportal</h1>
+        <div class="intro-controls">
+          <button class="appearance-toggle" id="appearance" type="button" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="appearance-system">
+                <rect x="3" y="4" width="18" height="13" rx="2"/>
+                <path d="M12 17v4m-4 0h8"/>
+              </g>
+              <g class="appearance-light">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/>
+              </g>
+              <path class="appearance-dark" d="M20.9 13.3A9 9 0 0 1 10.7 3.1 9 9 0 1 0 20.9 13.3Z"/>
+            </svg>
+          </button>
           <button class="language-toggle" id="language" type="button" aria-label="Auf Englisch wechseln">EN</button>
         </div>
         <p data-i18n="subtitle">Finde offene Stellen bei SPAR</p>

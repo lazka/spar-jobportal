@@ -1,5 +1,9 @@
 export const de = {
   switchLanguage: 'Auf Englisch wechseln',
+  switchAppearance: 'Darstellung: {{current}}. Zu {{next}} wechseln.',
+  appearanceSystem: 'System',
+  appearanceLight: 'Hell',
+  appearanceDark: 'Dunkel',
   title: 'Inoffizielles SPAR-Jobportal',
   subtitle: 'Finde offene Stellen bei SPAR',
   nearbySearch: 'Umkreissuche',
@@ -125,6 +129,10 @@ export const de = {
 /** @type {Record<keyof typeof de, string>} */
 export const en = {
   switchLanguage: 'Switch to German',
+  switchAppearance: 'Appearance: {{current}}. Switch to {{next}}.',
+  appearanceSystem: 'System',
+  appearanceLight: 'Light',
+  appearanceDark: 'Dark',
   title: 'Unofficial SPAR Job Portal',
   subtitle: 'Find open positions at SPAR',
   nearbySearch: 'Search nearby',

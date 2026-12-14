@@ -99,18 +99,49 @@ function createMultiSelect(category, emptyLabel, onChange) {
 
 window.addEventListener('DOMContentLoaded', async () => {
   const languageToggle = control('language', HTMLButtonElement);
+  const appearanceToggle = control('appearance', HTMLButtonElement);
+  const root = document.documentElement;
+  const appearances = /** @type {const} */ ({
+    system: { label: 'appearanceSystem', next: 'light' },
+    light: { label: 'appearanceLight', next: 'dark' },
+    dark: { label: 'appearanceDark', next: 'system' },
+  });
+  /** @type {keyof typeof appearances} */
+  let appearance = root.dataset.appearance === 'light' || root.dataset.appearance === 'dark'
+    ? root.dataset.appearance : 'system';
+
+  function renderAppearance() {
+    const { label, next } = appearances[appearance];
+    appearanceToggle.title = t('switchAppearance', { current: t(label), next: t(appearances[next].label) });
+    appearanceToggle.setAttribute('aria-label', appearanceToggle.title);
+  }
+
+  appearanceToggle.addEventListener('click', () => {
+    appearance = appearances[appearance].next;
+    if (appearance === 'system') delete root.dataset.appearance;
+    else root.dataset.appearance = appearance;
+    try {
+      window.localStorage.setItem('spar-jobportal-appearance', appearance);
+    } catch {
+      // Keep the selection for the current page.
+    }
+    renderAppearance();
+  });
+
   function translatePage() {
-    document.documentElement.lang = locale();
+    root.lang = locale();
     translateMarkup(document);
     document.title = t('title');
     languageToggle.textContent = language() === 'en' ? 'DE' : 'EN';
     languageToggle.setAttribute('aria-label', t('switchLanguage'));
+    renderAppearance();
+    appearanceToggle.hidden = false;
   }
   try {
     await initLanguage();
     translatePage();
   } finally {
-    document.documentElement.classList.remove('awaiting-language');
+    root.classList.remove('awaiting-language');
   }
 
   /** @type {Job[]} */

@@ -68,7 +68,9 @@ export function createMap(container, onSelectSite) {
     attribution: attributionHtml(),
     maxZoom: 19
   };
-  const street = L.tileLayer('https://mapsneu.wien.gv.at/basemap/bmapgrau/normal/google3857/{z}/{y}/{x}.png', tileOptions).addTo(map);
+  const street = L.tileLayer('https://mapsneu.wien.gv.at/basemap/bmapgrau/normal/google3857/{z}/{y}/{x}.png', {
+    ...tileOptions, className: 'street-map-tiles',
+  }).addTo(map);
   const aerial = L.tileLayer('https://mapsneu.wien.gv.at/basemap/bmaporthofoto30cm/normal/google3857/{z}/{y}/{x}.jpeg', tileOptions);
   const layers = L.control.layers({ [t('streetMap')]: street, [t('aerialMap')]: aerial }, undefined, { collapsed: false }).addTo(map);
   const boundaryPane = map.createPane('stateBoundaries');
@@ -78,8 +80,8 @@ export function createMap(container, onSelectSite) {
     attribution: '<a href="https://doi.org/10.48677/2d7b8f24-deb9-42eb-82f2-c7c1c7ff7075">BEV</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>',
   });
   const boundaryOptions = { pane: 'stateBoundaries', interactive: false };
-  const outline = L.polyline([], { ...boundaryOptions, color: 'var(--white)', weight: 4, opacity: .9 }).addTo(boundaries);
-  const stroke = L.polyline([], { ...boundaryOptions, color: 'var(--ink)', weight: 2, opacity: .95 }).addTo(boundaries);
+  const outline = L.polyline([], { ...boundaryOptions, color: 'var(--state-boundary-outline)', weight: 4, opacity: .9 }).addTo(boundaries);
+  const stroke = L.polyline([], { ...boundaryOptions, color: 'var(--state-boundary-stroke)', weight: 2, opacity: .95 }).addTo(boundaries);
   /** @type {Coordinates[][]} */
   let overview = [];
   /** @type {Coordinates[][] | undefined} */
