@@ -4018,5 +4018,35 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "HZ380TTM Training- & Travel Management",
     "orgType": "SPAR"
+  },
+  "153318": {
+    "address": "Stiftingtalstr. 126, 8010 Graz, Österreich",
+    "name": "SM3-05-632 SM Graz, Stiftingtalstraße",
+    "orgType": "SPAR"
+  },
+  "151396": {
+    "address": "Böckstein Bundesstraße 1A, 5640 Bad Gastein, Österreich",
+    "name": "ES3-02-277 Bad Gastein",
+    "orgType": "SPAR"
+  },
+  "151395": {
+    "address": "Bergbahnstraße 1, 5632 Dorfgastein, Österreich",
+    "name": "SM2-02-282 Dorfgastein",
+    "orgType": "SPAR"
+  },
+  "162953": {
+    "address": "Bahnhofstraße 36, 7471 Rechnitz, Österreich",
+    "name": "SM3-05-404 Rechnitz",
+    "orgType": "SPAR"
+  },
+  "161158": {
+    "address": "Kärntner Ring 2, 1010 Wien, Österreich",
+    "name": "GM-04-802 Wien, 8. Bezirk, Kärntner Ri",
+    "orgType": "SPAR"
+  },
+  "152712": {
+    "address": "Wangari-Maathai-Platz 3/1, 1220 Wien, Österreich",
+    "name": "Aspern Office",
+    "orgType": "SES / Shopping Center"
   }
 }

@@ -782,5 +782,17 @@
     "longitude": 13.99138,
     "source": "SPAR Austria shop catalogue, shop 5433: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops; store map: https://www.spar.at/standorte/spar-oeblarn-8960-nr-221",
     "note": "SPAR Landmarkt Öblarn at Nr. 221, 8960 Öblarn. The store map publishes the same coordinates as the catalogue."
+  },
+  "151396": {
+    "address": "Böcksteiner Bundesstraße 1a, 5640 Bad Gastein",
+    "source": "SPAR store page: https://www.spar.at/standorte/eurospar-bad-gastein-5640-boecksteiner-bundesstrasse-1a",
+    "note": "The official EUROSPAR Bad Gastein page confirms Böcksteiner Bundesstraße rather than Böckstein Bundesstraße."
+  },
+  "152712": {
+    "latitude": 48.2247046,
+    "longitude": 16.5072296,
+    "address": "Wangari-Maathai-Platz 3, 1220 Wien",
+    "source": "© OpenStreetMap contributors, building address point: https://www.openstreetmap.org/node/7058716141; site address confirmed by SES: https://www.ses-european.com/at-de/center/seestadt-aspern",
+    "note": "Job 8230 lists number 3/1 as the workplace. The pin marks the SeeHub building address, not a specific office or entrance. Nominatim's number 3 query returned the Soccerbase pitch."
   }
 }

@@ -18739,7 +18739,7 @@
         "fri": [
           {
             "open": "07:30",
-            "close": "19:45"
+            "close": "16:00"
           }
         ],
         "mon": [
@@ -18748,12 +18748,7 @@
             "close": "19:45"
           }
         ],
-        "sat": [
-          {
-            "open": "08:00",
-            "close": "18:00"
-          }
-        ],
+        "sat": [],
         "sun": [],
         "thu": [
           {
@@ -30728,7 +30723,7 @@
       "location": {
         "address": "Getreidegasse 25",
         "post": "3454",
-        "city": "Reidling",
+        "city": "Sitzenberg - Reidling",
         "geo": {
           "lat": 48.322144,
           "lon": 15.814575
@@ -30829,7 +30824,7 @@
         }
       ],
       "pwIsSelectable": true,
-      "pwShowAvailabilities": false,
+      "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
       "pwPreorder": true,
@@ -39272,7 +39267,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 3,
       "provinceType": {
         "id": 2,
@@ -92892,7 +92887,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -93490,10 +93490,6 @@
         "sat": [
           {
             "open": "07:00",
-            "close": "13:00"
-          },
-          {
-            "open": "14:00",
             "close": "17:00"
           }
         ],
@@ -93689,7 +93685,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "08:00",
+            "close": "12:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
@@ -96143,7 +96144,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 5,
@@ -99378,7 +99379,7 @@
       "name": "SPAR Supermarkt  Elixhausen",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Herr Lackner",
+      "contact": "Frau Huttegger",
       "phonenumber": "0662/480888",
       "faxnumber": "",
       "email": "",
@@ -101724,7 +101725,7 @@
       "name": "INTERSPAR-Hypermarkt Hallein",
       "type": 5,
       "shopTypeName": "INTERSPAR",
-      "contact": "Frau Dullnig",
+      "contact": "Herr Gugglberger",
       "phonenumber": "06245/73941",
       "faxnumber": "06245/73941-723",
       "email": "im89@interspar.at",
@@ -103954,6 +103955,82 @@
       }
     },
     {
+      "id": 2798,
+      "bnr": "2798",
+      "name": "SPAR express Leikermoser St. Michael",
+      "type": 15,
+      "shopTypeName": "SPAR Express",
+      "contact": "",
+      "phonenumber": "",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Murtaler Landesstrasse 579",
+        "post": "5582",
+        "city": "St. Michael im Lungau",
+        "geo": {
+          "lat": 47.096106,
+          "lon": 13.633812
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 5,
+        "name": "Salzburg"
+      }
+    },
+    {
       "id": 2931,
       "bnr": "2931",
       "name": "JET Saalfelden",
@@ -104972,7 +105049,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "18:30"
+          }
+        ],
         "thu": [
           {
             "open": "06:50",
@@ -106567,7 +106649,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "08:00",
+            "close": "12:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:30",
@@ -107087,7 +107174,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:00",
@@ -107527,6 +107619,10 @@
           {
             "open": "07:00",
             "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
           }
         ],
         "thu": [
@@ -111249,7 +111345,12 @@
             "close": "19:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "14:30",
+            "close": "18:30"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -124273,7 +124374,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
         "id": 7,
@@ -124977,7 +125078,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
         "id": 7,
@@ -125132,11 +125233,38 @@
         }
       },
       "openhours": {
-        "fri": [],
+        "fri": [
+          {
+            "open": "08:00",
+            "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "mon": [],
-        "sat": [],
+        "sat": [
+          {
+            "open": "08:00",
+            "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "sun": [],
-        "thu": [],
+        "thu": [
+          {
+            "open": "08:00",
+            "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "tue": [
           {
             "open": "08:00",
@@ -125147,7 +125275,16 @@
             "close": "18:00"
           }
         ],
-        "wed": []
+        "wed": [
+          {
+            "open": "08:00",
+            "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ]
       },
       "partyService": false,
       "features": [
@@ -125558,7 +125695,7 @@
         "fri": [
           {
             "open": "07:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "mon": [
@@ -125570,14 +125707,14 @@
         "sat": [
           {
             "open": "07:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "sun": [],
         "thu": [
           {
             "open": "07:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ],
         "tue": [
@@ -125589,7 +125726,7 @@
         "wed": [
           {
             "open": "07:00",
-            "close": "13:00"
+            "close": "18:00"
           }
         ]
       },
@@ -134265,6 +134402,10 @@
           {
             "open": "07:30",
             "close": "12:00"
+          },
+          {
+            "open": "14:00",
+            "close": "17:00"
           }
         ],
         "sun": [],
@@ -140916,7 +141057,7 @@
       "type": 1,
       "shopTypeName": "SPAR Markt",
       "contact": "",
-      "phonenumber": "0316/263324",
+      "phonenumber": "0664/85 19 115",
       "faxnumber": "",
       "email": "",
       "location": {
@@ -143606,7 +143747,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -164279,43 +164420,43 @@
         "fri": [
           {
             "open": "08:00",
-            "close": "17:00"
+            "close": "22:00"
           }
         ],
         "mon": [
           {
             "open": "08:00",
-            "close": "17:00"
+            "close": "22:00"
           }
         ],
         "sat": [
           {
-            "open": "08:00",
-            "close": "17:00"
+            "open": "07:00",
+            "close": "21:00"
           }
         ],
         "sun": [
           {
-            "open": "08:00",
-            "close": "17:00"
+            "open": "07:00",
+            "close": "21:00"
           }
         ],
         "thu": [
           {
             "open": "08:00",
-            "close": "17:00"
+            "close": "22:00"
           }
         ],
         "tue": [
           {
             "open": "08:00",
-            "close": "17:00"
+            "close": "22:00"
           }
         ],
         "wed": [
           {
             "open": "08:00",
-            "close": "17:00"
+            "close": "22:00"
           }
         ]
       },
@@ -165532,7 +165673,7 @@
       "contact": "Frau Kottek",
       "phonenumber": "0316/586692",
       "faxnumber": "",
-      "email": "7043@netz.eniaustria.at",
+      "email": "",
       "location": {
         "address": "Alte Poststraße 87",
         "post": "8020",
@@ -165645,7 +165786,7 @@
       "contact": "Frau Kottek",
       "phonenumber": "0316/683425",
       "faxnumber": "",
-      "email": "7020@netz.eniaustria.at",
+      "email": "",
       "location": {
         "address": "Weinzöttlstraße 2",
         "post": "8045",
@@ -167088,8 +167229,36 @@
       "partyService": false,
       "features": [
         {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
           "icon": "cashMachine",
           "name": "Bankomat/ATM"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
         }
       ],
       "pwIsSelectable": true,
@@ -169328,8 +169497,36 @@
           "name": "Parkplatz"
         },
         {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "cashMachine",
+          "name": "Bankomat/ATM"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
           "icon": "cigaretteMachine",
           "name": "Zigarettenautomat (außen)"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "chilledBeveragesBulkUnits",
+          "name": "Gekühlte Getränke"
         },
         {
           "icon": "deliveryserviceFood",
@@ -169338,6 +169535,26 @@
         {
           "icon": "sushi",
           "name": "Sushi"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "atmCashDesk",
+          "name": "EC"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
         }
       ],
       "pwIsSelectable": true,
@@ -179300,8 +179517,40 @@
       "partyService": false,
       "features": [
         {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "chilledBeveragesBulkUnits",
+          "name": "Gekühlte Getränke"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
           "icon": "lottery",
           "name": "Lotto/Toto"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
         },
         {
           "icon": "tobaccos",
@@ -179401,7 +179650,7 @@
       "name": "SPAR express Wolfsberg",
       "type": 15,
       "shopTypeName": "SPAR Express",
-      "contact": "",
+      "contact": "Herr Thelian",
       "phonenumber": "0435230846",
       "faxnumber": "",
       "email": "",
@@ -179459,11 +179708,138 @@
         ]
       },
       "partyService": false,
-      "features": [],
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "atmCashDesk",
+          "name": "EC"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
+        }
+      ],
       "pwIsSelectable": false,
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 9,
+        "name": "Kärnten"
+      }
+    },
+    {
+      "id": 6041,
+      "bnr": "6041",
+      "name": "SPAR express Villach, Ossiacher Zeile",
+      "type": 15,
+      "shopTypeName": "SPAR Express",
+      "contact": "Frau Frey",
+      "phonenumber": "04242/41978",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Ossiacher Zeile 74",
+        "post": "9500",
+        "city": "Villach",
+        "geo": {
+          "lat": 46.617768502146895,
+          "lon": 13.860671816909838
+        }
+      },
+      "openhours": {
+        "fri": [],
+        "mon": [],
+        "sat": [],
+        "sun": [],
+        "thu": [],
+        "tue": [],
+        "wed": []
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
+        }
+      ],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": false,
       "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
