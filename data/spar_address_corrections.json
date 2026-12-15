@@ -794,5 +794,18 @@
     "address": "Wangari-Maathai-Platz 3, 1220 Wien",
     "source": "© OpenStreetMap contributors, building address point: https://www.openstreetmap.org/node/7058716141; site address confirmed by SES: https://www.ses-european.com/at-de/center/seestadt-aspern",
     "note": "Job 8230 lists number 3/1 as the workplace. The pin marks the SeeHub building address, not a specific office or entrance. Nominatim's number 3 query returned the Soccerbase pitch."
+  },
+  "162596": {
+    "latitude": 48.225282,
+    "longitude": 14.028187,
+    "address": "Feldstraße 26, 4611 Buchkirchen",
+    "source": "SPAR Austria shop catalogue, shop 3135: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops; store map: https://www.spar.at/standorte/spar-buchkirchen-4611-feldstrasse-26",
+    "note": "Job 8425 names SPAR Bauer and gives Feldstraße 26 in its contact section. The store directory confirms number 26, which Nominatim could not resolve to a specific site; the Ort field gives number 21, which maps to a fitness centre."
+  },
+  "160953": {
+    "latitude": 48.102145,
+    "longitude": 15.604607,
+    "source": "SPAR Austria shop catalogue, shop 4587: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops; store map: https://www.spar.at/standorte/spar-wilhelmsburg-3150-flesch-platz-2",
+    "note": "The Nominatim result at Flesch-Platz 2 is the Hager bakery. SPAR's store page and catalogue identify the supermarket pin."
   }
 }

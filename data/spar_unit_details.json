@@ -4063,5 +4063,25 @@
     "address": "Kreuzbrunn 18, 3001 Mauerbach, Österreich",
     "name": "ES1-04-985 ES Mauerbach",
     "orgType": "SPAR"
+  },
+  "160998": {
+    "address": "Hauptplatz 19, 8700 Leoben, Österreich",
+    "name": "ES2-05-369 Leoben City",
+    "orgType": "SPAR"
+  },
+  "162596": {
+    "address": "Feldstraße 21, 4611 Buchkirchen, Österreich",
+    "name": "SYS03-0135 Bauer Gerald",
+    "orgType": "SPAR"
+  },
+  "156012": {
+    "address": "Schallerbacher Straße 7, 4702 Wallern an der Trattnach, Österreich",
+    "name": "SYS03-0287 Jungwirth",
+    "orgType": "SPAR"
+  },
+  "160953": {
+    "address": "Flesch-Platz 2, 3150 Wilhelmsburg, Österreich",
+    "name": "SM3-04-587 Wilhelmsburg",
+    "orgType": "SPAR"
   }
 }
