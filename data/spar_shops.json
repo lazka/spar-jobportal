@@ -30744,7 +30744,7 @@
         ],
         "sat": [
           {
-            "open": "06:45",
+            "open": "07:15",
             "close": "18:00"
           }
         ],
@@ -55264,8 +55264,12 @@
         ],
         "mon": [
           {
-            "open": "07:30",
+            "open": "07:15",
             "close": "12:00"
+          },
+          {
+            "open": "14:00",
+            "close": "18:30"
           }
         ],
         "sat": [
@@ -92323,8 +92327,8 @@
         "post": "5020",
         "city": "Salzburg",
         "geo": {
-          "lat": 0,
-          "lon": 0
+          "lat": 13.0609639,
+          "lon": 47.8071049
         }
       },
       "openhours": {
@@ -98691,7 +98695,7 @@
       "name": "SPAR Supermarkt  Neumarkt am Wallersee",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Frau Ivkovic",
+      "contact": "Frau Rillinger",
       "phonenumber": "06216/5122",
       "faxnumber": "",
       "email": "",
@@ -106188,27 +106192,19 @@
         "fri": [
           {
             "open": "07:00",
-            "close": "12:15"
-          },
-          {
-            "open": "14:45",
-            "close": "18:00"
+            "close": "18:30"
           }
         ],
         "mon": [
           {
             "open": "07:00",
-            "close": "12:15"
-          },
-          {
-            "open": "14:45",
-            "close": "18:00"
+            "close": "18:30"
           }
         ],
         "sat": [
           {
             "open": "07:00",
-            "close": "12:15"
+            "close": "18:30"
           }
         ],
         "sun": [
@@ -106224,31 +106220,19 @@
         "thu": [
           {
             "open": "07:00",
-            "close": "12:15"
-          },
-          {
-            "open": "14:45",
-            "close": "18:00"
+            "close": "18:30"
           }
         ],
         "tue": [
           {
             "open": "07:00",
-            "close": "12:15"
-          },
-          {
-            "open": "14:45",
-            "close": "18:00"
+            "close": "18:30"
           }
         ],
         "wed": [
           {
             "open": "07:00",
-            "close": "12:15"
-          },
-          {
-            "open": "14:45",
-            "close": "18:00"
+            "close": "18:30"
           }
         ]
       },
@@ -109393,110 +109377,6 @@
       }
     },
     {
-      "id": 6454,
-      "bnr": "6454",
-      "name": "SPAR Ganner Thal Assling",
-      "type": 1,
-      "shopTypeName": "SPAR Markt",
-      "contact": "Ganner Sonja",
-      "phonenumber": "04855/8242",
-      "faxnumber": "-",
-      "email": "eh60454@sparmarkt.at",
-      "location": {
-        "address": "Unterassling 32",
-        "post": "9911",
-        "city": "Assling",
-        "geo": {
-          "lat": 46.78662912,
-          "lon": 12.64029987
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          },
-          {
-            "open": "15:00",
-            "close": "18:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          },
-          {
-            "open": "15:00",
-            "close": "18:00"
-          }
-        ],
-        "sat": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          }
-        ],
-        "sun": [],
-        "thu": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          }
-        ],
-        "tue": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          }
-        ],
-        "wed": [
-          {
-            "open": "07:30",
-            "close": "12:00"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "coffeeToGo",
-          "name": "Coffee to go"
-        },
-        {
-          "icon": "lottery",
-          "name": "Lotto/Toto"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
-        }
-      ],
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": true,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 6,
-        "name": "Tirol"
-      }
-    },
-    {
       "id": 6461,
       "bnr": "6461",
       "name": "SPAR Wieser Innervillgraten",
@@ -111481,20 +111361,20 @@
       "openhours": {
         "fri": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "07:15",
+            "close": "19:30"
           }
         ],
         "mon": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "07:15",
+            "close": "19:30"
           }
         ],
         "sat": [
           {
-            "open": "06:50",
-            "close": "18:00"
+            "open": "07:15",
+            "close": "19:30"
           }
         ],
         "sun": [
@@ -111505,20 +111385,20 @@
         ],
         "thu": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "07:15",
+            "close": "19:30"
           }
         ],
         "tue": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "07:15",
+            "close": "19:30"
           }
         ],
         "wed": [
           {
-            "open": "06:50",
-            "close": "19:00"
+            "open": "07:15",
+            "close": "19:30"
           }
         ]
       },
@@ -123572,10 +123452,6 @@
           {
             "open": "08:00",
             "close": "12:00"
-          },
-          {
-            "open": "14:00",
-            "close": "18:00"
           }
         ],
         "tue": [
@@ -124431,7 +124307,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -125135,7 +125016,12 @@
             "close": "18:00"
           }
         ],
-        "sun": [],
+        "sun": [
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "thu": [
           {
             "open": "07:30",
@@ -165651,6 +165537,64 @@
         {
           "icon": "tobaccos",
           "name": "Tabakverkauf"
+        }
+      ],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 8,
+        "name": "Steiermark"
+      }
+    },
+    {
+      "id": 5515,
+      "bnr": "5515",
+      "name": "DESPAR express ENI Graz",
+      "type": 40,
+      "shopTypeName": "SE-TM DESPAR Express",
+      "contact": "Frau Pongritz",
+      "phonenumber": "0316683425",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Weinzöttlstraße 2",
+        "post": "8045",
+        "city": "Graz",
+        "geo": {
+          "lat": 47.09877,
+          "lon": 15.41805
+        }
+      },
+      "openhours": {
+        "fri": [],
+        "mon": [],
+        "sat": [],
+        "sun": [],
+        "thu": [],
+        "tue": [],
+        "wed": []
+      },
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
         }
       ],
       "pwIsSelectable": false,

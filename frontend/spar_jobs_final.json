@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T13:11:13+00:00",
+  "lastUpdated": "2026-12-15T08:47:58+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -191,6 +191,98 @@
       }
     },
     {
+      "id": 8417,
+      "title": "Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d) 38,5 Std./Wo.",
+      "state": "Oberösterreich",
+      "location": "Ried im Innkreis",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "sofortigen Eintritt",
+      "unit": {
+        "id": 152149,
+        "name": "MM 04 Maximarkt Ried",
+        "orgType": "Maximarkt",
+        "address": "Schärdinger Strasse 38, 4910 Ried/Innkreis",
+        "coordinates": [
+          48.2164904,
+          13.4834548
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8409,
+      "title": "Mitarbeiter Verkauf Feinkost (m/w/d) 30 Std./Wo - SPAR Andert, 3454 Reidling",
+      "state": "Niederösterreich",
+      "location": "3454 Reidling, Leopold Figl-Platz 8",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "sofort",
+      "unit": {
+        "id": 161029,
+        "name": "EH04-0398 Andert Margit eU",
+        "orgType": "SPAR",
+        "address": "Leopold Figl-Platz 8, 3454 Reidling",
+        "coordinates": [
+          48.3189518,
+          15.818114
+        ],
+        "relatedShop": {
+          "bnr": "4398",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-reidling-3454-getreidegasse-25"
+        }
+      }
+    },
+    {
+      "id": 8408,
+      "title": "Verkäufer Trockensortiment (m/w/d) 9 Std./Wo - Samstag - SPAR Andert, 3454 Reidling",
+      "state": "Niederösterreich",
+      "location": "3454 Reidling, Leopold Figl-Platz 8",
+      "jobField": "Verkauf",
+      "employmentType": "Geringfügig",
+      "start": "sofort",
+      "unit": {
+        "id": 161029,
+        "name": "EH04-0398 Andert Margit eU",
+        "orgType": "SPAR",
+        "address": "Leopold Figl-Platz 8, 3454 Reidling",
+        "coordinates": [
+          48.3189518,
+          15.818114
+        ],
+        "relatedShop": {
+          "bnr": "4398",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-reidling-3454-getreidegasse-25"
+        }
+      }
+    },
+    {
+      "id": 8407,
+      "title": "Verkäufer Trockensortiment (m/w/d) 30 Std./Wo - SPAR Andert, 3454 Reidling",
+      "state": "Niederösterreich",
+      "location": "3454 Reidling, Leopold Figl-Platz 8",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "sofort",
+      "unit": {
+        "id": 161029,
+        "name": "EH04-0398 Andert Margit eU",
+        "orgType": "SPAR",
+        "address": "Leopold Figl-Platz 8, 3454 Reidling",
+        "coordinates": [
+          48.3189518,
+          15.818114
+        ],
+        "relatedShop": {
+          "bnr": "4398",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-reidling-3454-getreidegasse-25"
+        }
+      }
+    },
+    {
       "id": 8306,
       "title": "Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - 7210 Mattersburg, Wiener Straße",
       "state": "Burgenland",
@@ -259,30 +351,6 @@
           "bnr": "1280",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-schruns-6780-silvrettastrasse-8"
-        }
-      }
-    },
-    {
-      "id": 8277,
-      "title": "Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1220 Wien, An den alten Schanzen",
-      "state": "Wien",
-      "location": "1220 Wien, An den alten Schanzen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "sofort",
-      "unit": {
-        "id": 161129,
-        "name": "SM2-04-211 Wien,22.B., A.d.alten Schan",
-        "orgType": "SPAR",
-        "address": "An den alten Schanzen 33, 1220 Wien",
-        "coordinates": [
-          48.2274627,
-          16.4864113
-        ],
-        "relatedShop": {
-          "bnr": "4211",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-wien-1220-an-den-alten-schanzen-33"
         }
       }
     },
@@ -8699,6 +8767,262 @@
       }
     },
     {
+      "id": 8415,
+      "title": "Restaurantleiter mit Schwerpunkt Küche (m/w/d), 40 Std./Woche, MM00",
+      "state": "Oberösterreich",
+      "location": "Raum Linz",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 152387,
+        "name": "IZ850 RGL Region OÖ/B",
+        "orgType": "Maximarkt",
+        "address": "Bäckermühlweg 61, 4030 Linz",
+        "coordinates": [
+          48.243022,
+          14.2770251
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8414,
+      "title": "Restaurantleiter mit Schwerpunkt Küche (m/w/d), 40 Std./Woche, IM00",
+      "state": "Oberösterreich",
+      "location": "Raum Linz",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 152387,
+        "name": "IZ850 RGL Region OÖ/B",
+        "orgType": "Maximarkt",
+        "address": "Bäckermühlweg 61, 4030 Linz",
+        "coordinates": [
+          48.243022,
+          14.2770251
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8392,
+      "title": "Kaffeebar Mitarbeiter (m/w/d), 30 - 40 Std./Woche, IM83G",
+      "state": "Kärnten, Tirol",
+      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159831,
+        "name": "IM83-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
+        "coordinates": [
+          46.830348,
+          12.802079
+        ],
+        "relatedShop": {
+          "bnr": "8831",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
+        }
+      }
+    },
+    {
+      "id": 8391,
+      "title": "Abwäscher (m/w/d), 30 - 40 Std./Woche, IM83G",
+      "state": "Kärnten, Tirol",
+      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159831,
+        "name": "IM83-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
+        "coordinates": [
+          46.830348,
+          12.802079
+        ],
+        "relatedShop": {
+          "bnr": "8831",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
+        }
+      }
+    },
+    {
+      "id": 8390,
+      "title": "Küchengehilfe (m/w/d), 30 - 40 Std./Woche, IM83G",
+      "state": "Kärnten, Tirol",
+      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159831,
+        "name": "IM83-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
+        "coordinates": [
+          46.830348,
+          12.802079
+        ],
+        "relatedShop": {
+          "bnr": "8831",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
+        }
+      }
+    },
+    {
+      "id": 8389,
+      "title": "Koch (m/w/d), 30 - 40 Std./Woche, IM82G",
+      "state": "Kärnten",
+      "location": "Kärntnerstraße, 34, 9500, Villach, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "Ab sofort",
+      "unit": {
+        "id": 159839,
+        "name": "IM82-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Kärntnerstraße 34, 9500 Villach",
+        "coordinates": [
+          46.595808,
+          13.8360028
+        ],
+        "relatedShop": {
+          "bnr": "8821",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-villach-9500-kaerntner-strasse-34"
+        }
+      }
+    },
+    {
+      "id": 8387,
+      "title": "Mitarbeiter Kassa (m/w/d), 38,5 Std./Woche, IM53",
+      "state": "Tirol",
+      "location": "Museumstraße, 38, 6020, Innsbruck, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 160475,
+        "name": "IM53 Innsbruck, Museumstr.",
+        "orgType": "INTERSPAR",
+        "address": "Museumstraße 38, 6020 Innsbruck",
+        "coordinates": [
+          47.2660527,
+          11.4040991
+        ],
+        "relatedShop": {
+          "bnr": "8530",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-innsbruck-6020-museumstrasse-38"
+        }
+      }
+    },
+    {
+      "id": 8385,
+      "title": "Abwäscher (m/w/d), 25 - 30 Std./Woche, IM54G",
+      "state": "Kärnten",
+      "location": "Ringmauergasse, 9, 9500, Villach, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159661,
+        "name": "IM54-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Ringmauergasse 9, 9500 Villach",
+        "coordinates": [
+          46.6146349,
+          13.8421411
+        ],
+        "relatedShop": {
+          "bnr": "8541",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-villach-9500-ringmauergasse-9"
+        }
+      }
+    },
+    {
+      "id": 8411,
+      "title": "Mitarbeiter Market Kitchen (m/w/d), 30 Std./Woche, IM20",
+      "state": "Wien",
+      "location": "Schottengasse, 6-8, 1010, Wien, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154399,
+        "name": "IM20 Wien, Schottengasse",
+        "orgType": "INTERSPAR",
+        "address": "Schottengasse 6-8, 1010 Wien",
+        "coordinates": [
+          48.2136306,
+          16.3631362
+        ],
+        "relatedShop": {
+          "bnr": "8200",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-hypermarkt-wien-1010-schottengasse-6-8"
+        }
+      }
+    },
+    {
+      "id": 8410,
+      "title": "Mitarbeiter Lebensmittel / Trockensortiment (m/w/d), 30 Std./Woche, IM20",
+      "state": "Wien",
+      "location": "Schottengasse, 6-8, 1010, Wien, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154399,
+        "name": "IM20 Wien, Schottengasse",
+        "orgType": "INTERSPAR",
+        "address": "Schottengasse 6-8, 1010 Wien",
+        "coordinates": [
+          48.2136306,
+          16.3631362
+        ],
+        "relatedShop": {
+          "bnr": "8200",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-hypermarkt-wien-1010-schottengasse-6-8"
+        }
+      }
+    },
+    {
+      "id": 8405,
+      "title": "Mitarbeiter Kassa (m/w/d) 30 Std./Wo - SPAR Andert, 3454 Reidling",
+      "state": "Niederösterreich",
+      "location": "3454 Reidling, Leopold Figl-Platz, 8,",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161029,
+        "name": "EH04-0398 Andert Margit eU",
+        "orgType": "SPAR",
+        "address": "Leopold Figl-Platz 8, 3454 Reidling",
+        "coordinates": [
+          48.3189518,
+          15.818114
+        ],
+        "relatedShop": {
+          "bnr": "4398",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-reidling-3454-getreidegasse-25"
+        }
+      }
+    },
+    {
       "id": 8386,
       "title": "Küchengehilfe für unser maxi.restaurant (m/w/d), 30 Std./Woche, MM04G",
       "state": "Oberösterreich",
@@ -9072,6 +9396,26 @@
         "coordinates": [
           48.2164904,
           13.4834548
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8279,
+      "title": "Projektmanager (m/w/d) - Finance",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 156493,
+        "name": "HZ605PP Projekte & Prozesse",
+        "orgType": "SPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
         ],
         "relatedShop": null
       }
@@ -10729,7 +11073,7 @@
     },
     {
       "id": 8213,
-      "title": "Projekt Manager für Projekte mit Business- & IT-Beteiligung (m/w/d)",
+      "title": "Projektmanager für Projekte mit Business- & IT-Beteiligung (m/w/d)",
       "state": "Salzburg",
       "location": "5015 Salzburg",
       "jobField": "Verwaltung / Organisation / Management",
@@ -14162,30 +14506,6 @@
       }
     },
     {
-      "id": 8023,
-      "title": "Kaffeebar Mitarbeiter (m/w/d), 20 Std./Woche, IM49G",
-      "state": "Vorarlberg",
-      "location": "Heldendankstraße, 22, 6900, Bregenz, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159617,
-        "name": "IM49-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Heldendankstraße 22, 6900 Bregenz",
-        "coordinates": [
-          47.498254,
-          9.7285593
-        ],
-        "relatedShop": {
-          "bnr": "8491",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-bregenz-6900-heldendankstrasse-22"
-        }
-      }
-    },
-    {
       "id": 8018,
       "title": "Leitung Bistro SPAR-Hauptzentrale (m/w/d), 40 Std./Woche, IM50G",
       "state": "Salzburg",
@@ -15572,30 +15892,6 @@
           "bnr": "3540",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-gramastetten-4040-noebauerstrasse-2"
-        }
-      }
-    },
-    {
-      "id": 7901,
-      "title": "Grillkoch / Buffetausgabe (m/w/d), Vollzeit, IM80G",
-      "state": "Steiermark",
-      "location": "Ostbahnstrasse, 3, 8041, Graz-Liebenau, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159877,
-        "name": "IM80-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Ostbahnstrasse 3, 8041 Graz-Liebenau",
-        "coordinates": [
-          47.0405648,
-          15.4648021
-        ],
-        "relatedShop": {
-          "bnr": "8801",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-graz-liebenau-8041-ostbahnstrasse-3"
         }
       }
     },
@@ -17403,30 +17699,6 @@
       }
     },
     {
-      "id": 7686,
-      "title": "Mitarbeiter Kassa (m/w/d) 15-38,5 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "SPAR-Supermarkt 4209 Engerwitzdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153945,
-        "name": "ES1-03-487 Engerwitzdorf",
-        "orgType": "SPAR",
-        "address": "Linzerberg 19, 4209 Engerwitzdorf",
-        "coordinates": [
-          48.35021157352043,
-          14.410870169394958
-        ],
-        "relatedShop": {
-          "bnr": "3487",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-engerwitzdorf-4209-linzerberg-19"
-        }
-      }
-    },
-    {
       "id": 7625,
       "title": "Mitarbeiter Kassa (m/w/d) 15-30 Std./Wo",
       "state": "Oberösterreich",
@@ -18843,30 +19115,6 @@
           "bnr": "8200",
           "shopType": "INTERSPAR",
           "pageUrl": "https://www.spar.at/standorte/interspar-hypermarkt-wien-1010-schottengasse-6-8"
-        }
-      }
-    },
-    {
-      "id": 7289,
-      "title": "Koch (m/w/d), 40 Std./Woche, IM80G",
-      "state": "Steiermark",
-      "location": "Ostbahnstraße, 3, 8041, Graz-Liebenau, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159877,
-        "name": "IM80-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Ostbahnstrasse 3, 8041 Graz-Liebenau",
-        "coordinates": [
-          47.0405648,
-          15.4648021
-        ],
-        "relatedShop": {
-          "bnr": "8801",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-graz-liebenau-8041-ostbahnstrasse-3"
         }
       }
     },
@@ -22575,102 +22823,6 @@
         ],
         "type": "SPAR Hauptzentrale Salzburg",
         "relatedShop": null
-      }
-    },
-    {
-      "id": 5915,
-      "title": "Kaffeebar Mitarbeiter (m/w/d), 20 - 40 Std./Woche, IM83G",
-      "state": "Kärnten, Tirol",
-      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159831,
-        "name": "IM83-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
-        "coordinates": [
-          46.830348,
-          12.802079
-        ],
-        "relatedShop": {
-          "bnr": "8831",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
-        }
-      }
-    },
-    {
-      "id": 5914,
-      "title": "Abwäscher (m/w/d), 20 - 40 Std./Woche, IM83G",
-      "state": "Kärnten, Tirol",
-      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159831,
-        "name": "IM83-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
-        "coordinates": [
-          46.830348,
-          12.802079
-        ],
-        "relatedShop": {
-          "bnr": "8831",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
-        }
-      }
-    },
-    {
-      "id": 5913,
-      "title": "Küchengehilfe (m/w/d), 20 - 40 Std./Woche, IM83G",
-      "state": "Kärnten, Tirol",
-      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159831,
-        "name": "IM83-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
-        "coordinates": [
-          46.830348,
-          12.802079
-        ],
-        "relatedShop": {
-          "bnr": "8831",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
-        }
-      }
-    },
-    {
-      "id": 5912,
-      "title": "Koch (m/w/d), 20 - 40 Std./Woche, IM83G",
-      "state": "Kärnten, Tirol",
-      "location": "Großglocknerstraße, 1, 9990, Nußdorf/Debant, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159831,
-        "name": "IM83-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Großglocknerstraße 1, 9990 Nußdorf/Debant",
-        "coordinates": [
-          46.830348,
-          12.802079
-        ],
-        "relatedShop": {
-          "bnr": "8831",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-lienz-debant-9900-grossglocknerstrasse-1"
-        }
       }
     },
     {
@@ -29957,6 +30109,54 @@
           "bnr": "2454",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-elixhausen-5161-gewerbepark-10"
+        }
+      }
+    },
+    {
+      "id": 8406,
+      "title": "Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo - 2604 Theresienfeld, Grazer Straße",
+      "state": "Niederösterreich",
+      "location": "Grazer Straße 26, 2604 Theresienfeld",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "02.01.2027",
+      "unit": {
+        "id": 150225,
+        "name": "ES2-04-699 Theresienfeld",
+        "orgType": "SPAR",
+        "address": "Grazer Straße 26, 2604 Theresienfeld",
+        "coordinates": [
+          47.8547453,
+          16.246565
+        ],
+        "relatedShop": {
+          "bnr": "4699",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-theresienfeld-2604-grazer-strasse-26"
+        }
+      }
+    },
+    {
+      "id": 8404,
+      "title": "Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo - 2604 Theresienfeld, Grazer Straße",
+      "state": "Niederösterreich",
+      "location": "Grazer Straße 26, 2604 Theresienfeld",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "02.01.2027",
+      "unit": {
+        "id": 150225,
+        "name": "ES2-04-699 Theresienfeld",
+        "orgType": "SPAR",
+        "address": "Grazer Straße 26, 2604 Theresienfeld",
+        "coordinates": [
+          47.8547453,
+          16.246565
+        ],
+        "relatedShop": {
+          "bnr": "4699",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-theresienfeld-2604-grazer-strasse-26"
         }
       }
     },
@@ -37329,7 +37529,7 @@
     },
     {
       "id": 8147,
-      "title": "Projekt Manager Handelsmarketing (m/w/d)",
+      "title": "Projektmanager Handelsmarketing (m/w/d)",
       "state": "Salzburg",
       "location": "Salzburg",
       "jobField": "Verwaltung / Organisation / Management",
@@ -37410,6 +37610,30 @@
       }
     },
     {
+      "id": 8400,
+      "title": "Verkäufer Feinkost (m/w/d) 18 bis 30 Std./Wo - 3001 Mauerbach, Kreuzbrunn",
+      "state": "Niederösterreich",
+      "location": "Kreuzbrunn 18, 3001 Mauerbach",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.01.27",
+      "unit": {
+        "id": 150415,
+        "name": "ES1-04-985 ES Mauerbach",
+        "orgType": "SPAR",
+        "address": "Kreuzbrunn 18, 3001 Mauerbach",
+        "coordinates": [
+          48.2382877,
+          16.1809244
+        ],
+        "relatedShop": {
+          "bnr": "4985",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-mauerbach-3001-kreuzbrunn-18"
+        }
+      }
+    },
+    {
       "id": 8364,
       "title": "Verkäufer Feinkost (m/w/d) 18 bis 20 Std./Wo - 3002 Purkersdorf, Herrengasse",
       "state": "Niederösterreich",
@@ -37478,6 +37702,54 @@
           "bnr": "4683",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-melk-3390-loewenpark-1-top-15"
+        }
+      }
+    },
+    {
+      "id": 8358,
+      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo in Nenzing",
+      "state": "Vorarlberg",
+      "location": "Nenzing",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "01.01.2027",
+      "unit": {
+        "id": 150722,
+        "name": "SM3-01-274 Nenzing, Bundestraße",
+        "orgType": "SPAR",
+        "address": "Bundesstraße 90, 6710 Nenzing",
+        "coordinates": [
+          47.1876502,
+          9.7096147
+        ],
+        "relatedShop": {
+          "bnr": "1274",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-nenzing-6710-bundesstrasse-90"
+        }
+      }
+    },
+    {
+      "id": 8356,
+      "title": "Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo in Nenzing",
+      "state": "Vorarlberg",
+      "location": "Nenzing",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "01.01.2027",
+      "unit": {
+        "id": 150722,
+        "name": "SM3-01-274 Nenzing, Bundestraße",
+        "orgType": "SPAR",
+        "address": "Bundesstraße 90, 6710 Nenzing",
+        "coordinates": [
+          47.1876502,
+          9.7096147
+        ],
+        "relatedShop": {
+          "bnr": "1274",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-nenzing-6710-bundesstrasse-90"
         }
       }
     },

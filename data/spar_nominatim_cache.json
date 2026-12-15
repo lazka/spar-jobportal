@@ -20138,5 +20138,33 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "kreuzbrunn 18, 3001 mauerbach, österreich": {
+    "status": "matched",
+    "query": "Kreuzbrunn 18, 3001 Mauerbach, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-15T08:47:58.330674+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2382877,
+    "longitude": 16.1809244,
+    "displayName": "Eurospar, 18, Kreuzbrunn, Katastralgemeinde Mauerbach, Untermauerbach, Mauerbach, Bezirk St. Pölten, Niederösterreich, 3001, Österreich",
+    "osmType": "way",
+    "osmId": 83896160,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Eurospar",
+      "house_number": "18",
+      "hamlet": "Kreuzbrunn",
+      "suburb": "Katastralgemeinde Mauerbach",
+      "village": "Untermauerbach",
+      "county": "Bezirk St. Pölten",
+      "state": "Niederösterreich",
+      "ISO3166-2-lvl4": "AT-3",
+      "postcode": "3001",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }

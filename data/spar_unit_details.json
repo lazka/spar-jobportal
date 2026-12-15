@@ -4048,5 +4048,20 @@
     "address": "Wangari-Maathai-Platz 3/1, 1220 Wien, Österreich",
     "name": "Aspern Office",
     "orgType": "SES / Shopping Center"
+  },
+  "152387": {
+    "address": "Bäckermühlweg 61, 4030 Linz, Österreich",
+    "name": "IZ850 RGL Region OÖ/B",
+    "orgType": "Maximarkt"
+  },
+  "156493": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "HZ605PP Projekte & Prozesse",
+    "orgType": "SPAR"
+  },
+  "150415": {
+    "address": "Kreuzbrunn 18, 3001 Mauerbach, Österreich",
+    "name": "ES1-04-985 ES Mauerbach",
+    "orgType": "SPAR"
   }
 }
