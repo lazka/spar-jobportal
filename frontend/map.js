@@ -68,8 +68,7 @@ export function createMap(container, onSelectSite) {
     attribution: attributionHtml(),
     maxZoom: 19
   };
-  // HiDPI images are 512px on the same grid as the standard 256px tiles.
-  const street = L.tileLayer('https://mapsneu.wien.gv.at/basemap/bmaphidpi/normal/google3857/{z}/{y}/{x}.jpeg', {
+  const street = L.tileLayer('https://mapsneu.wien.gv.at/basemap/bmapgrau/normal/google3857/{z}/{y}/{x}.png', {
     ...tileOptions, className: 'street-map-tiles',
   }).addTo(map);
   const aerial = L.tileLayer('https://mapsneu.wien.gv.at/basemap/bmaporthofoto30cm/normal/google3857/{z}/{y}/{x}.jpeg', tileOptions);
