@@ -4083,5 +4083,20 @@
     "address": "Flesch-Platz 2, 3150 Wilhelmsburg, Österreich",
     "name": "SM3-04-587 Wilhelmsburg",
     "orgType": "SPAR"
+  },
+  "161114": {
+    "address": "Biberhaufenweg 117, 1220 Wien, Österreich",
+    "name": "SM2-04-180 Wien, 22.Bez, Biberhaufenw.",
+    "orgType": "SPAR"
+  },
+  "162362": {
+    "address": "Dr. Richard Hartmann Straße 15, 5082 Grödig, Österreich",
+    "name": "ZN 2-464 KA",
+    "orgType": "SPAR"
+  },
+  "153296": {
+    "address": "Lagergasse 30, 3100 St. Pölten, Österreich",
+    "name": "ZN04-730 Frischware",
+    "orgType": "SPAR"
   }
 }

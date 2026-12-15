@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T11:37:44+00:00",
+  "lastUpdated": "2026-12-15T20:24:01+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -641,30 +641,6 @@
           "bnr": "1291",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-hohenems-6845-lustenauerstrasse-107a"
-        }
-      }
-    },
-    {
-      "id": 7555,
-      "title": "Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am Wagram, Kremser Str.",
-      "state": "Niederösterreich",
-      "location": "Kremser Str. 5, 3470 Kirchberg am Wagram",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "sofort",
-      "unit": {
-        "id": 150596,
-        "name": "SM3-04-7518 SPAR AG SM 51 Kirchberg a.W.",
-        "orgType": "SPAR",
-        "address": "Kremser Str. 5, 3470 Kirchberg am Wagram",
-        "coordinates": [
-          48.4307614,
-          15.9009947
-        ],
-        "relatedShop": {
-          "bnr": "7518",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-kirchberg-am-wagram-3470-kremser-strasse-5"
         }
       }
     },
@@ -8791,6 +8767,54 @@
       }
     },
     {
+      "id": 8428,
+      "title": "Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo - 1220 Wien, Biberhaufenweg",
+      "state": "Wien",
+      "location": "Biberhaufenweg 117, 1220 Wien",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161114,
+        "name": "SM2-04-180 Wien, 22.Bez, Biberhaufenw.",
+        "orgType": "SPAR",
+        "address": "Biberhaufenweg 117, 1220 Wien",
+        "coordinates": [
+          48.2018286,
+          16.4736714
+        ],
+        "relatedShop": {
+          "bnr": "4180",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-wien-1220-biberhaufenweg-117"
+        }
+      }
+    },
+    {
+      "id": 8427,
+      "title": "Abteilungsleitung Obst und Gemüse (m/w/d) 38,5 Std./Wo - 1220 Wien, Biberhaufenweg",
+      "state": "Wien",
+      "location": "Biberhaufenweg 117, 1220 Wien",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161114,
+        "name": "SM2-04-180 Wien, 22.Bez, Biberhaufenw.",
+        "orgType": "SPAR",
+        "address": "Biberhaufenweg 117, 1220 Wien",
+        "coordinates": [
+          48.2018286,
+          16.4736714
+        ],
+        "relatedShop": {
+          "bnr": "4180",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-wien-1220-biberhaufenweg-117"
+        }
+      }
+    },
+    {
       "id": 8425,
       "title": "Reinigungskraft (m/w/d) 10 Std./Wo, Mo-Fr 16-18 Uhr - SPAR Bauer Buchkirchen",
       "state": "Oberösterreich",
@@ -8949,6 +8973,26 @@
       }
     },
     {
+      "id": 8413,
+      "title": "SPAR Kaufmann/-frau in Au im Bregenzerwald",
+      "state": "Vorarlberg",
+      "location": "Au",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150986,
+        "name": "ZN01-810 Vertrieb",
+        "orgType": "SPAR",
+        "address": "Walserstraße 74/1, 6991 Riezerln",
+        "coordinates": [
+          47.3557971,
+          10.1834557
+        ],
+        "relatedShop": null
+      }
+    },
+    {
       "id": 8392,
       "title": "Kaffeebar Mitarbeiter (m/w/d), 30 - 40 Std./Woche, IM83G",
       "state": "Kärnten, Tirol",
@@ -9089,6 +9133,30 @@
           "bnr": "8541",
           "shopType": "Restaurant",
           "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-villach-9500-ringmauergasse-9"
+        }
+      }
+    },
+    {
+      "id": 8298,
+      "title": "Mitarbeiter Kassa (m/w/d) 30 Std./Wo",
+      "state": "Salzburg",
+      "location": "5082 Grödig",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 162362,
+        "name": "ZN 2-464 KA",
+        "orgType": "SPAR",
+        "address": "Dr. Richard Hartmann Straße 15, 5082 Grödig",
+        "coordinates": [
+          47.7389855,
+          13.0394208
+        ],
+        "relatedShop": {
+          "bnr": "2464",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-groedig-5082-dr-richard-hartmann-strasse-15a"
         }
       }
     },
@@ -11651,7 +11719,7 @@
       "id": 8215,
       "title": "Marktleitung (m/w/d)",
       "state": "Oberösterreich",
-      "location": "Haid",
+      "location": "4053 Haid",
       "jobField": "Verwaltung / Organisation / Management",
       "employmentType": "Vollzeit",
       "start": "ab sofort",
@@ -12746,7 +12814,7 @@
     },
     {
       "id": 8133,
-      "title": "Bäcker im Verkauf (m/w/d), Vollzeit, IM52",
+      "title": "Bäcker im Verkauf (m/w/d), 38,5 Std./Woche, IM52",
       "state": "Niederösterreich",
       "location": "Wienerstraße, 91, 3500, Krems, Österreich",
       "jobField": "Verkauf",
@@ -17937,27 +18005,6 @@
       }
     },
     {
-      "id": 7697,
-      "title": "Assistenz Sortimentsmanagement (m/w/d) - Molkereiprodukte VZ od. TZ ab 20h/Wo.",
-      "state": "Salzburg",
-      "location": "Salzburg",
-      "jobField": "Verwaltung / Organisation / Management",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 160806,
-        "name": "HZ735 Mopro, Fette, H-Produkte",
-        "orgType": "SPAR",
-        "address": "Europastraße 3, 5015 Salzburg",
-        "coordinates": [
-          47.8163963,
-          13.0049083
-        ],
-        "type": "SPAR Hauptzentrale Salzburg",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 7579,
       "title": "Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo - SPAR Aicher, Elsbethen",
       "state": "Salzburg",
@@ -21781,6 +21828,26 @@
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-wundschuh-8142-hauptstrasse-4"
         }
+      }
+    },
+    {
+      "id": 8426,
+      "title": "Mitarbeiter Einkauf Frischware 30h/Woche (m/w/d)",
+      "state": "Niederösterreich",
+      "location": "Sankt Pölten",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 153296,
+        "name": "ZN04-730 Frischware",
+        "orgType": "SPAR",
+        "address": "Lagergasse 30, 3100 St. Pölten",
+        "coordinates": [
+          48.1681437,
+          15.6169158
+        ],
+        "relatedShop": null
       }
     },
     {
@@ -29031,6 +29098,31 @@
       }
     },
     {
+      "id": 8397,
+      "title": "Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo",
+      "state": "Salzburg",
+      "location": "5741 Neukirchen",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "20.12.2026",
+      "unit": {
+        "id": 161212,
+        "name": "SM2-02-278 Neukirchen",
+        "orgType": "SPAR",
+        "address": "Nr. 315, 5741 Neukirchen",
+        "coordinates": [
+          47.2547266,
+          12.2826269
+        ],
+        "coordinateAddress": "Wildkogelbahnstraße 315, 5741 Neukirchen",
+        "relatedShop": {
+          "bnr": "2278",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-neukirchen-5741-wildkogelbahnstrasse-315"
+        }
+      }
+    },
+    {
       "id": 7265,
       "title": "Verkäufer Feinkost (m/w/d) 20 bis 38,5 Std./Wo - 3910 Zwettl, Landstraße",
       "state": "Niederösterreich",
@@ -30011,6 +30103,30 @@
           "bnr": "2454",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-elixhausen-5161-gewerbepark-10"
+        }
+      }
+    },
+    {
+      "id": 8297,
+      "title": "Verkäufer Kühlung (m/w/d) 20 Std./Wo",
+      "state": "Salzburg",
+      "location": "5082 Grödig",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "02.01.2027",
+      "unit": {
+        "id": 162384,
+        "name": "SM2-02-464 Grödig",
+        "orgType": "SPAR",
+        "address": "Dr. Richard Hartmann Straße 15, 5082 Grödig",
+        "coordinates": [
+          47.7389855,
+          13.0394208
+        ],
+        "relatedShop": {
+          "bnr": "2464",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-groedig-5082-dr-richard-hartmann-strasse-15a"
         }
       }
     },
@@ -37635,30 +37751,6 @@
           "bnr": "1274",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-nenzing-6710-bundesstrasse-90"
-        }
-      }
-    },
-    {
-      "id": 8352,
-      "title": "Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1080 Wien, Josefstädter Straße",
-      "state": "Wien",
-      "location": "1080 Wien, Josefstädter Straße 13",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "01.01.2027",
-      "unit": {
-        "id": 151158,
-        "name": "GM-04-821 Wien, 6. Bez, Josefstädter",
-        "orgType": "SPAR",
-        "address": "Josefstädter Straße 13, 1080 Wien",
-        "coordinates": [
-          48.2092408,
-          16.352552
-        ],
-        "relatedShop": {
-          "bnr": "4821",
-          "shopType": "SPAR Gourmet",
-          "pageUrl": "https://www.spar.at/standorte/spar-gourmet-wien-1080-josefstaedter-strasse-13"
         }
       }
     },

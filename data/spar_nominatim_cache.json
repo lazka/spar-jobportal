@@ -20286,5 +20286,32 @@
     "provider": "Nominatim",
     "checkedAtUtc": "2026-12-15T11:37:37.234548+00:00",
     "attribution": "© OpenStreetMap contributors"
+  },
+  "biberhaufenweg 117, 1220 wien, österreich": {
+    "status": "matched",
+    "query": "Biberhaufenweg 117, 1220 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-15T20:23:49.764512+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2018286,
+    "longitude": 16.4736714,
+    "displayName": "Spar, 117, Biberhaufenweg, Katastralgemeinde Aspern, Donaustadt, Wien, 1220, Österreich",
+    "osmType": "way",
+    "osmId": 29971564,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "117",
+      "road": "Biberhaufenweg",
+      "suburb": "Katastralgemeinde Aspern",
+      "city_district": "Donaustadt",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1220",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
