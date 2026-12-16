@@ -1,4 +1,22 @@
 {
+  "157128": {
+    "latitude": 47.054734,
+    "longitude": 15.448614,
+    "source": "SPAR store catalogue, shop 5631: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops",
+    "note": "Job 8456 lists Conrad von Hötzendorfstraße 99A, 8010 Graz. Nominatim found no match; the official Ostbahnhof store page confirms the address and catalogue pin: https://www.spar.at/standorte/spar-graz-8010-conrad-von-hoetzendorfstrasse-99a."
+  },
+  "150868": {
+    "latitude": 48.3947486,
+    "longitude": 15.468222,
+    "source": "SPAR store catalogue, shop 4375: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops",
+    "note": "Job 8433 lists Nr. 360, 3610 Weißenkirchen. Nominatim found no match; the official store page confirms the address and catalogue pin: https://www.spar.at/standorte/spar-weissenkirchen-3610-weissenkirchen-nr-360."
+  },
+  "160892": {
+    "latitude": 47.81407202,
+    "longitude": 13.04520458,
+    "source": "SPAR store catalogue, shop 2349: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops",
+    "note": "Job 8448 lists Südtiroler Platz 13, 5020 Salzburg. Nominatim matched Coffee Fellows at that address; the official EUROSPAR Forum 1 store page confirms the supermarket pin: https://www.spar.at/standorte/eurospar-salzburg-5020-suedtirolerplatz-13."
+  },
   "152331": {
     "latitude": 47.583199,
     "longitude": 12.693513,

@@ -4098,5 +4098,45 @@
     "address": "Lagergasse 30, 3100 St. Pölten, Österreich",
     "name": "ZN04-730 Frischware",
     "orgType": "SPAR"
+  },
+  "157128": {
+    "address": "Conrad von Hötzendorfstraße 99A, 8010 Graz, Österreich",
+    "name": "SM3-05-631 SPAR SM Graz, C.v.H. (Ostb.)",
+    "orgType": "SPAR"
+  },
+  "152234": {
+    "address": "Kärntnerstr. 100, 8720 Knittelfeld, Österreich",
+    "name": "ES3-05-660 Knittelfeld II",
+    "orgType": "SPAR"
+  },
+  "150868": {
+    "address": "Nr. 360, 3610 Weißenkirchen, Österreich",
+    "name": "SM2-04-375 Weißenkirchen",
+    "orgType": "SPAR"
+  },
+  "155594": {
+    "address": "Hüttelbergstraße 92, 1140 Wien, Österreich",
+    "name": "SM3-04-909 SPAR AG SM Hüttelbergstraße",
+    "orgType": "SPAR"
+  },
+  "151676": {
+    "address": "Serlesstraße 11, 6063 Neu Rum, Österreich",
+    "name": "IM42-100 Restaurant",
+    "orgType": "INTERSPAR"
+  },
+  "165491": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "IZ745 IT, Unterhalt.elektr., e-Payment",
+    "orgType": "INTERSPAR"
+  },
+  "151030": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "IZ832 eCommerce Digital Communication",
+    "orgType": "INTERSPAR"
+  },
+  "160892": {
+    "address": "Südtiroler Platz 13, 5020 Salzburg, Österreich",
+    "name": "ES1-02-349 Salzburg, Südtirolerplatz",
+    "orgType": "SPAR"
   }
 }

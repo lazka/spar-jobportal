@@ -20313,5 +20313,101 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "conrad von hötzendorfstrasse 99a, 8010 graz, österreich": {
+    "status": "not_found",
+    "query": "Conrad von Hötzendorfstraße 99A, 8010 Graz, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-16T16:19:45.542499+00:00",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "kärntnerstr. 100, 8720 knittelfeld, österreich": {
+    "status": "matched",
+    "query": "Kärntnerstr. 100, 8720 Knittelfeld, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-16T16:20:00.545567+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.210987,
+    "longitude": 14.8076839,
+    "displayName": "100, Kärntner Straße, Katastralgemeinde Knittelfeld, Knittelfeld, Bezirk Murtal, Steiermark, 8720, Österreich",
+    "osmType": "way",
+    "osmId": 158272677,
+    "category": "shop",
+    "type": "mall",
+    "address": {
+      "house_number": "100",
+      "road": "Kärntner Straße",
+      "suburb": "Katastralgemeinde Knittelfeld",
+      "town": "Knittelfeld",
+      "county": "Bezirk Murtal",
+      "state": "Steiermark",
+      "ISO3166-2-lvl4": "AT-6",
+      "postcode": "8720",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "nr. 360, 3610 weissenkirchen, österreich": {
+    "status": "not_found",
+    "query": "Nr. 360, 3610 Weißenkirchen, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-16T16:20:16.145717+00:00",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "hüttelbergstrasse 92, 1140 wien, österreich": {
+    "status": "matched",
+    "query": "Hüttelbergstraße 92, 1140 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-16T16:20:31.104378+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2168314,
+    "longitude": 16.2494361,
+    "displayName": "Spar, 92, Hüttelbergstraße, Wolfersberg, Katastralgemeinde Hütteldorf, Penzing, Wien, 1140, Österreich",
+    "osmType": "way",
+    "osmId": 1184813986,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "92",
+      "road": "Hüttelbergstraße",
+      "neighbourhood": "Wolfersberg",
+      "suburb": "Katastralgemeinde Hütteldorf",
+      "city_district": "Penzing",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1140",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "südtiroler platz 13, 5020 salzburg, österreich": {
+    "status": "matched",
+    "query": "Südtiroler Platz 13, 5020 Salzburg, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-16T16:20:48.411485+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.8143411,
+    "longitude": 13.0448957,
+    "displayName": "Coffee Fellows, 13, Südtiroler Platz, Elisabeth-Vorstadt, Salzburg, 5020, Österreich",
+    "osmType": "node",
+    "osmId": 3209371128,
+    "category": "amenity",
+    "type": "cafe",
+    "address": {
+      "amenity": "Coffee Fellows",
+      "house_number": "13",
+      "road": "Südtiroler Platz",
+      "suburb": "Elisabeth-Vorstadt",
+      "city": "Salzburg",
+      "state": "Salzburg",
+      "ISO3166-2-lvl4": "AT-5",
+      "postcode": "5020",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }

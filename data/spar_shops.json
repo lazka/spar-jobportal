@@ -18742,12 +18742,7 @@
             "close": "16:00"
           }
         ],
-        "mon": [
-          {
-            "open": "07:30",
-            "close": "19:45"
-          }
-        ],
+        "mon": [],
         "sat": [],
         "sun": [],
         "thu": [
@@ -60441,11 +60436,11 @@
     {
       "id": 3967,
       "bnr": "3967",
-      "name": "Klammer Handels GmbH",
+      "name": "SPAR Klammer",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
       "contact": "Herr Klammer",
-      "phonenumber": "06605642945",
+      "phonenumber": "07262 58637",
       "faxnumber": "",
       "email": "",
       "location": {
@@ -125129,7 +125124,16 @@
             "close": "18:00"
           }
         ],
-        "mon": [],
+        "mon": [
+          {
+            "open": "08:00",
+            "close": "11:00"
+          },
+          {
+            "open": "15:00",
+            "close": "18:00"
+          }
+        ],
         "sat": [
           {
             "open": "08:00",
@@ -162492,7 +162496,7 @@
         "mon": [
           {
             "open": "07:00",
-            "close": "18:00"
+            "close": "19:00"
           }
         ],
         "sat": [
@@ -162752,7 +162756,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": false,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -165595,119 +165599,6 @@
         {
           "icon": "coffeeToGo",
           "name": "Coffee to go"
-        }
-      ],
-      "pwIsSelectable": false,
-      "pwShowAvailabilities": true,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": false,
-      "salesChannel": 2,
-      "provinceType": {
-        "id": 8,
-        "name": "Steiermark"
-      }
-    },
-    {
-      "id": 5586,
-      "bnr": "5586",
-      "name": "DESPAR express ENI Graz",
-      "type": 40,
-      "shopTypeName": "SE-TM DESPAR Express",
-      "contact": "Frau Kottek",
-      "phonenumber": "0316/586692",
-      "faxnumber": "",
-      "email": "",
-      "location": {
-        "address": "Alte Poststraße 87",
-        "post": "8020",
-        "city": "Graz",
-        "geo": {
-          "lat": 47.07665,
-          "lon": 15.40742
-        }
-      },
-      "openhours": {
-        "fri": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ],
-        "mon": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ],
-        "sat": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ],
-        "sun": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ],
-        "thu": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ],
-        "tue": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ],
-        "wed": [
-          {
-            "open": "06:00",
-            "close": "22:00"
-          }
-        ]
-      },
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "flowers",
-          "name": "Blumen"
-        },
-        {
-          "icon": "veganProducts",
-          "name": "Vegane Produkte"
-        },
-        {
-          "icon": "coffeeToGo",
-          "name": "Coffee to go"
-        },
-        {
-          "icon": "lottery",
-          "name": "Lotto/Toto"
-        },
-        {
-          "icon": "snackaway",
-          "name": "Snackaway Bestellung (App)"
-        },
-        {
-          "icon": "tobaccos",
-          "name": "Tabakverkauf"
         }
       ],
       "pwIsSelectable": false,
@@ -179729,13 +179620,48 @@
         }
       },
       "openhours": {
-        "fri": [],
-        "mon": [],
-        "sat": [],
-        "sun": [],
-        "thu": [],
-        "tue": [],
-        "wed": []
+        "fri": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ]
       },
       "partyService": false,
       "features": [
