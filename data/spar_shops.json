@@ -12642,7 +12642,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -12719,7 +12719,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -12803,7 +12803,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -12888,7 +12888,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -12973,7 +12973,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13058,7 +13058,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13143,7 +13143,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13227,7 +13227,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13396,7 +13396,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13481,7 +13481,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13566,7 +13566,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13650,7 +13650,7 @@
         "wed": [
           {
             "open": "08:30",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13735,7 +13735,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -13820,7 +13820,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -18751,12 +18751,7 @@
             "close": "19:45"
           }
         ],
-        "tue": [
-          {
-            "open": "07:30",
-            "close": "19:45"
-          }
-        ],
+        "tue": [],
         "wed": [
           {
             "open": "07:30",
@@ -30416,7 +30411,7 @@
         "sat": [
           {
             "open": "07:00",
-            "close": "12:00"
+            "close": "16:00"
           }
         ],
         "sun": [],
@@ -41083,7 +41078,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41176,7 +41171,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41260,7 +41255,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41344,7 +41339,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41428,7 +41423,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41512,7 +41507,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41596,7 +41591,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41681,7 +41676,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41770,7 +41765,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41854,7 +41849,7 @@
         "wed": [
           {
             "open": "08:30",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -41938,7 +41933,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -42022,7 +42017,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -55236,7 +55231,7 @@
       "contact": "Frau ANDERL",
       "phonenumber": "07743/2241",
       "faxnumber": "",
-      "email": "",
+      "email": "Kaufhaus.anderl@aon.at",
       "location": {
         "address": "Nr. 5",
         "post": "5241",
@@ -55259,12 +55254,8 @@
         ],
         "mon": [
           {
-            "open": "07:15",
+            "open": "07:30",
             "close": "12:00"
-          },
-          {
-            "open": "14:00",
-            "close": "18:30"
           }
         ],
         "sat": [
@@ -55305,11 +55296,7 @@
         ],
         "wed": [
           {
-            "open": "07:30",
-            "close": "12:00"
-          },
-          {
-            "open": "14:00",
+            "open": "06:30",
             "close": "18:30"
           }
         ]
@@ -55365,7 +55352,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 3,
@@ -59596,7 +59583,7 @@
     {
       "id": 3036,
       "bnr": "3036",
-      "name": "SPAR Daniel",
+      "name": "SPAR Daniel Gutau",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
       "contact": "Herr KLAMMER",
@@ -60436,7 +60423,7 @@
     {
       "id": 3967,
       "bnr": "3967",
-      "name": "SPAR Klammer",
+      "name": "SPAR Klammer Schwertberg",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
       "contact": "Herr Klammer",
@@ -60492,7 +60479,28 @@
         ]
       },
       "partyService": false,
-      "features": [],
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "cigaretteMachine",
+          "name": "Zigarettenautomat (außen)"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        }
+      ],
       "pwIsSelectable": true,
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
@@ -67325,6 +67333,157 @@
       }
     },
     {
+      "id": 3097,
+      "bnr": "3097",
+      "name": "SPAR Hochhauser-Kerschberger Grieskirchen",
+      "type": 4,
+      "shopTypeName": "EUROSPAR",
+      "contact": "Frau Kerschberger",
+      "phonenumber": "07248/61031",
+      "faxnumber": "07248/6103120",
+      "email": "bestellung.grieskirchen@spar-hochhauser.at",
+      "location": {
+        "address": "Landl Platz 2",
+        "post": "4710",
+        "city": "Grieskirchen",
+        "geo": {
+          "lat": 48.233395,
+          "lon": 13.830953
+        }
+      },
+      "openhours": {},
+      "partyService": false,
+      "features": [
+        {
+          "icon": "parking",
+          "name": "Parkplatz"
+        },
+        {
+          "icon": "accessible",
+          "name": "Rollstuhlgerecht"
+        },
+        {
+          "icon": "cashMachine",
+          "name": "Bankomat/ATM"
+        },
+        {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "freshFish",
+          "name": "Frischfisch"
+        },
+        {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "veganProducts",
+          "name": "Vegane Produkte"
+        },
+        {
+          "icon": "deliveryserviceFood",
+          "name": "Hauszustellung"
+        },
+        {
+          "icon": "sushi",
+          "name": "Sushi"
+        },
+        {
+          "icon": "coffeeToGo",
+          "name": "Coffee to go"
+        },
+        {
+          "icon": "wifi",
+          "name": "WLAN"
+        }
+      ],
+      "temporarilyClosed": {
+        "dateFrom": "2026-04-17T22:00:00Z",
+        "dateTo": "2027-02-09T23:00:00Z",
+        "opening": [
+          {
+            "date": "2027-02-10T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "19:00"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-11T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "19:00"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-12T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "18:00"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-13T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "11:00"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-14T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "19:00"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-15T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "19:00"
+              }
+            ]
+          },
+          {
+            "date": "2027-02-16T23:00:00Z",
+            "hours": [
+              {
+                "open": "06:50",
+                "close": "19:00"
+              }
+            ]
+          }
+        ]
+      },
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 3,
+      "provinceType": {
+        "id": 3,
+        "name": "Oberösterreich"
+      }
+    },
+    {
       "id": 3105,
       "bnr": "3105",
       "name": "EUROSPAR Hessenberger Pinsdorf",
@@ -69890,7 +70049,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -69967,7 +70126,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -70056,7 +70215,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -70140,7 +70299,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -70225,7 +70384,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -70314,7 +70473,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -70399,7 +70558,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -70484,7 +70643,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -71153,7 +71312,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -71261,8 +71420,8 @@
         ],
         "wed": [
           {
-            "open": "08:00",
-            "close": "19:30"
+            "open": "07:30",
+            "close": "20:00"
           }
         ]
       },
@@ -71383,7 +71542,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -71508,7 +71667,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -71620,8 +71779,8 @@
         ],
         "wed": [
           {
-            "open": "08:00",
-            "close": "19:30"
+            "open": "07:30",
+            "close": "20:00"
           }
         ]
       },
@@ -71737,7 +71896,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -71807,8 +71966,8 @@
         ],
         "wed": [
           {
-            "open": "08:00",
-            "close": "19:00"
+            "open": "07:30",
+            "close": "20:00"
           }
         ]
       },
@@ -71900,7 +72059,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -71996,7 +72155,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -72243,7 +72402,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 3,
@@ -73003,7 +73162,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 3,
@@ -79370,157 +79529,6 @@
       }
     },
     {
-      "id": 3097,
-      "bnr": "3097",
-      "name": "SPAR Hochhauser-Kerschberger Grieskirchen",
-      "type": 2,
-      "shopTypeName": "SPAR Supermarkt",
-      "contact": "Frau Kerschberger",
-      "phonenumber": "07248/61031",
-      "faxnumber": "07248/6103120",
-      "email": "bestellung.grieskirchen@spar-hochhauser.at",
-      "location": {
-        "address": "Landl Platz 2",
-        "post": "4710",
-        "city": "Grieskirchen",
-        "geo": {
-          "lat": 48.233395,
-          "lon": 13.830953
-        }
-      },
-      "openhours": {},
-      "partyService": false,
-      "features": [
-        {
-          "icon": "parking",
-          "name": "Parkplatz"
-        },
-        {
-          "icon": "accessible",
-          "name": "Rollstuhlgerecht"
-        },
-        {
-          "icon": "cashMachine",
-          "name": "Bankomat/ATM"
-        },
-        {
-          "icon": "creditcardEC",
-          "name": "EC/Kreditkarte"
-        },
-        {
-          "icon": "freshFish",
-          "name": "Frischfisch"
-        },
-        {
-          "icon": "convenience",
-          "name": "Verzehrfertige Snacks"
-        },
-        {
-          "icon": "flowers",
-          "name": "Blumen"
-        },
-        {
-          "icon": "veganProducts",
-          "name": "Vegane Produkte"
-        },
-        {
-          "icon": "deliveryserviceFood",
-          "name": "Hauszustellung"
-        },
-        {
-          "icon": "sushi",
-          "name": "Sushi"
-        },
-        {
-          "icon": "coffeeToGo",
-          "name": "Coffee to go"
-        },
-        {
-          "icon": "wifi",
-          "name": "WLAN"
-        }
-      ],
-      "temporarilyClosed": {
-        "dateFrom": "2026-04-17T22:00:00Z",
-        "dateTo": "2027-03-02T23:00:00Z",
-        "opening": [
-          {
-            "date": "2027-03-03T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-04T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-05T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "18:00"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-06T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "11:00"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-07T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-08T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2027-03-09T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          }
-        ]
-      },
-      "pwIsSelectable": true,
-      "pwShowAvailabilities": true,
-      "pwShowPrices": true,
-      "independentMarket": true,
-      "pwPreorder": true,
-      "salesChannel": 3,
-      "provinceType": {
-        "id": 3,
-        "name": "Oberösterreich"
-      }
-    },
-    {
       "id": 3111,
       "bnr": "3111",
       "name": "SPAR Estermann Münzkirchen",
@@ -81201,7 +81209,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 3,
@@ -90243,7 +90251,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -90328,7 +90336,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -90416,7 +90424,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -96391,7 +96399,7 @@
         ],
         "wed": [
           {
-            "open": "07:15",
+            "open": "07:00",
             "close": "19:30"
           }
         ]
@@ -101509,7 +101517,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -101598,7 +101606,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -101687,7 +101695,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -101772,7 +101780,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -102205,7 +102213,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -102330,7 +102338,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -102454,8 +102462,8 @@
         ],
         "wed": [
           {
-            "open": "10:30",
-            "close": "19:00"
+            "open": "07:30",
+            "close": "20:00"
           }
         ]
       },
@@ -102555,7 +102563,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ]
       },
@@ -103693,7 +103701,7 @@
       "name": "SPAR express Leikermoser Aiglhof",
       "type": 15,
       "shopTypeName": "SPAR Express",
-      "contact": "",
+      "contact": "Herr Sadiku",
       "phonenumber": "+43 660 3528451",
       "faxnumber": "",
       "email": "",
@@ -103878,7 +103886,7 @@
       "name": "SPAR express Leikermoser Salzburg",
       "type": 15,
       "shopTypeName": "SPAR Express",
-      "contact": "Frau Müller",
+      "contact": "Herr Sadiku",
       "phonenumber": "+43 50/83001501",
       "faxnumber": "",
       "email": "team_sterneckstrasse@leikermoser.at",
@@ -103959,7 +103967,7 @@
       "name": "SPAR express Leikermoser St. Michael",
       "type": 15,
       "shopTypeName": "SPAR Express",
-      "contact": "",
+      "contact": "Herr Sadiku",
       "phonenumber": "",
       "faxnumber": "",
       "email": "",
@@ -116197,7 +116205,45 @@
           "lon": 11.884983
         }
       },
-      "openhours": {},
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:50",
+            "close": "18:00"
+          }
+        ],
+        "sun": [],
+        "thu": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:50",
+            "close": "19:00"
+          }
+        ]
+      },
       "partyService": false,
       "features": [
         {
@@ -116215,6 +116261,10 @@
         {
           "icon": "creditcardEC",
           "name": "EC/Kreditkarte"
+        },
+        {
+          "icon": "chargingStation",
+          "name": "E-Tankstelle"
         },
         {
           "icon": "convenience",
@@ -116237,66 +116287,6 @@
           "name": "EC"
         }
       ],
-      "temporarilyClosed": {
-        "dateFrom": "2026-04-14T22:00:00Z",
-        "dateTo": "2026-12-16T23:00:00Z",
-        "opening": [
-          {
-            "date": "2026-12-17T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-18T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "18:00"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-20T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-21T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-22T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          },
-          {
-            "date": "2026-12-23T23:00:00Z",
-            "hours": [
-              {
-                "open": "06:50",
-                "close": "19:00"
-              }
-            ]
-          }
-        ]
-      },
       "pwIsSelectable": true,
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
@@ -117077,7 +117067,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -117258,7 +117248,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -117347,7 +117337,7 @@
         "wed": [
           {
             "open": "07:30",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -117431,7 +117421,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -117520,7 +117510,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -117605,7 +117595,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -117694,7 +117684,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -120970,7 +120960,7 @@
       "name": "SPAR express Leikermoser Innsbruck",
       "type": 15,
       "shopTypeName": "SPAR Express",
-      "contact": "Frau Müller",
+      "contact": "Herr Sadiku",
       "phonenumber": "+43 50/8300400",
       "faxnumber": "",
       "email": "alexandra.mueller@leikermoser.at",
@@ -121659,6 +121649,82 @@
           {
             "open": "00:00",
             "close": "24:00"
+          }
+        ]
+      },
+      "partyService": false,
+      "features": [],
+      "pwIsSelectable": false,
+      "pwShowAvailabilities": true,
+      "pwShowPrices": true,
+      "independentMarket": true,
+      "pwPreorder": false,
+      "salesChannel": 2,
+      "provinceType": {
+        "id": 6,
+        "name": "Tirol"
+      }
+    },
+    {
+      "id": 2744,
+      "bnr": "2744",
+      "name": "DESPAR express ENI Kufstein",
+      "type": 40,
+      "shopTypeName": "SE-TM DESPAR Express",
+      "contact": "",
+      "phonenumber": "05272 62665",
+      "faxnumber": "",
+      "email": "",
+      "location": {
+        "address": "Salurnerstrasse 28",
+        "post": "6330",
+        "city": "Kufstein",
+        "geo": {
+          "lat": 47.576623,
+          "lon": 12.160598
+        }
+      },
+      "openhours": {
+        "fri": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "06:00",
+            "close": "22:00"
           }
         ]
       },
@@ -126087,7 +126153,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 7,
@@ -128659,7 +128725,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -128748,7 +128814,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -128833,7 +128899,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -128926,7 +128992,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -129015,7 +129081,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -129953,7 +130019,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 7,
@@ -150370,7 +150436,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -150459,7 +150525,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -150585,7 +150651,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -150670,7 +150736,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -150755,7 +150821,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -150840,7 +150906,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -150925,7 +150991,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -151010,7 +151076,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -151095,7 +151161,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -151179,7 +151245,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -153795,7 +153861,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -156620,7 +156686,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -162515,7 +162581,7 @@
         "tue": [
           {
             "open": "07:00",
-            "close": "18:00"
+            "close": "19:00"
           }
         ],
         "wed": [
@@ -174933,7 +174999,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 3,
       "provinceType": {
         "id": 9,
@@ -174994,7 +175060,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -175079,7 +175145,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -175168,7 +175234,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -175253,7 +175319,7 @@
         "wed": [
           {
             "open": "07:40",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },
@@ -175338,7 +175404,7 @@
         "wed": [
           {
             "open": "08:00",
-            "close": "20:00"
+            "close": "21:00"
           }
         ]
       },

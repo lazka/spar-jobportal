@@ -4138,5 +4138,30 @@
     "address": "Südtiroler Platz 13, 5020 Salzburg, Österreich",
     "name": "ES1-02-349 Salzburg, Südtirolerplatz",
     "orgType": "SPAR"
+  },
+  "161054": {
+    "address": "Hauptstrasse 8, 5165 Berndorf bei Salzbur, Österreich",
+    "name": "EH02-0325 Mattle Wolfgang",
+    "orgType": "SPAR"
+  },
+  "160878": {
+    "address": "Salzbergstraße 71, 6067 Absam, Österreich",
+    "name": "SM2-02-111 Absam",
+    "orgType": "SPAR"
+  },
+  "153336": {
+    "address": "SPAR-Straße 1, 4614 Marchtrenk, Österreich",
+    "name": "ZN03-610 Rechnungswesen",
+    "orgType": "SPAR"
+  },
+  "152670": {
+    "address": "Spar-Straße 1, 6300 Wörgl, Österreich",
+    "name": "ZN02-530 TS Wareneingang",
+    "orgType": "SPAR"
+  },
+  "152425": {
+    "address": "Lagergasse 30, 3100 St. Pölten, Österreich",
+    "name": "ZN04-910 Betriebsküche",
+    "orgType": "SPAR"
   }
 }

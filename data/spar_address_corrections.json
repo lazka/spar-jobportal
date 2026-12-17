@@ -1,4 +1,9 @@
 {
+  "161054": {
+    "address": "Hauptstraße 8, 5165 Berndorf bei Salzburg",
+    "source": "SPAR Mattle Berndorf store page, shop 2325: https://www.spar.at/standorte/spar-berndorf-bei-salzburg-5165-hauptstrasse-8; © OpenStreetMap contributors: https://www.openstreetmap.org/way/326495806",
+    "note": "Job 8457 names SPAR Mattle Berndorf but truncates Salzburg in the Ort field. The official store page confirms the full address. Nominatim locates the building about 2 m from SPAR's store pin."
+  },
   "157128": {
     "latitude": 47.054734,
     "longitude": 15.448614,

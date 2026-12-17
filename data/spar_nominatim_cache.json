@@ -20409,5 +20409,66 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "hauptstrasse 8, 5165 berndorf bei salzbur, österreich": {
+    "status": "not_found",
+    "query": "Hauptstrasse 8, 5165 Berndorf bei Salzbur, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-17T14:05:33.781051+00:00",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "salzbergstrasse 71, 6067 absam, österreich": {
+    "status": "matched",
+    "query": "Salzbergstraße 71, 6067 Absam, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-17T14:05:48.719253+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.3019941,
+    "longitude": 11.5164104,
+    "displayName": "Spar, 71, Salzbergstraße, Absam, Bezirk Innsbruck-Land, Tirol, 6067, Österreich",
+    "osmType": "way",
+    "osmId": 118730820,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "71",
+      "road": "Salzbergstraße",
+      "village": "Absam",
+      "county": "Bezirk Innsbruck-Land",
+      "state": "Tirol",
+      "ISO3166-2-lvl4": "AT-7",
+      "postcode": "6067",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "hauptstrasse 8, 5165 berndorf bei salzburg": {
+    "status": "matched",
+    "query": "Hauptstraße 8, 5165 Berndorf bei Salzburg",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-17T14:06:40.973651+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.9972094,
+    "longitude": 13.0615368,
+    "displayName": "8, Hauptstraße, Hinterhausen, Berndorf bei Salzburg, Bezirk Salzburg-Umgebung, Salzburg, 5165, Österreich",
+    "osmType": "way",
+    "osmId": 326495806,
+    "category": "building",
+    "type": "yes",
+    "address": {
+      "house_number": "8",
+      "road": "Hauptstraße",
+      "hamlet": "Hinterhausen",
+      "village": "Berndorf bei Salzburg",
+      "county": "Bezirk Salzburg-Umgebung",
+      "state": "Salzburg",
+      "ISO3166-2-lvl4": "AT-5",
+      "postcode": "5165",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
