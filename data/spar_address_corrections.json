@@ -1,4 +1,10 @@
 {
+  "161623": {
+    "latitude": 47.8131424,
+    "longitude": 13.0450868,
+    "source": "SPAR store catalogue, shop 2386: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops",
+    "note": "Job 8469 lists Südtiroler Platz 1, 5020 Salzburg. Nominatim matched the railway station; the official store page confirms the supermarket address and catalogue pin: https://www.spar.at/standorte/spar-salzburg-5020-suedtirolerplatz-1."
+  },
   "161054": {
     "address": "Hauptstraße 8, 5165 Berndorf bei Salzburg",
     "source": "SPAR Mattle Berndorf store page, shop 2325: https://www.spar.at/standorte/spar-berndorf-bei-salzburg-5165-hauptstrasse-8; © OpenStreetMap contributors: https://www.openstreetmap.org/way/326495806",

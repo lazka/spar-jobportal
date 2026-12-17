@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T14:06:40+00:00",
+  "lastUpdated": "2026-12-17T23:26:25+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -8723,6 +8723,30 @@
         ],
         "type": "SPAR-Zentrale Maria Saal",
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8469,
+      "title": "Mitarbeiter Security (m/w/d)",
+      "state": "Salzburg",
+      "location": "5020 Salzburg",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 161623,
+        "name": "SM1-02-386 Salzburg, Bahnhof",
+        "orgType": "SPAR",
+        "address": "Südtiroler Platz 1, 5020 Salzburg",
+        "coordinates": [
+          47.8131424,
+          13.0450868
+        ],
+        "relatedShop": {
+          "bnr": "2386",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-salzburg-5020-suedtirolerplatz-1"
+        }
       }
     },
     {
@@ -19766,27 +19790,6 @@
       }
     },
     {
-      "id": 7008,
-      "title": "Business Analyst - Lieferantenpolitik & Sortimentsstrategie (m/w/d)",
-      "state": "Salzburg",
-      "location": "Salzburg",
-      "jobField": "Verwaltung / Organisation / Management",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150495,
-        "name": "HZ273 Konz. NLK, GWSA, EK/Syst.-Proj.",
-        "orgType": "SPAR",
-        "address": "Europastraße 3, 5015 Salzburg",
-        "coordinates": [
-          47.8163963,
-          13.0049083
-        ],
-        "type": "SPAR Hauptzentrale Salzburg",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 7284,
       "title": "Mitarbeiter Verkauf Backstube (m/w/d) 25 - 38,5 Std./Wo",
       "state": "Salzburg",
@@ -29262,26 +29265,6 @@
         "coordinates": [
           47.4866959,
           12.0537503
-        ],
-        "relatedShop": null
-      }
-    },
-    {
-      "id": 2363,
-      "title": "Mitarbeiter:in Kassa",
-      "state": "Salzburg",
-      "location": "5081 Anif",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit",
-      "start": "ab Juli 2026",
-      "unit": {
-        "id": 165499,
-        "name": "MM 03 Maximarkt Anif",
-        "orgType": "Maximarkt",
-        "address": "Waldbadstrasse 2, 5081 Anif",
-        "coordinates": [
-          47.7366873,
-          13.0680198
         ],
         "relatedShop": null
       }

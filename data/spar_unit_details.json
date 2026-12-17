@@ -4163,5 +4163,10 @@
     "address": "Lagergasse 30, 3100 St. Pölten, Österreich",
     "name": "ZN04-910 Betriebsküche",
     "orgType": "SPAR"
+  },
+  "161623": {
+    "address": "Südtiroler Platz 1, 5020 Salzburg, Österreich",
+    "name": "SM1-02-386 Salzburg, Bahnhof",
+    "orgType": "SPAR"
   }
 }

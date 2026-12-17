@@ -20470,5 +20470,32 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "südtiroler platz 1, 5020 salzburg, österreich": {
+    "status": "matched",
+    "query": "Südtiroler Platz 1, 5020 Salzburg, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-17T23:26:00.119596+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.8130618,
+    "longitude": 13.045853,
+    "displayName": "Salzburg Hauptbahnhof, 1, Südtiroler Platz, Elisabeth-Vorstadt, Salzburg, 5020, Österreich",
+    "osmType": "node",
+    "osmId": 302097253,
+    "category": "railway",
+    "type": "station",
+    "address": {
+      "railway": "Salzburg Hauptbahnhof",
+      "house_number": "1",
+      "road": "Südtiroler Platz",
+      "suburb": "Elisabeth-Vorstadt",
+      "city": "Salzburg",
+      "state": "Salzburg",
+      "ISO3166-2-lvl4": "AT-5",
+      "postcode": "5020",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
