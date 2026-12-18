@@ -4168,5 +4168,60 @@
     "address": "Südtiroler Platz 1, 5020 Salzburg, Österreich",
     "name": "SM1-02-386 Salzburg, Bahnhof",
     "orgType": "SPAR"
+  },
+  "151210": {
+    "address": "Keplerplatz 13, 1100 Wien, Österreich",
+    "name": "SM3-04-746 Wien, Keplerplatz",
+    "orgType": "SPAR"
+  },
+  "163172": {
+    "address": "Dr. Karl Rennerstr. 8, 8101 Gratkorn, Österreich",
+    "name": "SM3-05-342 Gratkorn Neu",
+    "orgType": "SPAR"
+  },
+  "161139": {
+    "address": "Gratweinerstraße 75, 8111 Judendorf, Österreich",
+    "name": "SM3-05-314 Judendorf",
+    "orgType": "SPAR"
+  },
+  "161317": {
+    "address": "Rotmoosweg 40, 8045 Graz-Andritz, Österreich",
+    "name": "SM2-05-352 Graz, Rotmoosweg",
+    "orgType": "SPAR"
+  },
+  "1050879": {
+    "address": "Platz 188/B, 6952 Hittisau, Österreich",
+    "name": "SM3-01-231 SM Hittisau",
+    "orgType": "SPAR"
+  },
+  "152704": {
+    "address": "Bahnhofstraße 42, 6300 Wörgl, Österreich",
+    "name": "SM1-02-521 Wörgl, City-Center",
+    "orgType": "SPAR"
+  },
+  "156448": {
+    "address": "Markt 39B, 5602 Wagrain, Österreich",
+    "name": "EH02-0685 Landmarkt KG",
+    "orgType": "SPAR"
+  },
+  "154752": {
+    "address": "Obere Marktstraße 54, 5541 Altenmarkt, Österreich",
+    "name": "EH02-0654 Landgen.Ennstal-Landmarkt KG",
+    "orgType": "SPAR"
+  },
+  "154747": {
+    "address": "Obere Marktstraße 26, 5541 Altenmarkt, Österreich",
+    "name": "EH02-0653 Landgen.Ennstal-Landmarkt KG",
+    "orgType": "SPAR"
+  },
+  "153339": {
+    "address": "SPAR-Straße 1, 4614 Marchtrenk, Österreich",
+    "name": "ZN03-820 Werbung",
+    "orgType": "SPAR"
+  },
+  "155756": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "K760NF HH Elektro, Auto & DIY",
+    "orgType": "INTERSPAR"
   }
 }

@@ -836,5 +836,11 @@
     "longitude": 15.604607,
     "source": "SPAR Austria shop catalogue, shop 4587: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops; store map: https://www.spar.at/standorte/spar-wilhelmsburg-3150-flesch-platz-2",
     "note": "The Nominatim result at Flesch-Platz 2 is the Hager bakery. SPAR's store page and catalogue identify the supermarket pin."
+  },
+  "156448": {
+    "latitude": 47.331113,
+    "longitude": 13.298144,
+    "source": "SPAR Austria shop catalogue, shop 2685: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops; store map: https://www.spar.at/standorte/spar-wagrain-5602-markt-39b",
+    "note": "Job 8484 and the SPAR Landmarkt Wagrain store page agree on Markt 39B, 5602 Wagrain. Nominatim found no match; the store map and catalogue publish the same coordinates."
   }
 }
