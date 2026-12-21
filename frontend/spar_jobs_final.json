@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T16:02:41+00:00",
+  "lastUpdated": "2026-12-21T21:56:11+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -208,6 +208,30 @@
           13.4834548
         ],
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8516,
+      "title": "Verkäufer Getränkeabteilung (m/w/d) 38,5 Std./Wo - 1210 Wien, Pragerstraße",
+      "state": "Wien",
+      "location": "1210 Wien, Pragerstraße 145",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "sofort",
+      "unit": {
+        "id": 161228,
+        "name": "ES2-04-114 Wien, 21. Bezirk, Pragerstr.",
+        "orgType": "SPAR",
+        "address": "Pragerstraße 145, 1210 Wien",
+        "coordinates": [
+          48.2753954,
+          16.3885414
+        ],
+        "relatedShop": {
+          "bnr": "4114",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-wien-1210-pragerstrasse-145"
+        }
       }
     },
     {
@@ -2892,6 +2916,54 @@
       }
     },
     {
+      "id": 8528,
+      "title": "Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) - Raaba-Grambach",
+      "state": "Steiermark",
+      "location": "8074 Raaba - Grambach",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "nach Vereinbarung",
+      "unit": {
+        "id": 417343,
+        "name": "SM2-05-417 SM Grambach",
+        "orgType": "SPAR",
+        "address": "Teslastraße 1, 8047 Raaba-Grambach",
+        "coordinates": [
+          47.018734,
+          15.501806
+        ],
+        "relatedShop": {
+          "bnr": "5417",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-raaba-grambach-8074-teslastrasse-1"
+        }
+      }
+    },
+    {
+      "id": 8527,
+      "title": "Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) - Seiersberg, Feldkirchnerstraße",
+      "state": "Steiermark",
+      "location": "8055 Seiersberg",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "nach Vereinbarung",
+      "unit": {
+        "id": 155171,
+        "name": "SM3-05-411 Seiersberg",
+        "orgType": "SPAR",
+        "address": "Feldkirchnerstraße 175, 8055 Seiersberg",
+        "coordinates": [
+          47.0133707,
+          15.4298262
+        ],
+        "relatedShop": {
+          "bnr": "5411",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-seiersberg-pirka-8055-feldkirchner-strasse-175"
+        }
+      }
+    },
+    {
       "id": 8493,
       "title": "Lehrling  Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) - Gratkorn",
       "state": "Steiermark",
@@ -2960,30 +3032,6 @@
           "bnr": "5369",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/spar-leoben-8700-hauptplatz-19"
-        }
-      }
-    },
-    {
-      "id": 8366,
-      "title": "Verkäufer Trockensortiment (m/w/d) 30 Std./Wo, Graz Elisabethstraße",
-      "state": "Steiermark",
-      "location": "8010 Graz",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "nach Vereinbarung",
-      "unit": {
-        "id": 161313,
-        "name": "SM2-05-534 Graz, Elisabethstraße",
-        "orgType": "SPAR",
-        "address": "Elisabethstraße 80, 8010 Graz",
-        "coordinates": [
-          47.0774813,
-          15.4622803
-        ],
-        "relatedShop": {
-          "bnr": "5534",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-graz-8010-elisabethstrasse-80"
         }
       }
     },
@@ -3200,30 +3248,6 @@
           "bnr": "5439",
           "shopType": "SPAR Markt",
           "pageUrl": "https://www.spar.at/standorte/spar-bad-mitterndorf-8983-an-der-bundesstrasse-446"
-        }
-      }
-    },
-    {
-      "id": 8278,
-      "title": "Verkäufer Feinkost (m/w/d) 20 Std./Wo - Seiersberg, Feldkirchnerstraße",
-      "state": "Steiermark",
-      "location": "8055 Seiersberg",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "nach Vereinbarung",
-      "unit": {
-        "id": 155171,
-        "name": "SM3-05-411 Seiersberg",
-        "orgType": "SPAR",
-        "address": "Feldkirchnerstraße 175, 8055 Seiersberg",
-        "coordinates": [
-          47.0133707,
-          15.4298262
-        ],
-        "relatedShop": {
-          "bnr": "5411",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-seiersberg-pirka-8055-feldkirchner-strasse-175"
         }
       }
     },
@@ -4012,27 +4036,6 @@
       }
     },
     {
-      "id": 4832,
-      "title": "Traineeprogramm für Maturant:innen im SPAR Markt - Dein Weg in eine Führungsposition",
-      "state": "Burgenland, Steiermark",
-      "location": "Steiermark und südliches Burgenland",
-      "jobField": "Trainee",
-      "employmentType": "Vollzeit",
-      "start": "nach Vereinbarung",
-      "unit": {
-        "id": 151788,
-        "name": "ZN05-840 Vertrieb Filialen regional",
-        "orgType": "SPAR",
-        "address": "Hafnerstraße 20, 8055 Graz-Puntigam",
-        "coordinates": [
-          47.0269283,
-          15.4290949
-        ],
-        "type": "SPAR-Zentrale Graz",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 2492,
       "title": "Traineeprogramm Feinkost-Abteilungsleitung - 38,5 Std./Wo - 7100 Neusiedl, Wiener Straße 65",
       "state": "Burgenland",
@@ -4354,6 +4357,27 @@
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-graz-8020-eckertstrasse-30a"
         }
+      }
+    },
+    {
+      "id": 5609,
+      "title": "Initiativbewerbung SES Zentrale (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Initiativbewerbung",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "nach Bedarf",
+      "unit": {
+        "id": 165222,
+        "name": "SES Spar European Shopping Centers",
+        "orgType": "SES / Shopping Center",
+        "address": "Söllheimerstraße 4, 5020 Salzburg",
+        "coordinates": [
+          47.8372723,
+          13.0625473
+        ],
+        "type": "SES Spar European Shopping Centers",
+        "relatedShop": null
       }
     },
     {
@@ -8774,6 +8798,246 @@
       }
     },
     {
+      "id": 8529,
+      "title": "Mitarbeiter Kassa (m/w/d) 15-20 Std./Wo",
+      "state": "Oberösterreich",
+      "location": "SPAR-Supermarkt 4225 Luftenberg",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150462,
+        "name": "SM2-03-462 Luftenberg",
+        "orgType": "SPAR",
+        "address": "Oberfeldstraße 2, 4225 Luftenberg",
+        "coordinates": [
+          48.2712526,
+          14.4279915
+        ],
+        "relatedShop": {
+          "bnr": "3462",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-luftenberg-4225-oberfeldstrasse-2"
+        }
+      }
+    },
+    {
+      "id": 8525,
+      "title": "Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am Wagram, Kremser Str.",
+      "state": "Niederösterreich",
+      "location": "3470 Kirchberg/Wagram, Kremser Str. 5",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150596,
+        "name": "SM3-04-7518 SPAR AG SM 51 Kirchberg a.W.",
+        "orgType": "SPAR",
+        "address": "Kremser Str. 5, 3470 Kirchberg am Wagram",
+        "coordinates": [
+          48.4307614,
+          15.9009947
+        ],
+        "relatedShop": {
+          "bnr": "7518",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-kirchberg-am-wagram-3470-kremser-strasse-5"
+        }
+      }
+    },
+    {
+      "id": 8524,
+      "title": "Verkäufer Feinkost (m/w/d) 35 Std./Wo - 3470 Kirchberg am Wagram, Kremser Str.",
+      "state": "Niederösterreich",
+      "location": "3470 Kirchberg/Wagram, Kremser Str. 5",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150596,
+        "name": "SM3-04-7518 SPAR AG SM 51 Kirchberg a.W.",
+        "orgType": "SPAR",
+        "address": "Kremser Str. 5, 3470 Kirchberg am Wagram",
+        "coordinates": [
+          48.4307614,
+          15.9009947
+        ],
+        "relatedShop": {
+          "bnr": "7518",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-kirchberg-am-wagram-3470-kremser-strasse-5"
+        }
+      }
+    },
+    {
+      "id": 8523,
+      "title": "Verkäufer Feinkost (m/w/d) 35 Std./Wo - 3830 Waidhofen, Brunnerstraße",
+      "state": "Niederösterreich",
+      "location": "3830 Waidhofen/Thaya, Brunnerstraße 20A",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150866,
+        "name": "SM3-04-604 Waidhofen, Brunnenstraße",
+        "orgType": "SPAR",
+        "address": "Brunnerstraße 20A, 3830 Waidhofen",
+        "coordinates": [
+          48.8121872,
+          15.2696704
+        ],
+        "relatedShop": {
+          "bnr": "4604",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-waidhofen-3830-brunnerstrasse-20-a"
+        }
+      }
+    },
+    {
+      "id": 8521,
+      "title": "Stellvertretende Filialleitung in Ausbildung (m/w/d) 38,5 Std./Wo",
+      "state": "Oberösterreich",
+      "location": "EUROSPAR 4730 Waizenkirchen",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 155525,
+        "name": "ES1-03-525 ES Waizenkirchen",
+        "orgType": "SPAR",
+        "address": "Stelzhamerstr 1, 4730 Waizenkirchen",
+        "coordinates": [
+          48.3327445,
+          13.8500193
+        ],
+        "relatedShop": {
+          "bnr": "3525",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-waizenkirchen-4730-stelzhamerstrasse-1"
+        }
+      }
+    },
+    {
+      "id": 8519,
+      "title": "Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo - 2111 Harmannsdorf, Am Platzgraben",
+      "state": "Niederösterreich",
+      "location": "7644 Harmmansdorf, Am Platzgraben 1",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 867460,
+        "name": "SM3-04-7644 SM Harmannsdorf",
+        "orgType": "SPAR",
+        "address": "Am Platzgraben 1, 2111 Harmannsdorf",
+        "coordinates": [
+          48.390979,
+          16.378529
+        ],
+        "relatedShop": {
+          "bnr": "7644",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-harmannsdorf-2111-am-platzgraben-1"
+        }
+      }
+    },
+    {
+      "id": 8515,
+      "title": "Mitarbeiter Kassa (m/w/d), Geringfügig Samstag, IM79",
+      "state": "Oberösterreich",
+      "location": "Linzerstraße, 50, 4840, Vöcklabruck, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Geringfügig",
+      "start": "ab sofort",
+      "unit": {
+        "id": 160467,
+        "name": "IM79 Vöcklabruck",
+        "orgType": "INTERSPAR",
+        "address": "Linzerstraße 50, 4840 Vöcklabruck",
+        "coordinates": [
+          48.0026263,
+          13.6689142
+        ],
+        "relatedShop": {
+          "bnr": "8790",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-voecklabruck-4840-linzer-strasse-50"
+        }
+      }
+    },
+    {
+      "id": 8512,
+      "title": "Grillkoch / Buffetkraft (m/w/d), 30 Std./Woche, IM27G",
+      "state": "Wien",
+      "location": "Gudrunstr., 102, 1100, Wien, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154875,
+        "name": "IM27-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Gudrunstr. 102, 1100 Wien",
+        "coordinates": [
+          48.1775005,
+          16.3853984
+        ],
+        "relatedShop": {
+          "bnr": "8271",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-wien-1100-gudrunstrasse-102"
+        }
+      }
+    },
+    {
+      "id": 8510,
+      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo",
+      "state": "Tirol",
+      "location": "6600 Reutte",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 150642,
+        "name": "ES1-02-009 Reutte, Mühlerstr.20",
+        "orgType": "SPAR",
+        "address": "Mühlerstr. 20, 6600 Reutte",
+        "coordinates": [
+          47.4907603,
+          10.7211847
+        ],
+        "relatedShop": {
+          "bnr": "2009",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-reutte-6600-muehler-strasse-20"
+        }
+      }
+    },
+    {
+      "id": 8431,
+      "title": "Mitarbeiter Büro mit Kassenaufsichtstätigkeiten (m/w/d), 30 Std./Woche, IM56",
+      "state": "Niederösterreich",
+      "location": "Daniel-Gran-Straße, 13, 3100, St.Pölten, Österreich",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 153520,
+        "name": "IM56 St. Pölten",
+        "orgType": "INTERSPAR",
+        "address": "Daniel-Gran-Straße 13, 3100 St.Pölten",
+        "coordinates": [
+          48.2089415,
+          15.6313955
+        ],
+        "relatedShop": {
+          "bnr": "8560",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-st-poelten-3100-daniel-gran-strasse-13"
+        }
+      }
+    },
+    {
       "id": 8513,
       "title": "Verkäufer Feinkost (m/w/d) 25-30 Std./Wo",
       "state": "Oberösterreich",
@@ -10896,7 +11160,7 @@
     },
     {
       "id": 8279,
-      "title": "Projektmanager (m/w/d) - Finance",
+      "title": "Projektmanager - Finance (m/w/d)",
       "state": "Salzburg",
       "location": "Salzburg",
       "jobField": "Verwaltung / Organisation / Management",
@@ -12470,30 +12734,6 @@
       }
     },
     {
-      "id": 8238,
-      "title": "Mitarbeiter Kassa (m/w/d), Geringfügig, IM79",
-      "state": "Oberösterreich",
-      "location": "Linzerstraße, 50, 4840, Vöcklabruck, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 160467,
-        "name": "IM79 Vöcklabruck",
-        "orgType": "INTERSPAR",
-        "address": "Linzerstraße 50, 4840 Vöcklabruck",
-        "coordinates": [
-          48.0026263,
-          13.6689142
-        ],
-        "relatedShop": {
-          "bnr": "8790",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-voecklabruck-4840-linzer-strasse-50"
-        }
-      }
-    },
-    {
       "id": 8213,
       "title": "Projektmanager für Projekte mit Business- & IT-Beteiligung (m/w/d)",
       "state": "Salzburg",
@@ -12927,31 +13167,6 @@
       }
     },
     {
-      "id": 8199,
-      "title": "Mitarbeiter Lager (m/w/d), 30 - 38,5 Std./Woche, IM78",
-      "state": "Oberösterreich",
-      "location": "Helmholtzstraße, 15, 4020, Linz-Wegscheid, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 160468,
-        "name": "IM78 Linz-Wegscheid",
-        "orgType": "INTERSPAR",
-        "address": "Helmholtzstraße 15, 4020 Linz-Wegscheid",
-        "coordinates": [
-          48.2563091,
-          14.2859203
-        ],
-        "coordinateAddress": "Helmholtzstraße 15, 4020 Linz",
-        "relatedShop": {
-          "bnr": "8780",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-linz-wegscheid-4020-helmholtzstrasse-15"
-        }
-      }
-    },
-    {
       "id": 8215,
       "title": "Marktleitung (m/w/d)",
       "state": "Oberösterreich",
@@ -13325,7 +13540,7 @@
     },
     {
       "id": 8132,
-      "title": "Experte (m/w/d) Bestandscontrolling und ERP-Prozesse",
+      "title": "Experte Bestandscontrolling und ERP-Prozesse (m/w/d)",
       "state": "Salzburg",
       "location": "Salzburg",
       "jobField": "Verwaltung / Organisation / Management",
@@ -16619,30 +16834,6 @@
       }
     },
     {
-      "id": 7952,
-      "title": "Abwäscher (m/w/d), 30 Std./Woche, IM36G",
-      "state": "Wien",
-      "location": "Sandleitengasse, 41, 1160, Wien, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159795,
-        "name": "IM36-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Sandleitengasse 41, 1160 Wien",
-        "coordinates": [
-          48.2198138,
-          16.3068388
-        ],
-        "relatedShop": {
-          "bnr": "8361",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-wien-1160-sandleitengasse-41"
-        }
-      }
-    },
-    {
       "id": 7896,
       "title": "Software Engineer Java (m/w/d)",
       "state": "Kärnten, Salzburg, Wien",
@@ -17538,27 +17729,6 @@
           "shopType": "INTERSPAR",
           "pageUrl": "https://www.spar.at/standorte/interspar-woergl-6300-innsbrucker-strasse-104"
         }
-      }
-    },
-    {
-      "id": 7886,
-      "title": "Teamleiter Logistik Frischebereich (m/w/d) für das SPAR-Zentrallager in Maria Saal",
-      "state": "Kärnten",
-      "location": "9063 Maria Saal",
-      "jobField": "Lager / Fuhrpark",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150165,
-        "name": "ZN06-530 Lagerwesen",
-        "orgType": "SPAR",
-        "address": "SPAR Straße 1, 9063 Maria Saal",
-        "coordinates": [
-          46.6860378,
-          14.3429158
-        ],
-        "type": "SPAR-Zentrale Maria Saal",
-        "relatedShop": null
       }
     },
     {
@@ -19711,7 +19881,7 @@
     },
     {
       "id": 7469,
-      "title": "LKW Fahrer (m/w/d), 20 Std./Woche, IM71B",
+      "title": "LKW Fahrer (m/w/d), 20 - 40 Std./Woche, IM71B",
       "state": "Niederösterreich",
       "location": "Etrich-Straße, 35-43, 2542, Kottingbrunn, Österreich",
       "jobField": "Lager / Fuhrpark",
@@ -19730,30 +19900,6 @@
           "bnr": "8710",
           "shopType": "INTERSPAR",
           "pageUrl": "https://www.spar.at/standorte/interspar-voesendorf-sued-2334-shopping-city-sued"
-        }
-      }
-    },
-    {
-      "id": 7467,
-      "title": "Küchengehilfe (m/w/d), 30 Std./Woche, IM64G",
-      "state": "Steiermark",
-      "location": "Zeltenschlagstraße, 2, 8700, Leoben, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 151952,
-        "name": "IM64-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Zeltenschlagstraße 2, 8700 Leoben",
-        "coordinates": [
-          47.3789994,
-          15.0886908
-        ],
-        "relatedShop": {
-          "bnr": "8641",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-leoben-8700-zeltenschlagstrasse-2"
         }
       }
     },
@@ -19868,54 +20014,6 @@
           "bnr": "5343",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-kalsdorf-8401-hauptstrasse-42"
-        }
-      }
-    },
-    {
-      "id": 7452,
-      "title": "Verkäufer Trockensortiment (m/w/d) 15-25 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4730 Waizenkirchen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 155525,
-        "name": "ES1-03-525 ES Waizenkirchen",
-        "orgType": "SPAR",
-        "address": "Stelzhamerstr 1, 4730 Waizenkirchen",
-        "coordinates": [
-          48.3327445,
-          13.8500193
-        ],
-        "relatedShop": {
-          "bnr": "3525",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-waizenkirchen-4730-stelzhamerstrasse-1"
-        }
-      }
-    },
-    {
-      "id": 7450,
-      "title": "Mitarbeiter Kassa (m/w/d) 6-9 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4730 Waizenkirchen",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 155525,
-        "name": "ES1-03-525 ES Waizenkirchen",
-        "orgType": "SPAR",
-        "address": "Stelzhamerstr 1, 4730 Waizenkirchen",
-        "coordinates": [
-          48.3327445,
-          13.8500193
-        ],
-        "relatedShop": {
-          "bnr": "3525",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-waizenkirchen-4730-stelzhamerstrasse-1"
         }
       }
     },
@@ -20703,30 +20801,6 @@
       }
     },
     {
-      "id": 7125,
-      "title": "Verkäufer Feinkost (m/w/d) 15-38,5 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "SPAR-Supermarkt 4802 Ebensee",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161239,
-        "name": "SM2-03-477 Ebensee",
-        "orgType": "SPAR",
-        "address": "Bahnhofstraße 14, 4802 Ebensee",
-        "coordinates": [
-          47.8079227,
-          13.7712211
-        ],
-        "relatedShop": {
-          "bnr": "3477",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-ebensee-4802-bahnhofstrasse-14"
-        }
-      }
-    },
-    {
       "id": 7124,
       "title": "Teamleitung Lagerlogistik (m/w/d)",
       "state": "Tirol",
@@ -20798,54 +20872,6 @@
       }
     },
     {
-      "id": 7087,
-      "title": "Verkäufer Feinkost (m/w/d) 15-38,5 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4614 Weißkirchen",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 152992,
-        "name": "ES1-03-513 Weißkirchen",
-        "orgType": "SPAR",
-        "address": "Traunuferweg 1, 4616 Weißkirchen",
-        "coordinates": [
-          48.1652346,
-          14.1291654
-        ],
-        "relatedShop": {
-          "bnr": "3513",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-weisskirchen-4616-traunuferweg-1"
-        }
-      }
-    },
-    {
-      "id": 7073,
-      "title": "Verkäufer Trockensortiment (m/w/d) 15-25 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "SPAR-Supermarkt 4673 Gaspoltshofen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153548,
-        "name": "SM2-03-474 Gaspoltshofen",
-        "orgType": "SPAR",
-        "address": "Hauptstraße 16A, 4673 Gaspoltshofen",
-        "coordinates": [
-          48.1427798,
-          13.7358315
-        ],
-        "relatedShop": {
-          "bnr": "3474",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-gaspoltshofen-4673-hauptstrasse-16"
-        }
-      }
-    },
-    {
       "id": 7110,
       "title": "Senior IT Systems Engineer - Microsoft 365 & AI Solutions (m/w/d)",
       "state": "Kärnten, Salzburg, Wien",
@@ -20864,174 +20890,6 @@
         ],
         "type": "SPAR ICS",
         "relatedShop": null
-      }
-    },
-    {
-      "id": 7102,
-      "title": "Verkäufer Kühlung (m/w/d) 25-30 Std./Wo - SPAR Zauner, Uttendorf",
-      "state": "Oberösterreich, Salzburg",
-      "location": "SPAR Zauner 5261 Helpfau-Uttendorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 154120,
-        "name": "SYS03-0172 Zauner Andreas e. U.",
-        "orgType": "SPAR",
-        "address": "Mattighofner Strasse 4, 5261 Uttendorf",
-        "coordinates": [
-          48.1512383,
-          13.1198672
-        ],
-        "relatedShop": {
-          "bnr": "3172",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-helpfau-uttendorf-5261-mattighofner-strasse-4"
-        }
-      }
-    },
-    {
-      "id": 7101,
-      "title": "Mitarbeiter Verkauf Feinkost (m/w/d) 20-38,5 Std./Wo - SPAR Zauner, Uttendorf",
-      "state": "Oberösterreich, Salzburg",
-      "location": "SPAR Zauner 5261 Helpfau-Uttendorf",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 154120,
-        "name": "SYS03-0172 Zauner Andreas e. U.",
-        "orgType": "SPAR",
-        "address": "Mattighofner Strasse 4, 5261 Uttendorf",
-        "coordinates": [
-          48.1512383,
-          13.1198672
-        ],
-        "relatedShop": {
-          "bnr": "3172",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-helpfau-uttendorf-5261-mattighofner-strasse-4"
-        }
-      }
-    },
-    {
-      "id": 7100,
-      "title": "Mitarbeiter Kassa Samstag (m/w/d) 6-9 Std./Wo - SPAR Zauner, Uttendorf",
-      "state": "Oberösterreich, Salzburg",
-      "location": "SPAR Zauner 5261 Helpfau-Uttendorf",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 154120,
-        "name": "SYS03-0172 Zauner Andreas e. U.",
-        "orgType": "SPAR",
-        "address": "Mattighofner Strasse 4, 5261 Uttendorf",
-        "coordinates": [
-          48.1512383,
-          13.1198672
-        ],
-        "relatedShop": {
-          "bnr": "3172",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-helpfau-uttendorf-5261-mattighofner-strasse-4"
-        }
-      }
-    },
-    {
-      "id": 7099,
-      "title": "Mitarbeiter Kassa (m/w/d) 15-38,5 Std./Wo - SPAR Zauner, Uttendorf",
-      "state": "Oberösterreich, Salzburg",
-      "location": "SPAR Zauner 5261 Helpfau-Uttendorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 154120,
-        "name": "SYS03-0172 Zauner Andreas e. U.",
-        "orgType": "SPAR",
-        "address": "Mattighofner Strasse 4, 5261 Uttendorf",
-        "coordinates": [
-          48.1512383,
-          13.1198672
-        ],
-        "relatedShop": {
-          "bnr": "3172",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-helpfau-uttendorf-5261-mattighofner-strasse-4"
-        }
-      }
-    },
-    {
-      "id": 7098,
-      "title": "Mitarbeiter Kassa (m/w/d) 15-38,5 Std./Wo - SPAR Geretschläger, Traun/Oedt",
-      "state": "Oberösterreich",
-      "location": "SPAR Geretschläger 4050 Traun/Oedt, Traunerstraße",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153485,
-        "name": "SYS03-0171 RMG Handels KG",
-        "orgType": "SPAR",
-        "address": "Trauner Strasse 82, 4050 Traun",
-        "coordinates": [
-          48.2156404,
-          14.2094319
-        ],
-        "relatedShop": {
-          "bnr": "3171",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-traun-oedt-4050-trauner-strasse-82"
-        }
-      }
-    },
-    {
-      "id": 7097,
-      "title": "Mitarbeiter Verkauf (m/w/d) 15-38,5 Std./Wo - SPAR Geretschläger, Traun/Oedt",
-      "state": "Oberösterreich",
-      "location": "SPAR Geretschläger 4050 Traun/Oedt, Traunerstraße",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153485,
-        "name": "SYS03-0171 RMG Handels KG",
-        "orgType": "SPAR",
-        "address": "Trauner Strasse 82, 4050 Traun",
-        "coordinates": [
-          48.2156404,
-          14.2094319
-        ],
-        "relatedShop": {
-          "bnr": "3171",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-traun-oedt-4050-trauner-strasse-82"
-        }
-      }
-    },
-    {
-      "id": 7091,
-      "title": "Mitarbeiter Verkauf Feinkost (m/w/d) 15-25 Std./Wo - SPAR Scheuringer, St. Roman",
-      "state": "Oberösterreich",
-      "location": "SPAR Scheuringer 4793 St. Roman, Schärdinger Straße",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153174,
-        "name": "EH03-0680 SCHEURINGER MANFRED",
-        "orgType": "SPAR",
-        "address": "Schärdinger Straße 2, 4793 ST. ROMAN",
-        "coordinates": [
-          48.4820078,
-          13.6082473
-        ],
-        "relatedShop": {
-          "bnr": "3680",
-          "shopType": "SPAR Markt",
-          "pageUrl": "https://www.spar.at/standorte/spar-st-roman-4793-altendorf-17"
-        }
       }
     },
     {
@@ -21075,30 +20933,6 @@
       }
     },
     {
-      "id": 7075,
-      "title": "Mitarbeiter Kassa (m/w/d), 20 Std./Woche, IM57",
-      "state": "Tirol",
-      "location": "Karl Ganzer-Str, 1, 6330, Kufstein, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153523,
-        "name": "IM57 Kufstein",
-        "orgType": "INTERSPAR",
-        "address": "Karl Ganzer-Str 1, 6330 Kufstein",
-        "coordinates": [
-          47.57383,
-          12.1551716
-        ],
-        "relatedShop": {
-          "bnr": "8570",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-kufstein-6330-karl-ganzer-strasse-1"
-        }
-      }
-    },
-    {
       "id": 7064,
       "title": "Bäcker (m/w/d), 40 Std./Woche, IM50B",
       "state": "Salzburg",
@@ -21119,78 +20953,6 @@
           "bnr": "8500",
           "shopType": "INTERSPAR",
           "pageUrl": "https://www.spar.at/standorte/interspar-salzburg-5020-europastrasse-1"
-        }
-      }
-    },
-    {
-      "id": 7063,
-      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo - EUROSPAR Klagenfurt Villacher Straße",
-      "state": "Kärnten",
-      "location": "9020 Klagenfurt Villacher Straße",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153571,
-        "name": "ES2-06-420 Klagenfurt, Villacher Str.",
-        "orgType": "SPAR",
-        "address": "Villacher Straße 171, 9020 Klagenfurt",
-        "coordinates": [
-          46.6192971,
-          14.2780001
-        ],
-        "relatedShop": {
-          "bnr": "6420",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-klagenfurt-9020-villacher-strasse-171"
-        }
-      }
-    },
-    {
-      "id": 7061,
-      "title": "Verkäufer Feinkost (m/w/d) 20-30 Std./Wo - Klagenfurt Verwaltungszentrum",
-      "state": "Kärnten",
-      "location": "9020 Klagenfurt Verwaltungszentrum",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153559,
-        "name": "SM2-06-406 SM Verw. Zentrum",
-        "orgType": "SPAR",
-        "address": "Bahnhofstraße 37, 9020 Klagenfurt",
-        "coordinates": [
-          46.6217585,
-          14.3111445
-        ],
-        "relatedShop": {
-          "bnr": "6406",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-klagenfurt-9020-bahnhofstrasse-37"
-        }
-      }
-    },
-    {
-      "id": 7052,
-      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo - Klagenfurt Lodengasse",
-      "state": "Kärnten",
-      "location": "9020 Klagenfurt Lodengasse",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153560,
-        "name": "SM2-06-416 Klagenfurt Lodengasse",
-        "orgType": "SPAR",
-        "address": "Lodengasse 22, 9020 Klagenfurt",
-        "coordinates": [
-          46.608352,
-          14.2935324
-        ],
-        "relatedShop": {
-          "bnr": "6416",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-klagenfurt-9020-lodengasse-22"
         }
       }
     },
@@ -21888,27 +21650,6 @@
       }
     },
     {
-      "id": 6705,
-      "title": "HR Spezialist Personalsysteme (m/w/d)",
-      "state": "Salzburg",
-      "location": "Salzburg",
-      "jobField": "Verwaltung / Organisation / Management",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150191,
-        "name": "HZ322 Konzern Zeitw.&PEP, Konz. HR Proj.",
-        "orgType": "SPAR",
-        "address": "Europastraße 3, 5015 Salzburg",
-        "coordinates": [
-          47.8163963,
-          13.0049083
-        ],
-        "type": "SPAR Hauptzentrale Salzburg",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 6902,
       "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo",
       "state": "Salzburg",
@@ -22425,30 +22166,6 @@
       }
     },
     {
-      "id": 6611,
-      "title": "Koch (m/w/d), 40 Std./Woche, IM64G",
-      "state": "Steiermark",
-      "location": "Zeltenschlagstraße, 2, 8700, Leoben, Österreich",
-      "jobField": "Gastronomie",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 151952,
-        "name": "IM64-100 Restaurant",
-        "orgType": "INTERSPAR",
-        "address": "Zeltenschlagstraße 2, 8700 Leoben",
-        "coordinates": [
-          47.3789994,
-          15.0886908
-        ],
-        "relatedShop": {
-          "bnr": "8641",
-          "shopType": "Restaurant",
-          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-leoben-8700-zeltenschlagstrasse-2"
-        }
-      }
-    },
-    {
       "id": 6596,
       "title": "Bäcker (m/w/d), 20 - 40 Std./Woche, IM65B",
       "state": "Tirol",
@@ -22494,30 +22211,6 @@
           "bnr": "5358",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-feldbach-8330-gewerbepark-2"
-        }
-      }
-    },
-    {
-      "id": 6587,
-      "title": "Mitarbeiter Verkauf inkl. Kassa (m/w/d) 20 Std./Wo - Eggersdorf",
-      "state": "Steiermark",
-      "location": "8063 Eggersdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161316,
-        "name": "SM3-05-353 Eggersdorf",
-        "orgType": "SPAR",
-        "address": "Hauptstraße 2A, 8063 Eggersdorf",
-        "coordinates": [
-          47.1242964,
-          15.611551
-        ],
-        "relatedShop": {
-          "bnr": "5353",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-eggersdorf-bei-graz-8063-hauptstrasse-2"
         }
       }
     },
@@ -23417,30 +23110,6 @@
           "bnr": "1240",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-gaschurn-6793-kirchdorfstr-2c"
-        }
-      }
-    },
-    {
-      "id": 6064,
-      "title": "Verkäufer Feinkost (m/w/d) 20-25 Std./Wo - Saaz",
-      "state": "Steiermark",
-      "location": "8341 Saaz",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 152993,
-        "name": "SM3-05-689 SM Saaz",
-        "orgType": "SPAR",
-        "address": "Saaz 91, 8341 Paldau",
-        "coordinates": [
-          46.9535345,
-          15.8508771
-        ],
-        "relatedShop": {
-          "bnr": "5689",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-paldau-8341-saaz-91"
         }
       }
     },
@@ -26735,31 +26404,6 @@
           "bnr": "2184",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-schwarzach-im-pongau-5620-marktplatz-1"
-        }
-      }
-    },
-    {
-      "id": 2811,
-      "title": "Verkäufer Feinkost (m/w/d) 30-38,5 Std./Wo - Graz, Plüddemanngasse",
-      "state": "Steiermark",
-      "location": "8010 Graz",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 163122,
-        "name": "SM3-05-344 Plüddenmanngasse",
-        "orgType": "SPAR",
-        "address": "Plüddenmanngasse 85, 8010 Graz",
-        "coordinates": [
-          47.0618449,
-          15.4678076
-        ],
-        "coordinateAddress": "Plüddemanngasse 85, 8010 Graz",
-        "relatedShop": {
-          "bnr": "5344",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-graz-8010-plueddemanngasse-85"
         }
       }
     },
@@ -31059,26 +30703,6 @@
         "coordinates": [
           47.1544909,
           9.805016
-        ],
-        "relatedShop": null
-      }
-    },
-    {
-      "id": 8020,
-      "title": "Samstagskraft Verkauf Fleisch- und Wurstabteilung TANN (m/w/d) 8 Std./Wo in Feldkirch",
-      "state": "Vorarlberg",
-      "location": "Feldkirch Altenstadt",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "01.12.2026",
-      "unit": {
-        "id": 164727,
-        "name": "TANN-01-365 Fleisch IM84",
-        "orgType": "SPAR",
-        "address": "Königshoferstraße 79, 6800 Feldkirch",
-        "coordinates": [
-          47.270497,
-          9.613718
         ],
         "relatedShop": null
       }
@@ -38289,27 +37913,6 @@
       }
     },
     {
-      "id": 8046,
-      "title": "Mitarbeiter Center - Technik (w/m/d)",
-      "state": "Niederösterreich",
-      "location": "Krems",
-      "jobField": "Bau / Energie / Technik",
-      "employmentType": "Vollzeit",
-      "start": "01.02.2027",
-      "unit": {
-        "id": 162456,
-        "name": "MARIANDL / SES Center Management GmbH",
-        "orgType": "SES / Shopping Center",
-        "address": "Wienerstraße 91, 3500 Krems",
-        "coordinates": [
-          48.417341,
-          15.620187
-        ],
-        "type": "MARIANDL Einkaufszentrum",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 7778,
       "title": "Prozessmanager Berechtigungen - IAM (m/w/d)",
       "state": "Salzburg",
@@ -38328,6 +37931,30 @@
         ],
         "type": "SPAR Hauptzentrale Salzburg",
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8517,
+      "title": "Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1030 Wien, Erdbergstraße",
+      "state": "Wien",
+      "location": "1030 Wien, Erdbergstraße 52-60",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.01.27",
+      "unit": {
+        "id": 161116,
+        "name": "ES2-04-169 Wien, 3. Bezirk, Erdbergstr.",
+        "orgType": "SPAR",
+        "address": "Erdbergstraße 52-60, 1030 Wien",
+        "coordinates": [
+          48.200703,
+          16.397596
+        ],
+        "relatedShop": {
+          "bnr": "4169",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-wien-1030-erdbergstrasse-52-60"
+        }
       }
     },
     {
@@ -38375,6 +38002,54 @@
           "bnr": "4649",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-purkersdorf-3002-herrengasse-2"
+        }
+      }
+    },
+    {
+      "id": 8526,
+      "title": "Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3071 Böheimkirchen, Hainfelderstr.",
+      "state": "Niederösterreich",
+      "location": "3071 Böheimkirchen, Hainfelderstr. 8A",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.01.2027",
+      "unit": {
+        "id": 155102,
+        "name": "ES2-04-678 Böheimkirchen",
+        "orgType": "SPAR",
+        "address": "Hainfelderstraße 8A, 3071 Böheimkirchen",
+        "coordinates": [
+          48.1953486,
+          15.7643028
+        ],
+        "relatedShop": {
+          "bnr": "4678",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-boeheimkirchen-3071-hainfelder-strasse-8"
+        }
+      }
+    },
+    {
+      "id": 8520,
+      "title": "Verkäufer Feinkost (m/w/d) 30 Std./Wo - 2524 Teesdorf, Wr. Neustädterstraße",
+      "state": "Niederösterreich",
+      "location": "Teesdorf",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "01.01.2027",
+      "unit": {
+        "id": 152120,
+        "name": "SM2-04-306 Teesdorf",
+        "orgType": "SPAR",
+        "address": "Wr. Neustädterstraße 32A, 2524 Teesdorf",
+        "coordinates": [
+          47.9499465,
+          16.2865098
+        ],
+        "relatedShop": {
+          "bnr": "4306",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-teesdorf-2524-wiener-neustaedter-strasse-32a"
         }
       }
     },

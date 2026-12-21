@@ -4223,5 +4223,30 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "K760NF HH Elektro, Auto & DIY",
     "orgType": "INTERSPAR"
+  },
+  "161228": {
+    "address": "Pragerstraße 145, 1210 Wien, Österreich",
+    "name": "ES2-04-114 Wien, 21. Bezirk, Pragerstr.",
+    "orgType": "SPAR"
+  },
+  "150866": {
+    "address": "Brunnerstraße 20A, 3830 Waidhofen, Österreich",
+    "name": "SM3-04-604 Waidhofen, Brunnenstraße",
+    "orgType": "SPAR"
+  },
+  "154875": {
+    "address": "Gudrunstr. 102, 1100 Wien, Österreich",
+    "name": "IM27-100 Restaurant",
+    "orgType": "INTERSPAR"
+  },
+  "161116": {
+    "address": "Erdbergstraße 52-60, 1030 Wien, Österreich",
+    "name": "ES2-04-169 Wien, 3. Bezirk, Erdbergstr.",
+    "orgType": "SPAR"
+  },
+  "152120": {
+    "address": "Wr. Neustädterstraße 32A, 2524 Teesdorf, Österreich",
+    "name": "SM2-04-306 Teesdorf",
+    "orgType": "SPAR"
   }
 }

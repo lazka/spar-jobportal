@@ -1,4 +1,10 @@
 {
+  "161116": {
+    "latitude": 48.200703,
+    "longitude": 16.397596,
+    "source": "SPAR store catalogue, shop 4169: https://api-scp.spar-ics.com/mobile/b2c/apps/spar/v1/spar-app-at/v8/public/shops; official store page: https://www.spar.at/standorte/eurospar-wien-1030-erdbergstrasse-52-60",
+    "note": "Job 8517 lists Erdbergstraße 52-60, 1030 Wien. Nominatim matched EUROSPAR's underground customer parking; the official store page confirms the supermarket address and catalogue pin."
+  },
   "161623": {
     "latitude": 47.8131424,
     "longitude": 13.0450868,
