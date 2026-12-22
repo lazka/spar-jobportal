@@ -4248,5 +4248,15 @@
     "address": "Wr. Neustädterstraße 32A, 2524 Teesdorf, Österreich",
     "name": "SM2-04-306 Teesdorf",
     "orgType": "SPAR"
+  },
+  "150464": {
+    "address": "Kletzlgutweg 3, 5400 Hallein, Österreich",
+    "name": "IM89-100 Restaurant",
+    "orgType": "INTERSPAR"
+  },
+  "152798": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "ICS430W Workplace Services",
+    "orgType": "SPAR ICS"
   }
 }
