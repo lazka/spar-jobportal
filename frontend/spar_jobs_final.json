@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T10:34:53+00:00",
+  "lastUpdated": "2026-12-23T06:54:30+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -1085,30 +1085,6 @@
           "bnr": "1293",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-thueringen-6712-dorfstrasse-4"
-        }
-      }
-    },
-    {
-      "id": 5705,
-      "title": "Verkäufer Feinkost (m/w/d) 35 Std./Wo - 2483 Ebreichsdorf, Wr. Neustädterstr.",
-      "state": "Niederösterreich",
-      "location": "Wr. Neustädterstr. 44-46, 2483 Ebreichsdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "sofort",
-      "unit": {
-        "id": 152115,
-        "name": "ES1-04-317 Ebreichsdorf",
-        "orgType": "SPAR",
-        "address": "Wr. Neustädterstr. 44-46, 2483 Ebreichsdorf",
-        "coordinates": [
-          47.954258,
-          16.4035025
-        ],
-        "relatedShop": {
-          "bnr": "4317",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-ebreichsdorf-2483-wiener-neustaedter-strasse-44-46"
         }
       }
     },
@@ -2760,26 +2736,6 @@
       }
     },
     {
-      "id": 1563,
-      "title": "Retail Trainee (m/w/d) – dein Karrierestart nach der Matura",
-      "state": "Wien",
-      "location": "Wien und Niederösterreich",
-      "jobField": "Lehrlinge",
-      "employmentType": "Vollzeit",
-      "start": "September 2027",
-      "unit": {
-        "id": 150776,
-        "name": "ZN04-380 Spar Akademie Wien",
-        "orgType": "SPAR",
-        "address": "Fleischmarkt 5, 1010 Wien",
-        "coordinates": [
-          48.2108628,
-          16.3761158
-        ],
-        "relatedShop": null
-      }
-    },
-    {
       "id": 8464,
       "title": "Verkäufer Trockensortiment (m/w/d) 15 Std./Wo - 3580 Horn, Wienerstraße",
       "state": "Niederösterreich",
@@ -3436,30 +3392,6 @@
           "bnr": "5395",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/spar-hoenigsberg-8682-grazerstrasse-70a"
-        }
-      }
-    },
-    {
-      "id": 7999,
-      "title": "Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo - Graz, Radetzkystraße",
-      "state": "Steiermark",
-      "location": "8010 Graz",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "nach Vereinbarung",
-      "unit": {
-        "id": 155015,
-        "name": "SM3-05-643 Radetzkystr.",
-        "orgType": "SPAR",
-        "address": "Radetzkystr. 1-3, 8010 Graz",
-        "coordinates": [
-          47.0665189,
-          15.4408776
-        ],
-        "relatedShop": {
-          "bnr": "5643",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-graz-8010-radetzkystrasse-1-3"
         }
       }
     },
@@ -8683,6 +8615,26 @@
       }
     },
     {
+      "id": 8553,
+      "title": "Mitarbeiter Office (m/w/d), Teil- oder Vollzeit",
+      "state": "Vorarlberg",
+      "location": "Bürs",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "asap",
+      "unit": {
+        "id": 165692,
+        "name": "ZIMBAPARK Office",
+        "orgType": "SES / Shopping Center",
+        "address": "Almteilweg 1, 6706 Bürs",
+        "coordinates": [
+          47.1509858,
+          9.8123108
+        ],
+        "relatedShop": null
+      }
+    },
+    {
       "id": 7466,
       "title": "Mitarbeiter kaufmännische Immobilienverwaltung (m/w/d), 20-25 Stunden/Woche",
       "state": "Salzburg",
@@ -8815,6 +8767,206 @@
         ],
         "type": "SPAR-Zentrale Maria Saal",
         "relatedShop": null
+      }
+    },
+    {
+      "id": 8557,
+      "title": "Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d)",
+      "state": "Salzburg",
+      "location": "5602 Wagrein",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 156448,
+        "name": "EH02-0685 Landmarkt KG",
+        "orgType": "SPAR",
+        "address": "Markt 39B, 5602 Wagrain",
+        "coordinates": [
+          47.331113,
+          13.298144
+        ],
+        "relatedShop": {
+          "bnr": "2685",
+          "shopType": "SPAR Markt",
+          "pageUrl": "https://www.spar.at/standorte/spar-wagrain-5602-markt-39b"
+        }
+      }
+    },
+    {
+      "id": 8555,
+      "title": "Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d)",
+      "state": "Salzburg",
+      "location": "5541 Altenmarkt",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154752,
+        "name": "EH02-0654 Landgen.Ennstal-Landmarkt KG",
+        "orgType": "SPAR",
+        "address": "Obere Marktstraße 54, 5541 Altenmarkt",
+        "coordinates": [
+          47.3817849,
+          13.4150337
+        ],
+        "relatedShop": {
+          "bnr": "2654",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-altenmarkt-im-pongau-5541-obere-marktstrasse-54"
+        }
+      }
+    },
+    {
+      "id": 8552,
+      "title": "Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d)",
+      "state": "Salzburg",
+      "location": "5541 Altenmarkt",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 154747,
+        "name": "EH02-0653 Landgen.Ennstal-Landmarkt KG",
+        "orgType": "SPAR",
+        "address": "Obere Marktstraße 26, 5541 Altenmarkt",
+        "coordinates": [
+          47.3798996,
+          13.4204567
+        ],
+        "relatedShop": {
+          "bnr": "2653",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-altenmarkt-im-pongau-5541-obere-marktstrasse-26"
+        }
+      }
+    },
+    {
+      "id": 8548,
+      "title": "Regalbetreuung TANN (m/w/d) 20-38,5 Std./Wo",
+      "state": "Tirol",
+      "location": "6130 Schwaz",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 151504,
+        "name": "TANN-02-0714 Fil. Schwaz IM66",
+        "orgType": "SPAR",
+        "address": "Hermine-Berghofer-Straße 12, 6130 Schwaz",
+        "coordinates": [
+          47.3558435,
+          11.7133363
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8547,
+      "title": "Mitarbeiter Verkauf Backstube 20-38,5 Wochenstunden",
+      "state": "Oberösterreich",
+      "location": "Haid",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab Sofort",
+      "unit": {
+        "id": 155406,
+        "name": "MM06-500 Backstube",
+        "orgType": "Maximarkt",
+        "address": "Ikea-Platz 2, 4053 Haid",
+        "coordinates": [
+          48.1956739,
+          14.2466052
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8546,
+      "title": "Mitarbeiter Verkauf Lebensmittel  20-38,5 Wochenstunden",
+      "state": "Oberösterreich",
+      "location": "Haid",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab Sofort",
+      "unit": {
+        "id": 155085,
+        "name": "MM06-083  sonstige Lebensmittel",
+        "orgType": "Maximarkt",
+        "address": "Ikea-Platz 2, 4053 Haid",
+        "coordinates": [
+          48.1956739,
+          14.2466052
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8545,
+      "title": "Mitarbeiter Kassa (m/w/d) 30 Std./Wo - Graz, Zinzendorfgasse",
+      "state": "Steiermark",
+      "location": "8010 Graz",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 163069,
+        "name": "SM3-05-419 Graz, Zinzendorfgasse",
+        "orgType": "SPAR",
+        "address": "Zinzendorfgasse 34, 8010 Graz",
+        "coordinates": [
+          47.0758762,
+          15.4504479
+        ],
+        "relatedShop": {
+          "bnr": "5419",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-graz-8010-zinzendorfgasse-34"
+        }
+      }
+    },
+    {
+      "id": 8544,
+      "title": "Mitarbeiter Kassa 20-38,5 Wochenstunden",
+      "state": "Oberösterreich",
+      "location": "Haid",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab Sofort",
+      "unit": {
+        "id": 155411,
+        "name": "MM06-057 Kassa",
+        "orgType": "Maximarkt",
+        "address": "Ikea-Platz 2, 4053 Haid",
+        "coordinates": [
+          48.1956739,
+          14.2466052
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8542,
+      "title": "Mitarbeiter Kassa (m/w/d) 20-38,5 Std./Wo - SPAR Rama, Salzburg",
+      "state": "Salzburg",
+      "location": "5020 Salzburg",
+      "jobField": "Verkauf",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 417329,
+        "name": "SYS02-0666 Rama e.U.",
+        "orgType": "SPAR",
+        "address": "Linzergasse 17-19, 5020 Salzburg",
+        "coordinates": [
+          47.803007,
+          13.04617
+        ],
+        "relatedShop": {
+          "bnr": "2666",
+          "shopType": "SPAR Supermarkt",
+          "pageUrl": "https://www.spar.at/standorte/spar-salzburg-5020-linzergasse-17-19"
+        }
       }
     },
     {
@@ -9140,30 +9292,6 @@
           "bnr": "7518",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-kirchberg-am-wagram-3470-kremser-strasse-5"
-        }
-      }
-    },
-    {
-      "id": 8523,
-      "title": "Verkäufer Feinkost (m/w/d) 35 Std./Wo - 3830 Waidhofen, Brunnerstraße",
-      "state": "Niederösterreich",
-      "location": "3830 Waidhofen/Thaya, Brunnerstraße 20A",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150866,
-        "name": "SM3-04-604 Waidhofen, Brunnenstraße",
-        "orgType": "SPAR",
-        "address": "Brunnerstraße 20A, 3830 Waidhofen",
-        "coordinates": [
-          48.8121872,
-          15.2696704
-        ],
-        "relatedShop": {
-          "bnr": "4604",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-waidhofen-3830-brunnerstrasse-20-a"
         }
       }
     },
@@ -12148,30 +12276,6 @@
       }
     },
     {
-      "id": 8309,
-      "title": "Mitarbeiter Kassa inkl. Trockensortiment (m/w/d) 20-30 Std./Wo - Wundschuh",
-      "state": "Steiermark",
-      "location": "8142 Wundschuh",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161337,
-        "name": "SM3-05-391 Wundschuh",
-        "orgType": "SPAR",
-        "address": "Hauptstraße 4, 8142 Wundschuh",
-        "coordinates": [
-          46.9274763,
-          15.4521997
-        ],
-        "relatedShop": {
-          "bnr": "5391",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-wundschuh-8142-hauptstrasse-4"
-        }
-      }
-    },
-    {
       "id": 8308,
       "title": "Mitarbeiter Verkauf Feinkost Samstag (m/w/d) 6-9 Std./Wo",
       "state": "Oberösterreich",
@@ -13971,30 +14075,6 @@
       }
     },
     {
-      "id": 8170,
-      "title": "Samstagskraft Kassa (m/w/d) - Kalsdorf, Hauptstraße",
-      "state": "Steiermark",
-      "location": "8401 Kalsdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161315,
-        "name": "SM3-05-343 Kalsdorf",
-        "orgType": "SPAR",
-        "address": "Hauptstraße 42, 8401 Kalsdorf",
-        "coordinates": [
-          46.9722687,
-          15.4715073
-        ],
-        "relatedShop": {
-          "bnr": "5343",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-kalsdorf-8401-hauptstrasse-42"
-        }
-      }
-    },
-    {
       "id": 8169,
       "title": "Samstagskraft Verkauf (m/w/d) - Kalsdorf, Hauptstraße",
       "state": "Steiermark",
@@ -14345,31 +14425,6 @@
           "bnr": "7644",
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-harmannsdorf-2111-am-platzgraben-1"
-        }
-      }
-    },
-    {
-      "id": 8152,
-      "title": "Stellvertretende Filialleitung EUROSPAR (m/w/d) 38,5 Std./Wo - 1220 Wien, Staudlauerstraße",
-      "state": "Wien",
-      "location": "1220 Wien, Staudlauerstr.",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 154196,
-        "name": "ES2-04-677 Stadlauerstraße",
-        "orgType": "SPAR",
-        "address": "Staudlauerstraße 64, 1220 Wien",
-        "coordinates": [
-          48.2315651,
-          16.4591694
-        ],
-        "coordinateAddress": "Stadlauerstraße 64, 1220 Wien",
-        "relatedShop": {
-          "bnr": "4677",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-wien-1220-stadlauerstrasse-64"
         }
       }
     },
@@ -17841,27 +17896,6 @@
       }
     },
     {
-      "id": 7860,
-      "title": "Mitarbeiter Einkauf Trockensortiment/Frischware (m/w/d) 30-38,5 Std/Wo",
-      "state": "Kärnten",
-      "location": "9063 Maria Saal",
-      "jobField": "Verwaltung / Organisation / Management",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 153225,
-        "name": "ZN06-700 Sortimentsmanagement",
-        "orgType": "SPAR",
-        "address": "SPAR Straße 1, 9063 Maria Saal",
-        "coordinates": [
-          46.6860378,
-          14.3429158
-        ],
-        "type": "SPAR-Zentrale Maria Saal",
-        "relatedShop": null
-      }
-    },
-    {
       "id": 7856,
       "title": "Filialleitung SPAR (m/w/d) 38,5 Std./Wo",
       "state": [],
@@ -18387,30 +18421,6 @@
           "bnr": "3487",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-engerwitzdorf-4209-linzerberg-19"
-        }
-      }
-    },
-    {
-      "id": 7824,
-      "title": "Verkäufer Feinkost (m/w/d) 15 Std./Wo - Graz, Humboldtstraße",
-      "state": "Steiermark",
-      "location": "8010 Graz",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 157312,
-        "name": "SM3-05-630 Graz, Humboldtstraße",
-        "orgType": "SPAR",
-        "address": "Humboldtstrasse 37, 8010 Graz",
-        "coordinates": [
-          47.0803394,
-          15.4449764
-        ],
-        "relatedShop": {
-          "bnr": "5630",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-graz-8010-humboldtstrasse-370"
         }
       }
     },
@@ -25081,30 +25091,6 @@
       }
     },
     {
-      "id": 4656,
-      "title": "Verkäufer Feinkost (m/w/d) 20 Std./Wo - Markt Hartmannsdorf",
-      "state": "Steiermark",
-      "location": "8311 Markt Hartmannsdorf",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 152978,
-        "name": "SM3-05-671 Markt Hartmannsdorf",
-        "orgType": "SPAR",
-        "address": "Hauptstraße 222, 8311 Markt Hartmannsdorf",
-        "coordinates": [
-          47.0557103,
-          15.8355522
-        ],
-        "relatedShop": {
-          "bnr": "5671",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-markt-hartmannsdorf-8311-hauptstrasse-222"
-        }
-      }
-    },
-    {
       "id": 4625,
       "title": "Initiativbewerbung Produktion (m/w/d)",
       "state": "Tirol",
@@ -29498,6 +29484,26 @@
       }
     },
     {
+      "id": 8362,
+      "title": "Berufspraktikant Brand Development (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Ferial / Praktika",
+      "employmentType": "Vollzeit",
+      "start": "ab Februar 2027",
+      "unit": {
+        "id": 153632,
+        "name": "IZ308 Brand Development",
+        "orgType": "INTERSPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
+        ],
+        "relatedShop": null
+      }
+    },
+    {
       "id": 7368,
       "title": "Verkäufer Feinkost (m/w/d) 18 bis 30 Std./Wo - 1120 Wien, Schönbrunnerstraße",
       "state": "Wien",
@@ -30288,6 +30294,46 @@
           "shopType": "SPAR Supermarkt",
           "pageUrl": "https://www.spar.at/standorte/spar-uderns-6271-dorfstrasse-81"
         }
+      }
+    },
+    {
+      "id": 8486,
+      "title": "Real Estate Development Manager (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Vollzeit",
+      "start": "1. Quartal 2027",
+      "unit": {
+        "id": 165592,
+        "name": "Development",
+        "orgType": "SES / Shopping Center",
+        "address": "Söllheimerstraße 4, 5020 Salzburg",
+        "coordinates": [
+          47.8372723,
+          13.0625473
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 8473,
+      "title": "Projektleiter Technische Gebäudeausrüstung (m/w/d)",
+      "state": "Salzburg",
+      "location": "Söllheimer Straße 4, 5020 Salzburg",
+      "jobField": "Bau / Energie / Technik",
+      "employmentType": "Vollzeit",
+      "start": "1. Quartal 2027",
+      "unit": {
+        "id": 152997,
+        "name": "Construction",
+        "orgType": "SES / Shopping Center",
+        "address": "Söllheimerstraße 4, 5020 Salzburg",
+        "coordinates": [
+          47.8372723,
+          13.0625473
+        ],
+        "relatedShop": null
       }
     },
     {
@@ -37045,6 +37091,26 @@
       "title": "Lehrling Einzelhandel mit Schwerpunkt Feinkost (m/w/d)",
       "state": "Wien",
       "location": "Wien",
+      "jobField": "Lehrlinge",
+      "employmentType": "Vollzeit",
+      "start": "01.09.2027",
+      "unit": {
+        "id": 150776,
+        "name": "ZN04-380 Spar Akademie Wien",
+        "orgType": "SPAR",
+        "address": "Fleischmarkt 5, 1010 Wien",
+        "coordinates": [
+          48.2108628,
+          16.3761158
+        ],
+        "relatedShop": null
+      }
+    },
+    {
+      "id": 1563,
+      "title": "Retail Trainee (m/w/d) – dein Karrierestart nach der Matura",
+      "state": "Wien",
+      "location": "Wien oder Niederösterreich",
       "jobField": "Lehrlinge",
       "employmentType": "Vollzeit",
       "start": "01.09.2027",

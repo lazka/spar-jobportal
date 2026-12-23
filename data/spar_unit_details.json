@@ -4258,5 +4258,45 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "ICS430W Workplace Services",
     "orgType": "SPAR ICS"
+  },
+  "165692": {
+    "address": "Almteilweg 1, 6706 Bürs, Österreich",
+    "name": "ZIMBAPARK Office",
+    "orgType": "SES / Shopping Center"
+  },
+  "155406": {
+    "address": "Ikea-Platz 2, 4053 Haid, Österreich",
+    "name": "MM06-500 Backstube",
+    "orgType": "Maximarkt"
+  },
+  "155085": {
+    "address": "Ikea-Platz 2, 4053 Haid, Österreich",
+    "name": "MM06-083  sonstige Lebensmittel",
+    "orgType": "Maximarkt"
+  },
+  "163069": {
+    "address": "Zinzendorfgasse 34, 8010 Graz, Österreich",
+    "name": "SM3-05-419 Graz, Zinzendorfgasse",
+    "orgType": "SPAR"
+  },
+  "155411": {
+    "address": "Ikea-Platz 2, 4053 Haid, Österreich",
+    "name": "MM06-057 Kassa",
+    "orgType": "Maximarkt"
+  },
+  "153632": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "IZ308 Brand Development",
+    "orgType": "INTERSPAR"
+  },
+  "165592": {
+    "address": "Söllheimerstraße 4, 5020 Salzburg, Österreich",
+    "name": "Development",
+    "orgType": "SES / Shopping Center"
+  },
+  "152997": {
+    "address": "Söllheimerstraße 4, 5020 Salzburg, Österreich",
+    "name": "Construction",
+    "orgType": "SES / Shopping Center"
   }
 }

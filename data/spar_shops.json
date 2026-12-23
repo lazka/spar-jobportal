@@ -54206,7 +54206,7 @@
       "name": "SPAR Supermarkt  Linz, Hauptbahnhof",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Herr Wimberger",
+      "contact": "Herr Führer-Ogris",
       "phonenumber": "0732/661125",
       "faxnumber": "",
       "email": "",
@@ -69185,7 +69185,7 @@
       "name": "SPAR Supermarkt  Linz, Wildbergstraße",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Herr Führer-Ogris",
+      "contact": "Frau Staviana",
       "phonenumber": "0732/712030",
       "faxnumber": "0732/712030800",
       "email": "",
@@ -69855,7 +69855,7 @@
       "name": "SPAR Supermarkt  Steyr, Schillerstraße",
       "type": 2,
       "shopTypeName": "SPAR Supermarkt",
-      "contact": "Frau Secilmis",
+      "contact": "Frau Dangl",
       "phonenumber": "07252/43581",
       "faxnumber": "",
       "email": "",
@@ -89458,7 +89458,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 2,
       "provinceType": {
         "id": 5,
@@ -95031,44 +95031,44 @@
       "openhours": {
         "fri": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "23:59"
           }
         ],
         "mon": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "23:59"
           }
         ],
         "sat": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "23:59"
           }
         ],
         "sun": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "23:59"
           }
         ],
         "thu": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "20:00"
           }
         ],
         "tue": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "23:59"
           }
         ],
         "wed": [
           {
-            "open": "06:00",
-            "close": "22:00"
+            "open": "00:00",
+            "close": "23:59"
           }
         ]
       },
@@ -112076,7 +112076,12 @@
             "close": "18:00"
           }
         ],
-        "sat": [],
+        "sat": [
+          {
+            "open": "14:00",
+            "close": "18:00"
+          }
+        ],
         "sun": [],
         "thu": [
           {
@@ -125010,7 +125015,7 @@
         "mon": [
           {
             "open": "07:00",
-            "close": "19:00"
+            "close": "18:00"
           }
         ],
         "sat": [],
@@ -127036,7 +127041,7 @@
         "sun": [],
         "thu": [
           {
-            "open": "07:15",
+            "open": "07:00",
             "close": "12:00"
           }
         ],
@@ -127900,7 +127905,7 @@
         "sun": [],
         "thu": [
           {
-            "open": "07:15",
+            "open": "07:00",
             "close": "12:30"
           }
         ],
@@ -129032,14 +129037,24 @@
         }
       },
       "openhours": {
-        "fri": [],
+        "fri": [
+          {
+            "open": "07:30",
+            "close": "20:00"
+          }
+        ],
         "mon": [
           {
             "open": "07:30",
             "close": "20:00"
           }
         ],
-        "sat": [],
+        "sat": [
+          {
+            "open": "07:30",
+            "close": "20:00"
+          }
+        ],
         "sun": [
           {
             "open": "07:30",
@@ -129049,7 +129064,7 @@
         "thu": [
           {
             "open": "07:30",
-            "close": "13:00"
+            "close": "20:00"
           }
         ],
         "tue": [
@@ -129111,14 +129126,24 @@
         }
       },
       "openhours": {
-        "fri": [],
+        "fri": [
+          {
+            "open": "07:30",
+            "close": "20:00"
+          }
+        ],
         "mon": [
           {
             "open": "07:30",
             "close": "20:00"
           }
         ],
-        "sat": [],
+        "sat": [
+          {
+            "open": "07:30",
+            "close": "20:00"
+          }
+        ],
         "sun": [
           {
             "open": "07:30",
@@ -152006,8 +152031,20 @@
           "name": "Rollstuhlgerecht"
         },
         {
+          "icon": "creditcardEC",
+          "name": "EC/Kreditkarte"
+        },
+        {
           "icon": "convenience",
           "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "breadSelfService",
+          "name": "Brot in Selbstbedienung"
         },
         {
           "icon": "veganProducts",
@@ -152080,12 +152117,36 @@
           "name": "Rollstuhlgerecht"
         },
         {
+          "icon": "convenience",
+          "name": "Verzehrfertige Snacks"
+        },
+        {
+          "icon": "flowers",
+          "name": "Blumen"
+        },
+        {
+          "icon": "breadSelfService",
+          "name": "Brot in Selbstbedienung"
+        },
+        {
           "icon": "veganProducts",
           "name": "Vegane Produkte"
         },
         {
           "icon": "coffeeToGo",
           "name": "Coffee to go"
+        },
+        {
+          "icon": "lottery",
+          "name": "Lotto/Toto"
+        },
+        {
+          "icon": "snackaway",
+          "name": "Snackaway Bestellung (App)"
+        },
+        {
+          "icon": "tobaccos",
+          "name": "Tabakverkauf"
         }
       ],
       "pwIsSelectable": false,
@@ -154705,10 +154766,6 @@
         "mon": [
           {
             "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "15:00",
             "close": "18:00"
           }
         ],
@@ -154733,10 +154790,6 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "15:00",
             "close": "18:00"
           }
         ],

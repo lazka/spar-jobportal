@@ -20831,5 +20831,33 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "zinzendorfgasse 34, 8010 graz, österreich": {
+    "status": "matched",
+    "query": "Zinzendorfgasse 34, 8010 Graz, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-23T06:54:16.341547+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.0758762,
+    "longitude": 15.4504479,
+    "displayName": "Spar, 34, Zinzendorfgasse, Univiertel, Katastralgemeinde Geidorf, Geidorf, Graz, Steiermark, 8010, Österreich",
+    "osmType": "way",
+    "osmId": 202527243,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "34",
+      "road": "Zinzendorfgasse",
+      "neighbourhood": "Univiertel",
+      "suburb": "Geidorf",
+      "city": "Graz",
+      "state": "Steiermark",
+      "ISO3166-2-lvl4": "AT-6",
+      "postcode": "8010",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
