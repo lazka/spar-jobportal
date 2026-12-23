@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T06:54:30+00:00",
+  "lastUpdated": "2026-12-23T07:15:59+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -8770,6 +8770,50 @@
       }
     },
     {
+      "id": 8556,
+      "title": "Kaffeebar Mitarbeiter (m/w/d), 30 - 40 Std./Woche, IM73G",
+      "state": "Wien",
+      "location": "Jörgerstraße, 24, 1170, Wien, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit/Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 160050,
+        "name": "IM73-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Jörgerstraße 24, 1170 Wien",
+        "coordinates": [
+          48.2178419,
+          16.338124
+        ],
+        "relatedShop": {
+          "bnr": "8731",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-wien-1170-joergerstrasse-24"
+        }
+      }
+    },
+    {
+      "id": 8537,
+      "title": "Experte InStore Logistik (m/w/d)",
+      "state": "Salzburg",
+      "location": "Salzburg",
+      "jobField": "Verwaltung / Organisation / Management",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 153203,
+        "name": "IM300N Verkaufsleiter national",
+        "orgType": "INTERSPAR",
+        "address": "Europastraße 3, 5015 Salzburg",
+        "coordinates": [
+          47.8163963,
+          13.0049083
+        ],
+        "relatedShop": null
+      }
+    },
+    {
       "id": 8557,
       "title": "Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d)",
       "state": "Salzburg",
@@ -10203,30 +10247,6 @@
       "location": "Niederhofstraße, 23, 1120, Wien, Österreich",
       "jobField": "Verkauf",
       "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 159734,
-        "name": "IM33 Wien, 12.Bez, Niederhofstr.",
-        "orgType": "INTERSPAR",
-        "address": "Niederhofstraße 23, 1120 Wien",
-        "coordinates": [
-          48.1810764,
-          16.3317155
-        ],
-        "relatedShop": {
-          "bnr": "8330",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-meidling-wien-1120-niederhofstrasse-23"
-        }
-      }
-    },
-    {
-      "id": 8452,
-      "title": "Mitarbeiter Frischdienst (m/w/d), 20 Std./Woche, IM33",
-      "state": "Wien",
-      "location": "Niederhofstraße, 23, 1120, Wien, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
       "start": "ab sofort",
       "unit": {
         "id": 159734,
@@ -17441,30 +17461,6 @@
     {
       "id": 7905,
       "title": "Stv. Bereichsleiter Lebensmittel/Trockensortiment (m/w/d), 30 - 38,5 Std./Woche, IM40",
-      "state": "Wien",
-      "location": "Am Hauptbahnhof, 1, 1100, Wien, Österreich",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 162553,
-        "name": "IM40 Wien, HBF",
-        "orgType": "INTERSPAR",
-        "address": "Am Hauptbahnhof 1, 1100 Wien",
-        "coordinates": [
-          48.1850489,
-          16.3778332
-        ],
-        "relatedShop": {
-          "bnr": "8400",
-          "shopType": "INTERSPAR",
-          "pageUrl": "https://www.spar.at/standorte/interspar-hauptbahnhof-wien-1100-am-hauptbahnhof-ug1-121-1"
-        }
-      }
-    },
-    {
-      "id": 7904,
-      "title": "Mitarbeiter Wein (m/w/d), 30 - 38,5 Std./Woche, IM40",
       "state": "Wien",
       "location": "Am Hauptbahnhof, 1, 1100, Wien, Österreich",
       "jobField": "Verkauf",

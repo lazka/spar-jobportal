@@ -4298,5 +4298,15 @@
     "address": "Söllheimerstraße 4, 5020 Salzburg, Österreich",
     "name": "Construction",
     "orgType": "SES / Shopping Center"
+  },
+  "160050": {
+    "address": "Jörgerstraße 24, 1170 Wien, Österreich",
+    "name": "IM73-100 Restaurant",
+    "orgType": "INTERSPAR"
+  },
+  "153203": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "IM300N Verkaufsleiter national",
+    "orgType": "INTERSPAR"
   }
 }
