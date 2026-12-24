@@ -1,4 +1,11 @@
 {
+  "1050893": {
+    "address": "Halbenrain 15, 8492 Halbenrain",
+    "latitude": 46.721994,
+    "longitude": 15.9472213,
+    "source": "Team Styria store directory: https://www.teamstyria.at/kontakt#standorte; © OpenStreetMap contributors: https://www.openstreetmap.org/way/133825082",
+    "note": "SPAR job 8575 names the new Halbenrain 15 store in its title, but its Ort field points to the separate EUROSPAR in Bad Radkersburg. Team Styria confirms its SPAR Halbenrain site at house number 15. The pin is centered on that building, still mapped as Kaufhaus Wallner."
+  },
   "161116": {
     "latitude": 48.200703,
     "longitude": 16.397596,

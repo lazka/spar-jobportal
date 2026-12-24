@@ -20888,5 +20888,12 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "halbenrainstrasse 12, 8490 bad radkersburg, österreich": {
+    "status": "not_found",
+    "query": "Halbenrainstraße 12, 8490 Bad Radkersburg, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-24T11:52:24.854631+00:00",
+    "attribution": "© OpenStreetMap contributors"
   }
 }
