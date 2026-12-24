@@ -4308,5 +4308,20 @@
     "address": "Europastraße 3, 5015 Salzburg, Österreich",
     "name": "IM300N Verkaufsleiter national",
     "orgType": "INTERSPAR"
+  },
+  "151334": {
+    "address": "Staudlauerstraße 64, 1220 Wien, Österreich",
+    "name": "ZN 4-677 FK",
+    "orgType": "SPAR"
+  },
+  "161278": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "HZ262V Versicherung/SPAR-VD",
+    "orgType": "SPAR Versicherungsdienst"
+  },
+  "155080": {
+    "address": "Kremser Str. 85, 3508 Paudorf, Österreich",
+    "name": "SM3-04-777 Paudorf",
+    "orgType": "SPAR"
   }
 }

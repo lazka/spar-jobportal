@@ -50609,7 +50609,11 @@
         ],
         "wed": [
           {
-            "open": "06:30",
+            "open": "07:00",
+            "close": "12:00"
+          },
+          {
+            "open": "14:00",
             "close": "18:30"
           }
         ]
@@ -72642,7 +72646,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 3,
@@ -112290,7 +112294,12 @@
           }
         ],
         "sat": [],
-        "sun": [],
+        "sun": [
+          {
+            "open": "08:00",
+            "close": "12:00"
+          }
+        ],
         "thu": [
           {
             "open": "06:15",
@@ -123181,13 +123190,48 @@
         }
       },
       "openhours": {
-        "fri": [],
-        "mon": [],
-        "sat": [],
-        "sun": [],
-        "thu": [],
-        "tue": [],
-        "wed": []
+        "fri": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "mon": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "sat": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "sun": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "thu": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "tue": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ],
+        "wed": [
+          {
+            "open": "00:00",
+            "close": "24:00"
+          }
+        ]
       },
       "partyService": false,
       "features": [
@@ -125029,7 +125073,7 @@
         "tue": [
           {
             "open": "07:00",
-            "close": "19:00"
+            "close": "18:00"
           }
         ],
         "wed": [
@@ -135962,7 +136006,7 @@
         "wed": [
           {
             "open": "06:50",
-            "close": "21:00"
+            "close": "19:00"
           }
         ]
       },

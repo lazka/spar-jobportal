@@ -787,7 +787,17 @@
   },
   "154196": {
     "address": "Stadlauerstraße 64, 1220 Wien",
-    "note": "SPAR store catalogue shop 4677 confirms Stadlauerstraße 64. The job portal misspells the street as Staudlauerstraße."
+    "latitude": 48.2314646,
+    "longitude": 16.4584181,
+    "source": "© OpenStreetMap contributors: https://www.openstreetmap.org/node/8324040759; SPAR shop 4677: https://www.spar.at/standorte/eurospar-wien-1220-stadlauerstrasse-64",
+    "note": "The address-only Nominatim match is for the retail building; the mapped EUROSPAR pin is store-specific. The job portal misspells the street as Staudlauerstraße."
+  },
+  "151334": {
+    "address": "Stadlauerstraße 64, 1220 Wien",
+    "latitude": 48.2314646,
+    "longitude": 16.4584181,
+    "source": "© OpenStreetMap contributors: https://www.openstreetmap.org/node/8324040759; SPAR shop 4677: https://www.spar.at/standorte/eurospar-wien-1220-stadlauerstrasse-64",
+    "note": "SPAR job 8559 for unit ZN 4-677 FK misspells the site address as Staudlauerstraße. Unit 151334 shares the EUROSPAR site with unit 154196."
   },
   "160390": {
     "latitude": 47.52044,

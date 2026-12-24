@@ -20859,5 +20859,34 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "kremser str. 85, 3508 paudorf, österreich": {
+    "status": "matched",
+    "query": "Kremser Str. 85, 3508 Paudorf, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-24T07:54:13.708549+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.3517272,
+    "longitude": 15.6213277,
+    "displayName": "Spar, 85, Kremserstraße, Katastralgemeinde Paudorf, Paudorf, Bezirk Krems, Niederösterreich, 3508, Österreich",
+    "osmType": "way",
+    "osmId": 28248348,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar",
+      "house_number": "85",
+      "road": "Kremserstraße",
+      "suburb": "Katastralgemeinde Paudorf",
+      "village": "Paudorf",
+      "city": "Paudorf",
+      "county": "Bezirk Krems",
+      "state": "Niederösterreich",
+      "ISO3166-2-lvl4": "AT-3",
+      "postcode": "3508",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
