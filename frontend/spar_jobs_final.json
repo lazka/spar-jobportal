@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T11:53:14+00:00",
+  "lastUpdated": "2026-12-28T07:09:51+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -8626,54 +8626,6 @@
         ],
         "type": "SES Spar European Shopping Centers",
         "relatedShop": null
-      }
-    },
-    {
-      "id": 7448,
-      "title": "Verkäufer Feinkost (m/w/d) 15-30 Std./Wo",
-      "state": [],
-      "location": "EUROSPAR 4730 Waizenkirchen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "absofort",
-      "unit": {
-        "id": 155525,
-        "name": "ES1-03-525 ES Waizenkirchen",
-        "orgType": "SPAR",
-        "address": "Stelzhamerstr 1, 4730 Waizenkirchen",
-        "coordinates": [
-          48.3327445,
-          13.8500193
-        ],
-        "relatedShop": {
-          "bnr": "3525",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-waizenkirchen-4730-stelzhamerstrasse-1"
-        }
-      }
-    },
-    {
-      "id": 7369,
-      "title": "Verkäufer Trockensortiment (m/w/d) 15-38,5 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "SPAR-Supermarkt 4880 St. Georgen/Attergau; Attergauerstraße",
-      "jobField": "Verkauf",
-      "employmentType": "Vollzeit/Teilzeit",
-      "start": "absofort",
-      "unit": {
-        "id": 150483,
-        "name": "SM2-03-639 SM St. Georgen im Attergau",
-        "orgType": "SPAR",
-        "address": "Attergaustraße 57, 4880 St. Georgen im Attergau",
-        "coordinates": [
-          47.9348265,
-          13.4872785
-        ],
-        "relatedShop": {
-          "bnr": "3639",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-st-georgen-i-a-4880-attergaustrasse-57"
-        }
       }
     },
     {
@@ -20439,30 +20391,6 @@
       }
     },
     {
-      "id": 7449,
-      "title": "Verkäufer Feinkost (m/w/d) 10-15 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4730 Waizenkirchen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 155525,
-        "name": "ES1-03-525 ES Waizenkirchen",
-        "orgType": "SPAR",
-        "address": "Stelzhamerstr 1, 4730 Waizenkirchen",
-        "coordinates": [
-          48.3327445,
-          13.8500193
-        ],
-        "relatedShop": {
-          "bnr": "3525",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-waizenkirchen-4730-stelzhamerstrasse-1"
-        }
-      }
-    },
-    {
       "id": 7431,
       "title": "Mitarbeiter Poststelle (m/w/d)",
       "state": "Salzburg",
@@ -20629,30 +20557,6 @@
       }
     },
     {
-      "id": 7376,
-      "title": "Mitarbeiter Kassa (m/w/d) 15-20 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "SPAR-Supermarkt 4594 Grünburg",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161252,
-        "name": "SM2-03-769 Grünburg",
-        "orgType": "SPAR",
-        "address": "Hauptstraße 23, 4594 Grünburg",
-        "coordinates": [
-          47.9710629,
-          14.2635705
-        ],
-        "relatedShop": {
-          "bnr": "3769",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-gruenburg-4594-hauptstrasse-23"
-        }
-      }
-    },
-    {
       "id": 7258,
       "title": "Test Engineer – Retail ERP Plattform (m/w/d)",
       "state": "Kärnten, Salzburg, Wien",
@@ -20670,27 +20574,6 @@
           13.0049083
         ],
         "type": "SPAR ICS",
-        "relatedShop": null
-      }
-    },
-    {
-      "id": 5751,
-      "title": "Betriebstechniker (m/w/d) - REGIO Kaffeerösterei Marchtrenk",
-      "state": "Oberösterreich",
-      "location": "REGIO-Kaffeerösterei 4614 Marchtrenk",
-      "jobField": "Verwaltung / Organisation / Management",
-      "employmentType": "Vollzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150864,
-        "name": "REG420 Rösterei",
-        "orgType": "SPAR",
-        "address": "Sparstrasse 1, 4614 Marchtrenk",
-        "coordinates": [
-          48.1905477,
-          14.091532
-        ],
-        "type": "SPAR Logistikzentrum Marchtrenk",
         "relatedShop": null
       }
     },
@@ -20915,150 +20798,6 @@
           "bnr": "6420",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-klagenfurt-9020-villacher-strasse-171"
-        }
-      }
-    },
-    {
-      "id": 7264,
-      "title": "Verkäufer Trockensortiment (m/w/d) 15-25 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4600 Thalheim bei Wels, Rodlbergstraße",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161194,
-        "name": "ES1-03-377 Wels, Thalheim",
-        "orgType": "SPAR",
-        "address": "Rodlbergstraße 26, 4600 Wels Thalheim",
-        "coordinates": [
-          48.1527422,
-          14.0333355
-        ],
-        "relatedShop": {
-          "bnr": "3377",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-wels-4600-pb-rodlbergerstrasse-26"
-        }
-      }
-    },
-    {
-      "id": 7263,
-      "title": "Mitarbeiter Kassa (m/w/d) 15-25 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4690 Schwanenstadt",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161178,
-        "name": "ES3-03-353 Schwanenstadt",
-        "orgType": "SPAR",
-        "address": "Salzburger Straße 27, 4690 Schwanenstadt",
-        "coordinates": [
-          48.0481567,
-          13.763552
-        ],
-        "relatedShop": {
-          "bnr": "3353",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-schwanenstadt-4690-salzburger-strasse-27"
-        }
-      }
-    },
-    {
-      "id": 7262,
-      "title": "Verkäufer Trockensortiment (m/w/d) 10-20 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "EUROSPAR 4690 Schwanenstadt",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 161178,
-        "name": "ES3-03-353 Schwanenstadt",
-        "orgType": "SPAR",
-        "address": "Salzburger Straße 27, 4690 Schwanenstadt",
-        "coordinates": [
-          48.0481567,
-          13.763552
-        ],
-        "relatedShop": {
-          "bnr": "3353",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-schwanenstadt-4690-salzburger-strasse-27"
-        }
-      }
-    },
-    {
-      "id": 7261,
-      "title": "Mitarbeiter Feinkost - Jause & Snacks (m/w/d) 10-20 Std./Wo",
-      "state": "Oberösterreich, Salzburg",
-      "location": "EUROSPAR 5204 Straßwalchen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150566,
-        "name": "ES1-03-348 Straßwalchen",
-        "orgType": "SPAR",
-        "address": "Andreas Thalhammer Str. 22, 5204 Straßwalchen",
-        "coordinates": [
-          47.9769707,
-          13.2582615
-        ],
-        "relatedShop": {
-          "bnr": "3348",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-strasswalchen-5204-andreas-thalhammer-str-22"
-        }
-      }
-    },
-    {
-      "id": 7260,
-      "title": "Verkäufer Feinkost (m/w/d) 15-30 Std./Wo",
-      "state": "Oberösterreich, Salzburg",
-      "location": "EUROSPAR 5204 Straßwalchen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150566,
-        "name": "ES1-03-348 Straßwalchen",
-        "orgType": "SPAR",
-        "address": "Andreas Thalhammer Str. 22, 5204 Straßwalchen",
-        "coordinates": [
-          47.9769707,
-          13.2582615
-        ],
-        "relatedShop": {
-          "bnr": "3348",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-strasswalchen-5204-andreas-thalhammer-str-22"
-        }
-      }
-    },
-    {
-      "id": 7259,
-      "title": "Verkäufer Feinkost Samstag (m/w/d) 6 Std./Wo",
-      "state": "Oberösterreich, Salzburg",
-      "location": "EUROSPAR 5204 Straßwalchen",
-      "jobField": "Verkauf",
-      "employmentType": "Geringfügig",
-      "start": "ab sofort",
-      "unit": {
-        "id": 150566,
-        "name": "ES1-03-348 Straßwalchen",
-        "orgType": "SPAR",
-        "address": "Andreas Thalhammer Str. 22, 5204 Straßwalchen",
-        "coordinates": [
-          47.9769707,
-          13.2582615
-        ],
-        "relatedShop": {
-          "bnr": "3348",
-          "shopType": "EUROSPAR",
-          "pageUrl": "https://www.spar.at/standorte/eurospar-strasswalchen-5204-andreas-thalhammer-str-22"
         }
       }
     },
