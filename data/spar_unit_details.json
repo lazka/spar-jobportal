@@ -4328,5 +4328,20 @@
     "address": "Halbenrainstraße 12, 8490 Bad Radkersburg, Österreich",
     "name": "EH05-0589 Team Styria Werkstätten GmbH",
     "orgType": "SPAR"
+  },
+  "153091": {
+    "address": "Guglgasse 6/A-Top 6-12, 1110 Wien, Österreich",
+    "name": "GM-04-161 Wien, 11. Bez., Gugelgasse",
+    "orgType": "SPAR"
+  },
+  "150870": {
+    "address": "Anton Sattlergasse 115A, 1220 Wien, Österreich",
+    "name": "SM3-04-251 Wien, 22.Bez, A. Sattler G.",
+    "orgType": "SPAR"
+  },
+  "150658": {
+    "address": "Wiener Straße 14-16, 2700 Wr. Neustadt, Österreich",
+    "name": "GM-04-882 Wr. Neustadt, Wiener Str.",
+    "orgType": "SPAR"
   }
 }

@@ -20895,5 +20895,39 @@
     "provider": "Nominatim",
     "checkedAtUtc": "2026-12-24T11:52:24.854631+00:00",
     "attribution": "© OpenStreetMap contributors"
+  },
+  "guglgasse 6/a-top 6-12, 1110 wien, österreich": {
+    "status": "matched",
+    "query": "Guglgasse 6/A-Top 6-12, 1110 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-28T12:04:25.424737+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.1850756,
+    "longitude": 16.4187257,
+    "displayName": "Spar Gourmet, 6, Guglgasse, Erdberg, Katastralgemeinde Simmering, Simmering, Wien, 1110, Österreich",
+    "osmType": "node",
+    "osmId": 1618097106,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Spar Gourmet",
+      "house_number": "6",
+      "road": "Guglgasse",
+      "suburb": "Erdberg",
+      "city_district": "Simmering",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1110",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "anton sattlergasse 115a, 1220 wien, österreich": {
+    "status": "not_found",
+    "query": "Anton Sattlergasse 115A, 1220 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-28T12:04:40.304344+00:00",
+    "attribution": "© OpenStreetMap contributors"
   }
 }

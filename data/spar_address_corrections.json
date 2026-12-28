@@ -1,4 +1,10 @@
 {
+  "150870": {
+    "latitude": 48.2536839,
+    "longitude": 16.4416986,
+    "source": "© OpenStreetMap contributors: https://www.openstreetmap.org/node/958868110; SPAR store page, shop 4251: https://www.spar.at/standorte/spar-wien-1220-anton-sattler-gasse-115-a",
+    "note": "Job 8566 and the official store page confirm Anton Sattlergasse 115A, 1220 Wien. The original Nominatim query found no match; the hyphenated address returns several businesses at 115A. Use the mapped SPAR supermarket."
+  },
   "1050893": {
     "address": "Halbenrain 15, 8492 Halbenrain",
     "latitude": 46.721994,
