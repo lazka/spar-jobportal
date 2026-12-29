@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T11:29:09+00:00",
+  "lastUpdated": "2026-12-29T15:04:17+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -1235,7 +1235,7 @@
     },
     {
       "id": 8286,
-      "title": "Lehrling - Einkauf (m/w/d)",
+      "title": "Lehrling Einkauf (m/w/d)",
       "state": "Salzburg",
       "location": "Salzburg",
       "jobField": "Lehrlinge",
@@ -3125,6 +3125,31 @@
           "bnr": "5369",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/spar-leoben-8700-hauptplatz-19"
+        }
+      }
+    },
+    {
+      "id": 8615,
+      "title": "Verkäufer Feinkost (m/w/d) 20 Std./Wo - Kapfenberg, Wienerstraße",
+      "state": "Steiermark",
+      "location": "8605 Kapfenberg",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "nach Vereinbarung",
+      "unit": {
+        "id": 162313,
+        "name": "SM2-05-405 Kapfenberg Wienerstr.",
+        "orgType": "SPAR",
+        "address": "Wienerstraße 49, 8605 Kapfenberg",
+        "coordinates": [
+          47.4455722,
+          15.2951801
+        ],
+        "coordinateAddress": "Wiener Straße 49, 8605 Kapfenberg",
+        "relatedShop": {
+          "bnr": "5405",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-kapfenberg-8605-wiener-strasse-49"
         }
       }
     },

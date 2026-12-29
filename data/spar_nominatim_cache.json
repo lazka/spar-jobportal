@@ -20929,5 +20929,41 @@
     "provider": "Nominatim",
     "checkedAtUtc": "2026-12-28T12:04:40.304344+00:00",
     "attribution": "© OpenStreetMap contributors"
+  },
+  "wienerstrasse 49, 8605 kapfenberg, österreich": {
+    "status": "not_found",
+    "query": "Wienerstraße 49, 8605 Kapfenberg, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-29T15:04:03.983702+00:00",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "wiener strasse 49, 8605 kapfenberg": {
+    "status": "matched",
+    "query": "Wiener Straße 49, 8605 Kapfenberg",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-29T15:04:17.346391+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 47.4455722,
+    "longitude": 15.2951801,
+    "displayName": "Eurospar, 49, Wiener Straße, Mürzbogen, Katastralgemeinde Kapfenberg, Pötschen, Kapfenberg, Bezirk Bruck-Mürzzuschlag, Steiermark, 8605, Österreich",
+    "osmType": "way",
+    "osmId": 230116504,
+    "category": "shop",
+    "type": "supermarket",
+    "address": {
+      "shop": "Eurospar",
+      "house_number": "49",
+      "road": "Wiener Straße",
+      "suburb": "Mürzbogen",
+      "village": "Pötschen",
+      "town": "Kapfenberg",
+      "county": "Bezirk Bruck-Mürzzuschlag",
+      "state": "Steiermark",
+      "ISO3166-2-lvl4": "AT-6",
+      "postcode": "8605",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }

@@ -1,4 +1,9 @@
 {
+  "162313": {
+    "address": "Wiener Straße 49, 8605 Kapfenberg",
+    "source": "SPAR store page, shop 5405: https://www.spar.at/standorte/eurospar-kapfenberg-8605-wiener-strasse-49; © OpenStreetMap contributors: https://www.openstreetmap.org/way/230116504",
+    "note": "Job 8615 lists Wienerstraße 49. SPAR's store page confirms Wiener Straße 49, and the spaced spelling locates the mapped EUROSPAR supermarket."
+  },
   "150870": {
     "latitude": 48.2536839,
     "longitude": 16.4416986,
