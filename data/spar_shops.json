@@ -53169,17 +53169,13 @@
         "mon": [
           {
             "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "14:30",
             "close": "18:00"
           }
         ],
         "sat": [
           {
             "open": "07:30",
-            "close": "12:30"
+            "close": "18:00"
           }
         ],
         "sun": [],
@@ -53192,20 +53188,12 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "14:30",
             "close": "18:00"
           }
         ],
         "wed": [
           {
             "open": "07:30",
-            "close": "12:30"
-          },
-          {
-            "open": "14:30",
             "close": "18:00"
           }
         ]
@@ -88278,8 +88266,8 @@
         "post": "5020",
         "city": "Salzburg",
         "geo": {
-          "lat": 13.0609639,
-          "lon": 47.8071049
+          "lat": 47.80674,
+          "lon": 13.031153
         }
       },
       "openhours": {
@@ -90231,12 +90219,7 @@
             "close": "18:00"
           }
         ],
-        "sun": [
-          {
-            "open": "14:00",
-            "close": "18:00"
-          }
-        ],
+        "sun": [],
         "thu": [
           {
             "open": "06:50",
@@ -90332,12 +90315,7 @@
             "close": "18:00"
           }
         ],
-        "sun": [
-          {
-            "open": "14:00",
-            "close": "18:00"
-          }
-        ],
+        "sun": [],
         "thu": [
           {
             "open": "06:50",
@@ -90437,12 +90415,7 @@
             "close": "18:00"
           }
         ],
-        "sun": [
-          {
-            "open": "14:00",
-            "close": "18:00"
-          }
-        ],
+        "sun": [],
         "thu": [
           {
             "open": "06:50",
@@ -91323,12 +91296,7 @@
             "close": "18:00"
           }
         ],
-        "sun": [
-          {
-            "open": "16:00",
-            "close": "18:00"
-          }
-        ],
+        "sun": [],
         "thu": [
           {
             "open": "06:40",
@@ -105613,12 +105581,7 @@
             "close": "18:00"
           }
         ],
-        "sun": [
-          {
-            "open": "08:00",
-            "close": "14:00"
-          }
-        ],
+        "sun": [],
         "thu": [
           {
             "open": "06:30",
@@ -109915,12 +109878,12 @@
       "faxnumber": "",
       "email": "",
       "location": {
-        "address": "Nauders 561",
+        "address": "Bundesstraße 561",
         "post": "6543",
         "city": "Nauders",
         "geo": {
-          "lat": 46.887422,
-          "lon": 10.501607
+          "lat": 46.887472,
+          "lon": 10.501604
         }
       },
       "openhours": {
@@ -120769,8 +120732,8 @@
         "post": "6952",
         "city": "Hittisau",
         "geo": {
-          "lat": 0,
-          "lon": 0
+          "lat": 47.458017,
+          "lon": 9.960438
         }
       },
       "openhours": {
@@ -124610,8 +124573,8 @@
         "sun": [],
         "thu": [
           {
-            "open": "06:30",
-            "close": "15:00"
+            "open": "08:00",
+            "close": "13:00"
           }
         ],
         "tue": [
@@ -133650,7 +133613,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -145931,7 +145894,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -146631,7 +146594,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -155639,7 +155602,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 8,
@@ -159942,7 +159905,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 9,
@@ -160613,7 +160576,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 9,
@@ -160996,7 +160959,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 9,
@@ -162434,7 +162397,7 @@
       "pwShowAvailabilities": false,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 2,
       "provinceType": {
         "id": 9,

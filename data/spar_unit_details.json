@@ -4343,5 +4343,15 @@
     "address": "Wiener Straße 14-16, 2700 Wr. Neustadt, Österreich",
     "name": "GM-04-882 Wr. Neustadt, Wiener Str.",
     "orgType": "SPAR"
+  },
+  "161036": {
+    "address": "Kaplanstraße 6, 2020 Hollabrunn, Österreich",
+    "name": "IM58-100 Restaurant",
+    "orgType": "INTERSPAR"
+  },
+  "150699": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "HZ372 Importmanagement & Rohwarenvered.",
+    "orgType": "SPAR"
   }
 }
