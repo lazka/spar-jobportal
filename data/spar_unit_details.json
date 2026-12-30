@@ -4358,5 +4358,10 @@
     "address": "Wienerstraße 49, 8605 Kapfenberg, Österreich",
     "name": "SM2-05-405 Kapfenberg Wienerstr.",
     "orgType": "SPAR"
+  },
+  "159770": {
+    "address": "Lazarettgürtel 55, 8020 Graz, Österreich",
+    "name": "IM44-100 Restaurant",
+    "orgType": "INTERSPAR"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T15:04:17+00:00",
+  "lastUpdated": "2026-12-30T08:31:32+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -8747,10 +8747,58 @@
       }
     },
     {
-      "id": 8612,
-      "title": "Mitarbeiter Wein (m/w/d), 38,5 Std./Woche",
+      "id": 8616,
+      "title": "Mitarbeiter Obst & Gemüse (m/w/d), 20 Std./Woche, IM31",
       "state": "Wien",
-      "location": "Raum Wien",
+      "location": "Franz-Jonas-Platz, 6, 1210, Wien, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159735,
+        "name": "IM31 Wien, 21.Bez, Franz-Jonas-Pl.",
+        "orgType": "INTERSPAR",
+        "address": "Franz-Jonas-Platz 6, 1210 Wien",
+        "coordinates": [
+          48.2574495,
+          16.3985259
+        ],
+        "relatedShop": {
+          "bnr": "8310",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-wien-floridsdorf-1210-franz-jonas-platz-6"
+        }
+      }
+    },
+    {
+      "id": 8614,
+      "title": "Mitarbeiter Frischdienst (m/w/d), 20 - 30 Std./Woche, IM72",
+      "state": "Niederösterreich, Wien",
+      "location": "Landwehrstraße, 6, 1110, Wien, Österreich",
+      "jobField": "Verkauf",
+      "employmentType": "Teilzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159738,
+        "name": "IM72 Wien, 11.Bez, Landwehrstr.",
+        "orgType": "INTERSPAR",
+        "address": "Landwehrstraße 6, 1110 Wien",
+        "coordinates": [
+          48.1689575,
+          16.4727868
+        ],
+        "relatedShop": {
+          "bnr": "8720",
+          "shopType": "INTERSPAR",
+          "pageUrl": "https://www.spar.at/standorte/interspar-simmering-wien-1110-landwehrstrasse-6"
+        }
+      }
+    },
+    {
+      "id": 8612,
+      "title": "Mitarbeiter Wein (m/w/d), 38,5 Std./Woche, IM20",
+      "state": "Wien",
+      "location": "Schottengasse, 6-8, 1010, Wien, Österreich",
       "jobField": "Verkauf",
       "employmentType": "Vollzeit",
       "start": "ab sofort",
@@ -8767,6 +8815,54 @@
           "bnr": "8200",
           "shopType": "INTERSPAR",
           "pageUrl": "https://www.spar.at/standorte/interspar-hypermarkt-wien-1010-schottengasse-6-8"
+        }
+      }
+    },
+    {
+      "id": 8608,
+      "title": "Restaurantleiter mit Schwerpunkt Küche (m/w/d), 40 Std./Woche, IM64G",
+      "state": "Steiermark",
+      "location": "Zeltenschlagstraße, 2, 8700, Leoben, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 151952,
+        "name": "IM64-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Zeltenschlagstraße 2, 8700 Leoben",
+        "coordinates": [
+          47.3789994,
+          15.0886908
+        ],
+        "relatedShop": {
+          "bnr": "8641",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-leoben-8700-zeltenschlagstrasse-2"
+        }
+      }
+    },
+    {
+      "id": 8607,
+      "title": "Koch (m/w/d), 40 Std./Woche, IM44G",
+      "state": "Steiermark",
+      "location": "Lazarettgürtel, 55, 8020, Graz, Österreich",
+      "jobField": "Gastronomie",
+      "employmentType": "Vollzeit",
+      "start": "ab sofort",
+      "unit": {
+        "id": 159770,
+        "name": "IM44-100 Restaurant",
+        "orgType": "INTERSPAR",
+        "address": "Lazarettgürtel 55, 8020 Graz",
+        "coordinates": [
+          47.0604395,
+          15.4269071
+        ],
+        "relatedShop": {
+          "bnr": "8441",
+          "shopType": "Restaurant",
+          "pageUrl": "https://www.spar.at/standorte/interspar-restaurant-graz-8020-lazarettguertel-55"
         }
       }
     },
@@ -14520,30 +14616,6 @@
           "bnr": "3353",
           "shopType": "EUROSPAR",
           "pageUrl": "https://www.spar.at/standorte/eurospar-schwanenstadt-4690-salzburger-strasse-27"
-        }
-      }
-    },
-    {
-      "id": 8194,
-      "title": "Mitarbeiter Kassa (m/w/d) 15-30 Std./Wo",
-      "state": "Oberösterreich",
-      "location": "SPAR-Supermarkt 4181 Oberneukirchen",
-      "jobField": "Verkauf",
-      "employmentType": "Teilzeit",
-      "start": "ab sofort",
-      "unit": {
-        "id": 154990,
-        "name": "SM2-03-528 Oberneukirchen",
-        "orgType": "SPAR",
-        "address": "Waxenberger Str. 6, 4181 Oberneukirchen",
-        "coordinates": [
-          48.4645462,
-          14.2238849
-        ],
-        "relatedShop": {
-          "bnr": "3528",
-          "shopType": "SPAR Supermarkt",
-          "pageUrl": "https://www.spar.at/standorte/spar-oberneukirchen-4181-waxenberger-str-6"
         }
       }
     },

@@ -37697,7 +37697,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": true,
-      "pwPreorder": false,
+      "pwPreorder": true,
       "salesChannel": 3,
       "provinceType": {
         "id": 2,
@@ -53181,8 +53181,8 @@
         "sun": [],
         "thu": [
           {
-            "open": "07:00",
-            "close": "15:00"
+            "open": "07:30",
+            "close": "17:00"
           }
         ],
         "tue": [
@@ -56313,10 +56313,6 @@
           "name": "Blumen"
         },
         {
-          "icon": "cigaretteMachine",
-          "name": "Zigarettenautomat (außen)"
-        },
-        {
           "icon": "veganProducts",
           "name": "Vegane Produkte"
         },
@@ -57693,7 +57689,7 @@
         "sun": [],
         "thu": [
           {
-            "open": "06:30",
+            "open": "07:00",
             "close": "15:00"
           }
         ],
@@ -68058,7 +68054,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68162,7 +68158,7 @@
         "tue": [
           {
             "open": "08:00",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68278,7 +68274,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68398,7 +68394,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68506,7 +68502,7 @@
         "tue": [
           {
             "open": "08:00",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68617,7 +68613,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68683,7 +68679,7 @@
         "tue": [
           {
             "open": "08:00",
-            "close": "19:00"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68770,7 +68766,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -68861,7 +68857,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -96934,7 +96930,7 @@
       "pwShowAvailabilities": true,
       "pwShowPrices": true,
       "independentMarket": false,
-      "pwPreorder": true,
+      "pwPreorder": false,
       "salesChannel": 3,
       "provinceType": {
         "id": 5,
@@ -97751,7 +97747,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -97871,7 +97867,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -97991,7 +97987,7 @@
         "tue": [
           {
             "open": "10:30",
-            "close": "19:00"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -98086,7 +98082,7 @@
         "tue": [
           {
             "open": "07:30",
-            "close": "19:30"
+            "close": "20:00"
           }
         ],
         "wed": [
@@ -106281,7 +106277,7 @@
         "thu": [
           {
             "open": "07:30",
-            "close": "19:00"
+            "close": "18:30"
           }
         ],
         "tue": [
@@ -106357,7 +106353,7 @@
         "thu": [
           {
             "open": "06:50",
-            "close": "19:00"
+            "close": "18:30"
           }
         ],
         "tue": [
@@ -166799,7 +166795,12 @@
             "close": "19:00"
           }
         ],
-        "sat": [],
+        "sat": [
+          {
+            "open": "07:15",
+            "close": "18:00"
+          }
+        ],
         "sun": [],
         "thu": [
           {
