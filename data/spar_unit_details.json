@@ -4363,5 +4363,15 @@
     "address": "Lazarettgürtel 55, 8020 Graz, Österreich",
     "name": "IM44-100 Restaurant",
     "orgType": "INTERSPAR"
+  },
+  "161227": {
+    "address": "Vorlaufstraße 3, 1010 Wien, Österreich",
+    "name": "GM-04-113 Wien, 1. Bez., Vorlaufstraße",
+    "orgType": "SPAR"
+  },
+  "160801": {
+    "address": "Europastraße 3, 5015 Salzburg, Österreich",
+    "name": "IZ750 Festtagsartikel,Kerzen,Servietten",
+    "orgType": "INTERSPAR"
   }
 }

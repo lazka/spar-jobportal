@@ -20965,5 +20965,31 @@
       "country_code": "at"
     },
     "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
+  },
+  "vorlaufstrasse 3, 1010 wien, österreich": {
+    "status": "matched",
+    "query": "Vorlaufstraße 3, 1010 Wien, Österreich",
+    "provider": "Nominatim",
+    "checkedAtUtc": "2026-12-31T10:34:16.869729+00:00",
+    "attribution": "© OpenStreetMap contributors",
+    "latitude": 48.2125933,
+    "longitude": 16.3725861,
+    "displayName": "3, Vorlaufstraße, Textilviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, Österreich",
+    "osmType": "node",
+    "osmId": 567096867,
+    "category": "place",
+    "type": "house",
+    "address": {
+      "house_number": "3",
+      "road": "Vorlaufstraße",
+      "neighbourhood": "Textilviertel",
+      "suburb": "Innere Stadt",
+      "city": "Wien",
+      "ISO3166-2-lvl4": "AT-9",
+      "postcode": "1010",
+      "country": "Österreich",
+      "country_code": "at"
+    },
+    "license": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright"
   }
 }
