@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T10:34:20+00:00",
+  "lastUpdated": "2027-01-01T19:16:22+00:00",
   "jobs": [
     {
       "id": 8357,
@@ -5626,7 +5626,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -5646,7 +5650,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -9576,7 +9584,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -9596,7 +9608,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -9616,7 +9632,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -24729,7 +24749,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -25755,7 +25779,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
@@ -25775,7 +25803,11 @@
           47.89191,
           13.1270114
         ],
-        "relatedShop": null
+        "relatedShop": {
+          "bnr": "2355",
+          "shopType": "EUROSPAR",
+          "pageUrl": "https://www.spar.at/standorte/eurospar-seekirchen-5201-hauptstrasse-4"
+        }
       }
     },
     {
